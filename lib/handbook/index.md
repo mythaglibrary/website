@@ -59,6 +59,8 @@ Thanks to Sor and Fjant for building the web version of the guide.
 - [Morimens Boss Compendium](https://docs.google.com/spreadsheets/d/1QYciqHJY3BilDcdvBiIT_dOqXOdqGX-4FBDj5rL6qyA/){target="_blank"}
 - [Morimens Banner History and other stuff](https://docs.google.com/spreadsheets/d/1gRDzdVHGfCC4qjt5aZYKuU9FWEfWdqREztNGeiczmRk/){target="_blank"}
 - [Mother Tree](https://app.mothertree.workers.dev/){target="_blank"} - stat calculators, damage calculators, and awakeners searchable by tags
+- [Morimens Gacha Calculator](https://morimens-gacha-calculator.pages.dev/){target="_blank"}
+- [D-Tide Seasons](https://dtide.morimens-tools.workers.dev/){target="_blank"}
 
 ---
 
