@@ -95,15 +95,15 @@ It doesn't matter what order you play the stars in.
 
 You can spend your Etched Memory stacks, shown in place of arithmetica, to play **Runes**. This lets you modify your hand to set up better Stars Surge combos.
 
-You can play Runes any time in between playing Asterisms. For example, you can play I, I, then use a Gleam rune to increase the rank of all stars in hand, changing a V in your hand to I. Then you can play that I for a three-of-a-kind bonus.
+You can play Runes any time in between playing Asterisms. For example, you can play two stars of rank I, then use a Gleam rune to increase the rank of all stars in hand, changing a V in your hand to I. Then you can play that I for a three-of-a-kind bonus.
 
 If you have E2 GTulu, Runes are cheaper to play if you’ve already played two Asterisms in the turn.
 
 ### Morimens
 
-After Tulu: Theophany dies, or after 6 turns have passed, he will use his final attack, Morimens, dealing a big chunk of damage to all enemies, stunning them if he’s E3, and then peacing out.
+After Tulu: Theophany dies, or after 6 turns have passed, he will use his final attack, Morimens. This deals a big chunk of damage to all enemies, and stuns them at E3. GTulu will then peace out.
 
-You heal back to full HP and get back your old deck, minus GTulu’s cards. You then continue the fight with the remaining 3 awakeners, with a bonus Stars Surge from GTulu at the start of each turn.
+You heal back to full HP and get back your old deck, minus GTulu’s cards. Afterwards, you continue the fight with the remaining 3 awakeners, with a bonus Stars Surge from GTulu at the start of each turn.
 
 ### Lemurians
 
