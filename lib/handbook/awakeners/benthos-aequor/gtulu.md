@@ -86,7 +86,7 @@ Each turn, you draw a hand of colored stars (**Asterisms**) and effect cards (**
 
 If you form certain combinations, Stars Surge hits extra times:
 
-* Three stars of ascending rank (such as I, II, III) add +3 hits.
+* Three stars of consecutive ranks (such as I, II, III) add +3 hits.
 * Three stars of the same rank (such as II, II, II) add +6 hits.
 * Three stars of different colors add +3 hits.
 * Three stars of the same color add +6 hits. They also grant extra damage (red), shield (blue), or Tentacle DMG (yellow).
