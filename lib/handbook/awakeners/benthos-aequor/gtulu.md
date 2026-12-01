@@ -66,9 +66,9 @@ In his normal form, he's a rather clunky support. He provides a crit buff with h
 
 ![](/images/handbook/awakeners/gtulu-etched-memory.png){width="350" class="on-glb" loading=lazy}
 
-During the exploration, GTulu gains stacks of **Etched Memory** when you rouse his teammates. If he's roused, he also gains Etched Memory whenever a teammate exalts.
+During the boss fight, GTulu gains stacks of **Etched Memory** when his teammates are roused. You can also farm Etched Memory stacks during the exploration by rousing GTulu and using his teammates’ exalts.
 
-During the boss fight, GTulu unlocks his true power. When you die for the first time, GTulu will come back as **Tulu: Theophany** and fight the boss by himself. He’s more powerful in this form the more Etched Memory stacks you have, and he gains more HP the longer you survived before the transformation.
+When you die for the first time in the boss fight, GTulu unlocks his true power. He will come back as **Tulu: Theophany** and fight the boss by himself. He’s more powerful in this form the more Etched Memory stacks you have, and he gains more HP the longer you survived before the transformation.
 
 (During the boss fight, GTulu also inflicts the **Erosion** debuff on himself, which causes you to take damage, in case you weren’t dying fast enough. What a nice guy.)
 
