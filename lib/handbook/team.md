@@ -940,7 +940,7 @@ It’s usable on characters like [Sorel](/handbook/awakeners/sorel/), where the 
   </span>
 </div>
 
-Increases the Base DMG of the wielder's pursuit, and makes it grant a (DMG amplification)[#dmg-amplification-base-dmg] buff.
+Increases the Base DMG of the wielder's pursuit, and makes it grant a [DMG amplification](#dmg-amplification-base-dmg) buff.
 
 [Arachne](/handbook/awakeners/arachne/) is the only character who wants this covenant. [Vortice](/handbook/awakeners/vortice/) doesn't benefit from it, since her pursuit is Fixed DMG. [Mouchette](/handbook/awakeners/mouchette/) can technically use it, but she benefits much more from [April Tribute](#april-tribute) or any DPS covenant.
 

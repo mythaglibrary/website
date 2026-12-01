@@ -38,8 +38,8 @@ awakener:
     - id: truth-behind-grey-mist
   works_well_with:
     - arachne
-    - gdoll
     - vivian
+    - gdoll
     - clementine
     - horla
     - lily
