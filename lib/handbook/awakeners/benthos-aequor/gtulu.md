@@ -78,11 +78,11 @@ When you die for the first time in the boss fight, GTulu unlocks his true power.
 
 Tulu: Theophany doesn’t use the normal Morimens mechanics. Instead, you play a game of [Uno](https://en.wikipedia.org/wiki/Uno_(card_game)){target="_blank"}.
 
-Each turn, you draw a hand of colored stars (**Asterisms**) and effect cards (**Runes**). Each turn you can play three Asterisms. You will then trigger an attack called **Star Surge**, which scales with GTulu’s skill levels, and has bonus effects based on the stars you played.
+Each turn, you draw a hand of colored stars (**Asterisms**) and effect cards (**Runes**). Each turn you can play three Asterisms. You will then trigger an attack called **Stars Surge**, which scales with GTulu’s skill levels, and has bonus effects based on the stars you played.
 
-* Red stars (Antares) make Star Surge deal more upfront damage;
-* Blue stars (Scutum) make Star Surge inflict STR down; and
-* Yellow stars (Pleiades) make Star Surge boost your Tentacle DMG.
+* Red stars (Antares) make Stars Surge deal more upfront damage;
+* Blue stars (Scutum) make Stars Surge inflict STR down; and
+* Yellow stars (Pleiades) make Stars Surge boost your Tentacle DMG.
 
 If you form certain combinations, Stars Surge hits extra times:
 
@@ -93,7 +93,7 @@ If you form certain combinations, Stars Surge hits extra times:
 
 It doesn't matter what order you play the stars in.
 
-You can spend your Etched Memory stacks, shown in place of arithmetica, to play **Runes**. This lets you modify your hand to set up better Star Surge combos. You can play Runes any time in between playing Asterisms. If you have E2 GTulu, Runes are cheaper to play if you've already played two Asterisms in the turn.
+You can spend your Etched Memory stacks, shown in place of arithmetica, to play **Runes**. This lets you modify your hand to set up better Stars Surge combos. You can play Runes any time in between playing Asterisms. If you have E2 GTulu, Runes are cheaper to play if you've already played two Asterisms in the turn.
 
 ### Morimens
 
