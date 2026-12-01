@@ -287,15 +287,6 @@ These characters can contribute a meaningful amount of damage as secondary DPS (
 <div class="awakener-index-group">
   <ul class="awakener-index-grid grid-96">
     <li>
-      <a href="/handbook/awakeners/gtulu/">
-        <img src="/images/awakeners/aequor/gtulu--mini.png" loading="lazy">
-        <div class="tierlist-label">
-          <div class="name">GTulu</div>
-          <div class="enlighten">OE</div>
-        </div>
-      </a>
-    </li>
-    <li>
       <a href="/handbook/awakeners/gdoll/">
         <img src="/images/awakeners/chaos/gdoll--mini.png" loading="lazy">
         <div class="tierlist-label">
@@ -308,6 +299,15 @@ These characters can contribute a meaningful amount of damage as secondary DPS (
         <img src="/images/awakeners/chaos/tawil--mini.png" loading="lazy">
         <div class="tierlist-label">
           <div class="name">Tawil</div>
+        </div>
+      </a>
+    </li>
+    <li>
+      <a href="/handbook/awakeners/gtulu/">
+        <img src="/images/awakeners/aequor/gtulu--mini.png" loading="lazy">
+        <div class="tierlist-label">
+          <div class="name">GTulu</div>
+          <div class="enlighten">OE</div>
         </div>
       </a>
     </li>
