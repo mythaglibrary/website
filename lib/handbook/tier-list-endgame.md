@@ -188,6 +188,15 @@ Given enough investment and support, these characters can reliably reach the ~10
       </a>
     </li>
     <li>
+      <a href="/handbook/awakeners/daffodil/">
+        <img src="/images/awakeners/ultra/daffodil--mini.png" loading="lazy">
+        <div class="tierlist-label">
+          <div class="name">Daffodil</div>
+          <div class="enlighten">AA</div>
+        </div>
+      </a>
+    </li>
+    <li>
       <a href="/handbook/awakeners/pollux/">
         <img src="/images/awakeners/ultra/pollux--mini.png" loading="lazy">
         <div class="tierlist-label">
@@ -265,15 +274,6 @@ Given enough investment and support, these characters can reliably reach the ~5 
         <div class="tierlist-label">
           <div class="name">Hameln</div>
           <div class="enlighten">AA</div>
-        </div>
-      </a>
-    </li>
-    <li>
-      <a href="/handbook/awakeners/daffodil/">
-        <img src="/images/awakeners/ultra/daffodil--mini.png" loading="lazy">
-        <div class="tierlist-label">
-          <div class="name">Daffodil</div>
-          <div class="enlighten">OE</div>
         </div>
       </a>
     </li>

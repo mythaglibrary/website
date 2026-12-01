@@ -8,7 +8,7 @@ icon: lucide/file-clock
 
 | Date | Notes |
 | --: | :-- |
-| **1 Dec 2026** | 3RD ANNIVERSARY UPDATE. Updated all pages. Added Origin of Time guide. Updated realm overview. Added new covenants. Added GTulu tier ranking and guide. Added his wheel to the tier list. Moved E2 Daff up to B+ tier dps for newbies. Updated Alva, Miryam, Goliath, Tulu, GMurphy, Castor, Daffodil, and Wanda guides. Updated Tawil, Vivian, and Arachne builds. |
+| **1 Dec 2026** | 3RD ANNIVERSARY UPDATE. Updated all pages. Added Origin of Time guide. Updated realm overview. Added new covenants. Added GTulu tier ranking and guide. Added his wheel to the tier list. Moved E2 Daff up to B+ tier dps for newbies and B tier dps for endgame. Updated Alva, Miryam, Goliath, Tulu, GMurphy, Castor, Daffodil, and Wanda guides. Updated Tawil, Vivian, and Arachne builds. |
 | **28 Nov 2026** | Overhauled guides for Murphy, Salvador, Sorel, and Wanda. Also added more info to the wheel tier list and removed some of the worse wheels. |
 | **24 Nov 2026** | Updated How to Build a Team, and a few of the awakener guides, to reflect that Caraboo is now meta in poison comps. Also updated Alva and Kath guides, and cleaned up some formatting. |
 | **23 Nov 2026** | Added That Which is No Lie as a suggested posse for 24. Further edited Tawil, GHelot, and Horla guides following feedback. |
