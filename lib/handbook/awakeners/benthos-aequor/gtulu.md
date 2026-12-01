@@ -97,9 +97,9 @@ You can spend your Etched Memory stacks, shown in place of arithmetica, to play 
 
 ### Morimens
 
-After Tulu: Theophany dies, or after 6 turns have passed, he will use his final attack, Morimens, dealing a big chunk of damage to all enemies, stunning them if he’s E3, and then peace out.
+After Tulu: Theophany dies, or after 6 turns have passed, he will use his final attack, Morimens, dealing a big chunk of damage to all enemies, stunning them if he’s E3, and then peacing out.
 
-After this, you heal back to full HP and get back your old deck, minus GTulu’s cards. You then continue the fight with the remaining 3 awakeners, with a bonus Stars Surge from GTulu at the start of each turn.
+You heal back to full HP and get back your old deck, minus GTulu’s cards. You then continue the fight with the remaining 3 awakeners, with a bonus Stars Surge from GTulu at the start of each turn.
 
 ### Lemurians
 
