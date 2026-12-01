@@ -183,7 +183,7 @@ When building a poison team, consider which characters will apply poison and whi
 
 A poison team is usually also a stall team, but it can be faster depending on the characters you use. A team with [Liz](/handbook/awakeners/liz/) and [Xu](/handbook/awakeners/xu/) can apply tons of poison and trigger it right away, killing as fast as a hypercarry team.
 
-Poison teams are not very effective in Hectic Skybound Rail and the ▼ difficulty of D-Effect Zone because of the [Astral Reign](/handbook/storylines) poison cap. To deal with this, endgame players often run [Caraboo](/handbook/awakeners/caraboo/), to increase the team’s Max HP, and thus raise the poison cap.
+Poison teams are not very effective in high-difficulty [Astral Reign](/handbook/storylines) stages, such as D-Effect Zone ▼ difficulty, because of the poison cap. To deal with this, endgame players often run [Caraboo](/handbook/awakeners/caraboo/), to increase the team’s Max HP, and thus raise the poison cap.
 
 **Poison teams need to rouse everyone in [Astral Reign](/handbook/storylines).** This is because [Prismatic Lens](/handbook/storylines/#prismatic-lens) makes poison tick faster each turn for each roused character in the team.
 
