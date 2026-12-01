@@ -86,14 +86,18 @@ Each turn, you draw a hand of colored stars (**Asterisms**) and effect cards (**
 
 If you form certain combinations, Stars Surge hits extra times:
 
-* Three stars of different colors add +3 hits.
-* Three stars of the same color add +6 hits.
 * Three stars of ascending rank (such as I, II, III) add +3 hits.
 * Three stars of the same rank (such as II, II, II) add +6 hits.
+* Three stars of different colors add +3 hits.
+* Three stars of the same color add +6 hits. They also grant extra damage (red), shield (blue), or Tentacle DMG (yellow).
 
 It doesn't matter what order you play the stars in.
 
-You can spend your Etched Memory stacks, shown in place of arithmetica, to play **Runes**. This lets you modify your hand to set up better Stars Surge combos. You can play Runes any time in between playing Asterisms. If you have E2 GTulu, Runes are cheaper to play if you’ve already played two Asterisms in the turn.
+You can spend your Etched Memory stacks, shown in place of arithmetica, to play **Runes**. This lets you modify your hand to set up better Stars Surge combos.
+
+You can play Runes any time in between playing Asterisms. For example, you can play I, I, then use a Gleam rune to increase the rank of all stars in hand, changing a V in your hand to I. Then you can play that I for a three-of-a-kind bonus.
+
+If you have E2 GTulu, Runes are cheaper to play if you’ve already played two Asterisms in the turn.
 
 ### Morimens
 
