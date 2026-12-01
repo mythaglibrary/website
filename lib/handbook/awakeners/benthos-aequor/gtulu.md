@@ -74,7 +74,7 @@ During the boss fight, GTulu unlocks his true power. When you die for the first 
 
 ### Asterisms & Stars Surge
 
-![](/images/handbook/awakeners/gtulu-etched-asterisms.png){width="350" class="on-glb" loading=lazy}
+![](/images/handbook/awakeners/gtulu-asterisms.png){width="350" class="on-glb" loading=lazy}
 
 Tulu: Theophany doesn’t use the normal Morimens mechanics. Instead, you play a game of [Uno](https://en.wikipedia.org/wiki/Uno_(card_game)){target="_blank"}.
 
