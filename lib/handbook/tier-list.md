@@ -194,6 +194,7 @@ These characters deal enough damage to clear Normal difficulty stages and Threat
         <img src="/images/awakeners/ultra/daffodil--mini.png" loading="lazy">
         <div class="tierlist-label">
           <div class="name">Daffodil</div>
+          <div class="enlighten">E2</div>
         </div>
       </a>
     </li>

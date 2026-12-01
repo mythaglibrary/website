@@ -79,7 +79,7 @@ Curriculum (the seasonal reward track you can unlock with real money).
 
 ### Benthos: Aequor (BAequor)
 
-When some characters like [GMurphy](/handbook/awakeners/gmurphy/) are in your team, they change Aequor into “Benthos: Aequor,” which works differently. Tentacle DMG is now based on your max HP; your DMG amplification is increased; exalts no longer give Tentacle Gathering; and the stances are stronger but cost Realm Charges to activate.
+When some characters like [GMurphy](/handbook/awakeners/gmurphy/) are in your team, they change Aequor into “[Benthos: Aequor](/handbook/team#benthos-aequor),” which works differently. Tentacle DMG is now based on your max HP; your DMG amplification is increased; exalts no longer give Tentacle Gathering; and the stances are stronger but cost Realm Charges to activate.
 
 ### Bird bros
 
@@ -303,6 +303,10 @@ Something that has high offense and low defense.
 
 [Ramona: Timeworn](/handbook/awakeners/gramona/). Stands for “Genesis Ramona.”
 
+### GTulu
+
+[Tulu: Godking](/handbook/awakeners/gtulu/). Stands for “Genesis Tulu.”
+
 ## H
 
 ### Ham
@@ -332,6 +336,10 @@ Dimensional Image Relic. Refers to a series of rare relics in [Astral Reign](/ha
 The amount of resources that are spent on an awakener or team. In this guide, enlightens, levels, limited or ascended wheels, upgraded covenants, and strong teammates are all considered “investment.”
 
 ## J
+
+### John Morimens
+
+[Tulu: Godking](/handbook/awakeners/gtulu/).
 
 ### JP Aequor
 
@@ -463,7 +471,7 @@ A time-limited paid bundle that sometimes appears when new characters are releas
 
 ### Primordia: Chaos (PChaos)
 
-When some characters like [GLotan](/handbook/awakeners/glotan/) are in your team, they change Chaos into “Primordia: Chaos,” which works differently. The normal Chaos mechanics no longer apply; your DMG amplification is increased; you only get keyflare at the start of battle and when playing the first card of each awakener each turn; rouses trigger your equipped posse; your posse button lets you choose random unlocked posses to unleash; and you can activate your equipped cost without spending any keyflare, but at the cost of Realm Charges.
+When some characters like [GLotan](/handbook/awakeners/glotan/) are in your team, they change Chaos into “[Primordia: Chaos](/handbook/team#primordia-chaos),” which works differently. The normal Chaos mechanics no longer apply; your DMG amplification is increased; you only get keyflare at the start of battle and when playing the first card of each awakener each turn; rouses trigger your equipped posse; your posse button lets you choose random unlocked posses to unleash; and you can activate your equipped cost without spending any keyflare, but at the cost of Realm Charges.
 
 ### Proc
 
@@ -471,7 +479,7 @@ Trigger an effect.
 
 ### Propagation: Caro (PCaro)
 
-When some characters like [Saya](/handbook/awakeners/saya/) are in your team, they change Caro into “Propagation: Caro,” which works differently. Your DMG amplification is increased; Crimson Furnace is stronger and inflicts corrosion but costs Realm Charges; the damage, shield, and healing of your exalts are buffed; and embryos further buff your exalt instead of granting crit buffs or shields and STR from devouring.
+When some characters like [Saya](/handbook/awakeners/saya/) are in your team, they change Caro into “[Propagation: Caro](/handbook/team#propagation-caro),” which works differently. Your DMG amplification is increased; Crimson Furnace is stronger and inflicts corrosion but costs Realm Charges; the damage, shield, and healing of your exalts are buffed; and embryos further buff your exalt instead of granting crit buffs or shields and STR from devouring.
 
 ### Proto
 
@@ -531,7 +539,7 @@ Realm Mastery.
 
 ### Rotan
 
-[Lotan: Cetarchon](/handbook/awakeners/glotan/), after an old English mistranslation. Also stands for “Red Lotan.”
+[Lotan: Cetarchon](/handbook/awakeners/glotan/), after an English mistranslation. Also stands for “Red Lotan.”
 
 ## S
 
@@ -549,11 +557,11 @@ The ability to grow in power over the course of a battle or stage. Alternatively
 
 ### Singularity: Ultra (SUltra)
 
-When some characters like [Arachne](/handbook/awakeners/arachne/) are in your team, they change Ultra into “Singularity: Ultra,” which works differently. Your DMG amplification is increased; your command cards are buffed and get further buffs when put into Ultra Space; Annihilation is changed to take the leftmost card from Ultra Space and set its cost to 0, but costs Realm Charges; and the Ultra Round extends your current turn instead of starting a new turn.
+When some characters like [Arachne](/handbook/awakeners/arachne/) are in your team, they change Ultra into “[Singularity: Ultra](/handbook/team#singularity-ultra),” which works differently. Your DMG amplification is increased; your command cards are buffed and get further buffs when put into Ultra Space; Annihilation is changed to take the leftmost card from Ultra Space and set its cost to 0, but costs Realm Charges; and the Ultra Round extends your current turn instead of starting a new turn.
 
 ### Skey
 
-Keyflare. Abbreviation of the old English translation.
+Keyflare. Abbreviation of the old English translation, “Silver Key Energy.”
 
 ### Skey bot
 
