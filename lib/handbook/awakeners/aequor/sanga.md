@@ -44,6 +44,7 @@ awakener:
           - id: analysis-of-death
   suggested_posses:
     - id: tiny-wish
+    - id: bone-chilling-embrace
     - id: ephemeral-eternity
       note: at OE
   works_well_with:

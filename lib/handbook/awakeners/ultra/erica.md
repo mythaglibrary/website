@@ -43,7 +43,7 @@ awakener:
     - winkle
 ---
 
-Erica is a [keyflare bot](/handbook/team#the-almighty-keyflare-bot) who is most useful for generating temporary alert.
+Erica is a [keyflare bot](/handbook/team#keyflare) who is most useful for generating temporary alert.
 
 **Alert** is a buff that increases any instance of shield generation from any character on the team. When roused, Erica generates temporary alert whenever she generates a shield.
 
@@ -71,4 +71,4 @@ Erica’s AA gives her exalt infinite scaling, which makes her usable as a funny
 
 ## Important Stats
 
-Erica is a [keyflare support](/handbook/team#the-almighty-keyflare-bot) and should be built with :skey: Keyflare Regen.
+Erica is a [keyflare support](/handbook/team#keyflare) and should be built with :skey: Keyflare Regen.

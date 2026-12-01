@@ -53,8 +53,8 @@ awakener:
           - id: power-of-the-pious
           - id: to-my-dearest-friend
   suggested_posses:
-    - id: plague-of-illusions
     - id: festival-of-tides
+    - id: plague-of-illusions
     - id: the-lone-seed
   works_well_with:
     - gmurphy
@@ -81,7 +81,7 @@ Most of the time, you can completely ignore this mechanic, and just use Sacramen
 
 ### Lemurians
 
-In [Astral Reign](/handbook/storylines#astral-reign-arc-2) stages, the Lemurian characters get huge buffs from their soulforge talents when used together. These are [Faros](/handbook/awakeners/faros/), [Goliath](/handbook/awakeners/goliath/), [Miryam](/handbook/awakeners/miryam/), [Tulu](/handbook/awakeners/tulu/), and [GMurphy](/handbook/awakeners/gmurphy/).
+In [Astral Reign](/handbook/storylines#astral-reign-arc-2) stages, the Lemurian characters get huge buffs from their soulforge talents when used together. These are [Faros](/handbook/awakeners/faros/), [Goliath](/handbook/awakeners/goliath/), [Miryam](/handbook/awakeners/miryam/), [Tulu](/handbook/awakeners/tulu/), [GMurphy](/handbook/awakeners/gmurphy/), and [GTulu](/handbook/awakeners/gtulu/).
 
 Miryam is a core support for Lemurian teams, as she provides much-needed aliemus, weakness, and vulnerable.
 

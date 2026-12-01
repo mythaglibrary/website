@@ -42,7 +42,7 @@ awakener:
     - anyone
 ---
 
-Ramona is your reliable partner, who can always be counted on to be your [keyflare bot](/handbook/team#the-almighty-keyflare-bot).
+Ramona is your reliable partner, who can always be counted on to be your [keyflare bot](/handbook/team#keyflare).
 
 Her exalt is very powerful and versatile. It can provide any type of support effect you need as long your deck contains a card with that effect.
 
@@ -66,4 +66,4 @@ Ramona has a useful OE that inflicts weakness and vulnerable, among other things
 
 ## Important Stats
 
-Ramona is a [keyflare support](/handbook/team#the-almighty-keyflare-bot) and should be built with :skey: Keyflare Regen.
+Ramona is a [keyflare support](/handbook/team#keyflare) and should be built with :skey: Keyflare Regen.

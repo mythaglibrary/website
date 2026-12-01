@@ -64,6 +64,7 @@ awakener:
   suggested_posses:
     - id: a-mouses-wisdom
     - id: festival-of-tides
+    - id: the-gated-answer
     - id: all-of-her
       note: In Mono Chaos
   works_well_with:
@@ -78,7 +79,7 @@ awakener:
 
 Tawil is an extremely complicated and versatile support who has access to every card and ability in the game.
 
-They’re good at generating keyflare, making Them a good [keyflare support](/handbook/team#the-almighty-keyflare-bot). At low levels, They can also deal enough damage to solo DPS.
+They’re good at generating keyflare, making Them a good [keyflare support](/handbook/team#keyflare). At low levels, They can also deal enough damage to solo DPS.
 
 ## Omnifex Convergence
 
@@ -92,7 +93,7 @@ At E2, the discovered cards gain Prepare 1, which lets Tawil play the cards disc
 
 ### Mono Chaos Tawil (Monowil)
 
-At endgame, Tawil is usually used as a support in a [Mono Chaos team](/handbook/team#mono-chaos-teams) (known as **Monowil**).
+At endgame, Tawil is usually used as a support in a [Mono Chaos team](/handbook/team#mono-chaos) (known as **Monowil**).
 
 Chaos lets Tawil discover a lot of shielding and healing cards (e.g. from [Doll](/handbook/awakeners/doll/), [GDoll](/handbook/awakeners/gdoll/), or [Karen](/handbook/awakeners/Karen/)), but unlike the original owners of those cards, Tawil has much better DEF and CON stats, and the Shield and Heal values of those cards are boosted to match. This makes Tawil the best Chaos defensive support in the game.
 
@@ -173,7 +174,7 @@ In [Astral Reign](/handbook/storylines#astral-reign-arc-2) stages, you’ll prob
 
 ## Teambuilding
 
-Tawil is usually seen either as a support in a [Mono Chaos team](/handbook/team#mono-chaos-teams), or a carry in an Aequor team.
+Tawil is usually seen either as a support in a [Mono Chaos team](/handbook/team#mono-chaos), or a carry in an Aequor team.
 
 **Mono Chaos (Monowil):** Tawil is a defensive pillar that can babysit a DPS which otherwise has trouble surviving, such as [Chaos 24](/handbook/awakeners/24/). At endgame, Tawil is often combined with [OE Lotan](/handbook/awakeners/lotan/) and other units that deal Max HP % damage, an effective team against bosses that have only one HP bar.
 
@@ -191,8 +192,8 @@ Tawil’s OE lets you choose from 10 cards instead of 5, significantly improving
 
 ## Important Stats
 
-Tawil’s rouse adds a multiplier to Their :skey: Keyflare Regen, making Them a good [keyflare support](/handbook/team#the-almighty-keyflare-bot).
+Tawil’s rouse adds a multiplier to Their :skey: Keyflare Regen, making Them a good [keyflare support](/handbook/team#keyflare).
 
-If Tawil is in a [Mono Chaos team](/handbook/team#mono-chaos-teams), They can also hold :realm-mastery: Realm Mastery to boost the Chaos Realm Mastery effect.
+If Tawil is in a [Mono Chaos team](/handbook/team#mono-chaos), They can also hold :realm-mastery: Realm Mastery to boost the Chaos Realm Mastery effect.
 
 Build :crit-dmg: Crit DMG and :crit-rate: Crit Rate if you’re using Tawil as a DPS.

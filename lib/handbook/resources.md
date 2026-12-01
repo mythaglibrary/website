@@ -194,10 +194,10 @@ This guide includes [Awakener Tier Lists](/handbook/tier-list) and an [SSR Wheel
 The Moonless Guide banner lets you select 4 limited characters from the first year of Morimens. To summarize this guide’s [Awakener Tier Lists](/handbook/tier-list):
 
 - [Thais](/handbook/awakeners/thais/) and [Horla](/handbook/awakeners/horla/) are very powerful and highly recommended for new players.
-- [Lily](/handbook/awakeners/lily/), [Ryker](/handbook/awakeners/ryker/), [Tawil](/handbook/awakeners/tawil/), [Miryam](/handbook/awakeners/miryam/), [Murphy](/handbook/awakeners/murphy/), [GHelot](/handbook/awakeners/ghelot/), and [Salvador](/handbook/awakeners/salvador/) are strong and solid choices.
+- [Lily](/handbook/awakeners/lily/), [Ryker](/handbook/awakeners/ryker/), [Tawil](/handbook/awakeners/tawil/), [Miryam](/handbook/awakeners/miryam/), [Murphy](/handbook/awakeners/murphy/), [GHelot](/handbook/awakeners/ghelot/), [Salvador](/handbook/awakeners/salvador/), and [Daffodil](/handbook/awakeners/daffodil/) are strong and solid choices.
 - [“24”](/handbook/awakeners/24/) is weak for new players but quite good in endgame content. She can be considered as a long-term investment.
-- [Hameln](/handbook/awakeners/hameln/), [Tulu](/handbook/awakeners/tulu/), and [Daffodil](/handbook/awakeners/daffodil/) are niche and not especially powerful.
-- [Sorel](/handbook/awakeners/sorel/) and [Wanda](/handbook/awakeners/wanda/) are not recommended for new players unless you really like them.
+- [Hameln](/handbook/awakeners/hameln/) and [Tulu](/handbook/awakeners/tulu/) are supports that are only good in specific teams. You can pick them if you want to play that team (for example, Hameln for [Tawil](/handbook/awakeners/tawil/) or Tulu for [GMurphy](/handbook/awakeners/gmurphy/)).
+- [Sorel](/handbook/awakeners/sorel/) and [Wanda](/handbook/awakeners/wanda/) aren’t recommended for new players unless you really like them.
 
 Once you hit a recommended stopping point for any of the selected characters, this banner is no longer worth pulling on because of the risk of getting useless dupes, and you should spend your pulls on the dedicated rate-up banners instead.
 
@@ -254,7 +254,7 @@ There are two kinds of events: “shop” events, which let you pick rewards fro
   ![](/images/handbook/resources/madness-clear.png){width="600" class="on-glb" loading=lazy} <figcaption>Even a level 5 account can clear Madness difficulty with a maxed out [Mouchette](/handbook/awakeners/mouchette/)</figcaption>
 </figure>
 
-After you clear a stage once, you can re-enact it to instantly get rewards. As a new player, it’s worth it to spend a few Emergency Gnoses to clear the level 60 stages, so you get all achievements and huge value for your menophin for the next 2 weeks.
+After you clear a stage once, you can re-enact it to instantly get rewards. As a new player, it’s worth it to spend a few Emergency Gnoses to clear the highest-level stages, so you get all achievements and huge value for your menophin for the next 2 weeks.
 
 ### Interludes
 
@@ -270,7 +270,7 @@ Sometimes you’re unlucky and can’t get a specific resource you need from eve
 
 **Don’t worry about substats or covenant binding as a new player.** Grinding covenants is incredibly expensive and best left for endgame when you have nothing else to spend Rose Scrip on. For now, focus on getting a 6-piece set with the correct main stats for each covenant set you plan to use.
 
-The [Awakener Guides](/handbook/awakeners/) section suggests covenants for each character. The [Building Covenants](/handbook/team#building-covenants) section suggests main stats and substats to aim for.
+The [Awakener Guides](/handbook/awakeners/) section suggests covenant builds for each character. The [Building Covenants](/handbook/team#building-covenants) section suggests main stats and substats to aim for.
 
 ## Upgrading Characters
 
@@ -297,7 +297,7 @@ The [Awakener Guides](/handbook/awakeners/) section suggests covenants for each 
 
 **Raise all command cards to at least level 3.**
 
-**Prioritize skills where the numbers matter.** For example, leveling up [Lotan](/handbook/awakeners/lotan/)’s rouse only increases the amount of aliemus you get from the rouse — a bonus you only get once per fight. In contrast, leveling up her exalt increases the damage of her highest-damage skill, *and* the rate at which it scales up over time, *and* the damage and aliemus from the generated strikes at E3.
+**Prioritize skills where the numbers matter.** For example, leveling up [Ramona](/handbook/awakeners/lotan/)’s rouse only increases the amount of aliemus you get from the rouse — a bonus you only get once per fight. In contrast, leveling up [Doll](/handbook/awakeners/doll/)’s rouse increases not only the aliemus gained, but also the shield she generates every turn for the rest of the fight.
 
 **Don’t neglect Strikes and Defenses.** These give more aliemus when upgraded, which is important for all characters.
 
@@ -367,6 +367,7 @@ This talent is automatically unlocked for limited characters. You can manually u
 ![](/images/icons/shop/gnosis-fragment.png){width="80" loading=lazy}
 ![](/images/covenants/scarlet-embrace.png){width="80" loading=lazy}
 ![](/images/covenants/paradox.png){width="80" loading=lazy}
+![](/images/covenants/lunawright.png){width="80" loading=lazy}
 
 If you have leftover Sediment each month, you can buy other stuff like Mimetic Crystals, Luminous Cores, Gnosis Fragments, or covenants. Pure Cores aren’t really worth it since you get a lot from dailies.
 
@@ -416,8 +417,10 @@ You can get the Luminous Cores and Pure Cores if you want. These are one-time on
 If you have extra currency, you can buy Mimetic Crystals, Gnosis Fragments, or copies of [Deathless Ascent](https://skeydb.com/database/wheels/deathless-ascent){target="_blank"}.
 
 ![](/images/covenants/feast-from-afar.png){width="80" loading=lazy}
+![](/images/covenants/ring-of-chamber-36.png){width="80" loading=lazy}
+![](/images/covenants/doom-recurring.png){width="80" loading=lazy}
 
-[Feast from Afar](/handbook/team#feast-from-afar) is a meta covenant set for some characters. It can only be obtained here.
+The covenants in this shop are used for some character builds. They can only be obtained here.
 
 ![](/images/icons/cores/luminous.png){width="80" loading=lazy}
 ![](/images/icons/cores/pure.png){width="80" loading=lazy}
@@ -458,8 +461,9 @@ You can get the Luminous Cores and Pure Cores if you want. These are one-time on
 
 ![](/images/covenants/cursed-rabbit.png){width="80" loading=lazy}
 ![](/images/covenants/re-evolution.png){width="80" loading=lazy}
+![](/images/covenants/mare-cogitans.png){width="80" loading=lazy}
 
-The covenants [Cursed Rabbit](/handbook/team#cursed-rabbit) and [Re-evolution](/handbook/team#re-evolution) are niche but used by some builds. You can buy them if you want. Keep in mind that you’re delaying your long-term progression if you don’t buy the highlighted materials above.
+The covenants in this shop are used for some character builds. You can buy them if you want. Keep in mind that you’re delaying your long-term progression if you don’t buy the highlighted materials above.
 
 ## Protoparadises & Selectors
 
@@ -499,7 +503,7 @@ If you spend a LOT of money, you can get limited character and wheel selectors. 
 
 ![](/images/icons/progression/reality-verge.png){width="128" loading=lazy}
 
-Completing dailies gives you Reality Verges, which are used to unlock side stories and stories from past events.
+Completing dailies gives you **Reality Verges**, which are used to unlock side stories and stories from past events.
 
 **Use these to unlock posses.** Each Psyche Deepdive, Dreamscape, and Special Ops gives you a posse. Unlocking more posses boosts the power of all posses and relics in [Astral Reign](/handbook/storylines) stages.
 
@@ -508,6 +512,22 @@ The [Awakener Guides](/handbook/awakeners/) section suggests posses that work we
 **Remember that events can rerun.** If an event reruns, you unlock the event story for free.
 
 If you have all the posses, you can use Reality Verges to unlock whatever you want. You can consider unlocking all the Reproduction Frenzies, as each gives 1 Pure Core (standard pull).
+
+## Origin of Time
+
+![](/images/icons/consumables/origin-of-time.png){width="128" loading=lazy}
+
+**Origin of Time** is an item given out during events, used to reset characters and wheels. It can be used in three different ways:
+
+* If used on any awakener, it resets them to level 1 and refunds all level-up materials spent on them.
+* If used on an awakener from the standard Realms Research banner, it can *also* delete them from your account, converting them and all their enlightens into Protoparadises (standard character selectors).
+* If used on a wheel from the standard Wheels of Rotation banner, it can delete the wheel from your account, converting it and all its ascensions into Books of Rotation (standard wheel selectors).
+
+If you’ve been playing for some time, you will probably have extra dupes of a character or wheel you don’t need. You can use Origins of Time to convert those unwanted dupes into character enlightens and wheel ascensions that you do want.
+
+When a character on your account reaches +12 for the first time, they send you a mail which contains a Gnosis Primer. A neat trick you can do is to use your Protoparadises to get a standard character to +12, take the free Gnosis Primer, then use an Origin of Time to refund all the Protoparadises.
+
+Also, if you have a character that you regret investing in, you can use an Origin of Time to get back all the level-up materials, Gnosis Primers, and so on. However, it will not refund the pulls you spent on limited characters. Spend your Silver wisely!
 
 ## Silver Prime *(Real Money)*
 

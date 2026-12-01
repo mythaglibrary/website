@@ -37,7 +37,7 @@ Faded Legacy rules are the ones you’re already familiar with. They’re used i
 - Faded Legacy story chapters (normal and hard)
 - Awakener Trials
 - Interludes (including Lightless Realm)
-- Phantasmal Dive
+- Phantasmal Dive: Faded Legacy
 - Side stories originally released during the 1st year of the game
 - Events originally released during the 1st year of the game
 
@@ -116,6 +116,7 @@ Here are some of the best wheels in the game:
 Astral Reign rules were created to fix game balance by nerfing game-breaking builds from Faded Legacy. They’re used in:
 
 - Astral Reign story chapters (normal and hard)
+- Phantasmal Dive: Astral Reign
 - D-Effect Zone
 - Hectic Skybound Rail
 - Side stories released after the 1st anniversary of the game
@@ -184,13 +185,13 @@ Each time you trigger death resistance, you get a “Silver Key Gleam.” This i
 
 #### Bottomless Scar
 
-If you heal more HP than 100% of your max HP in a battle, all future healing in that battle is reduced by 25%. This stacks up to 3 times. Each time it triggers, you get some death resistance.
+If you heal more HP than 100% of your max HP in a battle, all future healing in that battle is reduced by 25%. This stacks up to 2 times. Each time it triggers, you get some death resistance.
 
 #### Prismatic Lens
 
-Your permanent counter is reduced each turn if you have more permanent counter than 20× your max HP. You can’t gain more permanent counter than 60× your max HP.
+Your permanent counter is reduced each turn if you have more permanent counter than 25× your max HP. You can’t gain more permanent counter than 75× your max HP.
 
-Poison on enemies is reduced each turn if they have more poison than 30× your max HP. You can’t apply more poison than 90× your max HP.
+Poison on enemies is reduced each turn if they have more poison than 50× your max HP. You can’t apply more poison than 150× your max HP.
 
 Poison and counter are 25% more effective for each roused awakener in the battle.
 

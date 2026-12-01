@@ -60,7 +60,7 @@ awakener:
     - anyone
 ---
 
-Aigis is a [keyflare support](/handbook/team#the-almighty-keyflare-bot) who brings various powerful abilities to the team.
+Aigis is a [keyflare support](/handbook/team#keyflare) who brings various powerful abilities to the team.
 
 ### Petrify
 
@@ -102,4 +102,4 @@ Aigis’s OE grants a +25% Final DMG buff, in case you weren’t getting enough 
 
 ## Important Stats
 
-Aigis is a [keyflare support](/handbook/team#the-almighty-keyflare-bot) and should be built with :skey: Keyflare Regen.
+Aigis is a [keyflare support](/handbook/team#keyflare) and should be built with :skey: Keyflare Regen.

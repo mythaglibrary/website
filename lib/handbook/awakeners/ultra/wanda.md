@@ -50,7 +50,7 @@ Unlike weakness, STR down scales with your levels, and its usefulness varies wid
 
 ### Dreamlure
 
-Wanda’s unique mechanic is **Dreamlure**. When you Leap her cards by playing them as the first card in the turn, they either generate Dreamlure stacks, or consume them for bonus effects.
+Wanda’s unique mechanic is **Dreamlure**. When you Leap her cards by playing them at the start of the turn, they either generate Dreamlure stacks, or consume them for bonus effects.
 
 Dreamlure can also be spent on Wanda’s exalt. With its Echoes of Whispers mode, you can spend 10 Dreamlure to turn the enemy intention into a multihit, potentially doubling the counter damage dealt that turn.
 

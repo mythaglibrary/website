@@ -58,6 +58,7 @@ awakener:
   works_well_with:
     - miryam
     - tulu
+    - gtulu
     - goliath
     - tawil
     - faros
@@ -74,9 +75,9 @@ The downside is that she can easily kill herself with self-inflicted damage, and
 Support GMurphy contributes a lot of things:
 
 - She changes your Aequor realm into the riskier but more powerful Benthos: Aequor.
-- She makes a lot of keyflare and is a good [keyflare bot](/handbook/team#the-almighty-keyflare-bot).
+- She makes a lot of keyflare and is a good [keyflare bot](/handbook/team#keyflare).
 - She can draw cards and gain arithmetica with Abyss Hymns.
-- In Surging Tides stance, she can generate tentacles and Tentacle DMG.
+- In Surging Tides stance, she can rapidly generate tentacles and Tentacle DMG.
 - In Tranquil Sea stance, she can shield for a lot with Waltz of Lemuria.
 - Her exalt inflicts Birth Ritual, which is effectively a unique damage multiplier for the turn.
 
@@ -92,7 +93,7 @@ At E2, GMurphy gains Crit Rate from your tentacles and Crit DMG from your curren
 
 ### Lemurians
 
-In [Astral Reign](/handbook/storylines#astral-reign-arc-2) stages, the Lemurian characters get huge buffs from their soulforge talents when used together. These are [Faros](/handbook/awakeners/faros/), [Goliath](/handbook/awakeners/goliath/), [Miryam](/handbook/awakeners/miryam/), [Tulu](/handbook/awakeners/tulu/), and [GMurphy](/handbook/awakeners/gmurphy/).
+In [Astral Reign](/handbook/storylines#astral-reign-arc-2) stages, the Lemurian characters get huge buffs from their soulforge talents when used together. These are [Faros](/handbook/awakeners/faros/), [Goliath](/handbook/awakeners/goliath/), [Miryam](/handbook/awakeners/miryam/), [Tulu](/handbook/awakeners/tulu/), [GMurphy](/handbook/awakeners/gmurphy/), and [GTulu](/handbook/awakeners/gtulu/).
 
 If you run GMurphy in a Lemurian team, she becomes a strong shielder, as she generates a shield the first time any Lemurian uses an exalt each turn. She also boosts the Max HP of the team, and is the strongest Lemurian damage dealer.
 
@@ -126,7 +127,7 @@ GMurphy is versatile enough that she can fit into most Aequor teams. However, sh
 
 If GMurphy is the main DPS, she works best with teammates that let her play more Waltzes in one turn, such as [Thais](/handbook/awakeners/thais/), [Arachne](/handbook/awakeners/arachne/), or [Casiah](/handbook/awakeners/casiah/).
 
-In [Astral Reign](/handbook/storylines#astral-reign-arc-2) stages, GMurphy can also be run in a full Lemurian team with [Miryam](/handbook/awakeners/miryam/), [Tulu](/handbook/awakeners/tulu/), and [Goliath](/handbook/awakeners/goliath/). Goliath can be replaced with [Faros](/handbook/awakeners/faros/) if surviving is more important than dealing damage.
+In [Astral Reign](/handbook/storylines#astral-reign-arc-2) stages, GMurphy can also be run in a full Lemurian team with [Miryam](/handbook/awakeners/miryam/), and any combination of [Tulu](/handbook/awakeners/tulu/), [GTulu](/handbook/awakeners/gtulu/) and/or [Goliath](/handbook/awakeners/goliath/).
 
 ## High Investment
 

@@ -33,9 +33,9 @@ awakener:
   suggested_posses:
     - id: undying-sun
   works_well_with:
+    - vivian
     - clementine
     - arachne
-    - vivian
     - horla
     - ryker
     - tinct
@@ -125,11 +125,11 @@ She appreciates arithmetica supports like [Tinct](/handbook/awakeners/tinct/) an
 
 When built for shielding, Kath can have issues reaching 100% Crit Rate, and appreciates crit buffers like [Horla](/handbook/awakeners/horla/), [Vivian](/handbook/awakeners/vivian/), [Ryker](/handbook/awakeners/ryker/), and [Tinct](/handbook/awakeners/tinct/).
 
-[Clementine](/handbook/awakeners/clementine/) works especially well with Kath because of all the STR she generates, which Kath can put to good use with Hyperflare.
+[Vivian](/handbook/awakeners/vivian/) contributes a host of useful abilities, like corrosion, crit buffs, and the Primordia: Chaos realm.
+
+[Clementine](/handbook/awakeners/clementine/) works well with Kath because of all the STR she generates, which Kath can put to good use with Hyperflare.
 
 [Arachne](/handbook/awakeners/arachne/) boosts Kath’s damage a lot, but Singularity: Ultra makes the team harder to play, as you no longer get Insights from Annihilation.
-
-[Vivian](/handbook/awakeners/vivian/) contributes a host of useful abilities, like corrosion and crit buffs, but Primordia: Chaos makes the team less consistent because you can’t activate [Undying Sun](https://skeydb.com/database/posses/undying-sun){target="_blank"} every turn.
 
 [Horla](/handbook/awakeners/horla/) and [Erica](/handbook/awakeners/erica/) can provide weakness and vulnerable at a low arithmetica cost.
 

@@ -58,11 +58,11 @@ Nymphaea is a poison support who is good at triggering poison with her exalt. Sh
 
 When roused, her poison application ramps up over time, making her a viable main DPS in long fights.
 
-Her [Astral Reign](/handbook/storylines#astral-reign-arc-2) soulforge talent also boosts teamwide poison application, and her high base Keyflare Regen makes her a solid [keyflare bot](/handbook/team#the-almighty-keyflare-bot).
+Her [Astral Reign](/handbook/storylines#astral-reign-arc-2) soulforge talent also boosts teamwide poison application, and her high base Keyflare Regen makes her a solid [keyflare bot](/handbook/team#keyflare).
 
 ## How to Play
 
-Rouse Nymphaea. Play her cards to get aliemus and inflict poison (and generate keyflare if she’s your [keyflare bot](/handbook/team#the-almighty-keyflare-bot)). Use her exalt to trigger poison on enemies.
+Rouse Nymphaea. Play her cards to get aliemus and inflict poison (and generate keyflare if she’s your [keyflare bot](/handbook/team#keyflare)). Use her exalt to trigger poison on enemies.
 
 ## Teambuilding
 
@@ -76,4 +76,4 @@ Nymphaea’s AA massively accelerates the scaling of her rouse, making her a str
 
 ## Important Stats
 
-If Nymphaea isn’t your [keyflare bot](/handbook/team#the-almighty-keyflare-bot), you should build :dmg-amp: [DMG Amplification](/handbook/team#dmg-amplification-base-dmg) on her, since her talent gives her bonus scaling from it.
+If Nymphaea isn’t your [keyflare bot](/handbook/team#keyflare), you should build :dmg-amp: [DMG Amplification](/handbook/team#dmg-amplification-base-dmg) on her, since her talent gives her bonus scaling from it.

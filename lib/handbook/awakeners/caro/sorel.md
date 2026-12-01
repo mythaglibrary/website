@@ -68,7 +68,7 @@ Sorel works best in Aequor/Caro teams, since every hit of her exalt will be foll
 
 Sorel is a strange beast when it comes to investment, because most of her damage comes from her supports. If you want to boost your Sorel’s damage, the best thing to pull is more copies of [Pickman](/handbook/awakeners/pickman/).
 
-If you already have AA Pickman, you can consider pulling for Sorel enlightens. Her OE is useful for retaining extra aliemus, and her AA is a large Final DMG bonus.
+If you already have OE Pickman, you can consider pulling for Sorel enlightens. Her OE is useful for retaining extra aliemus, and her AA is a large Final DMG bonus.
 
 ## Important Stats
 

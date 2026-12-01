@@ -133,7 +133,7 @@ If you have any limited units or invested DPS on the team, this difficulty is on
 <div class="mobile-order-1" markdown>
 This is around the difficulty of Chapter 3 and onward of [Astral Reign](/handbook/storylines#astral-reign-arc-2).
 
-Alert 4 is when the game gets serious and you can't clear with random characters anymore. You need [weakness and vulnerable](/handbook/team#weakness-vulnerable) and a [keyflare bot](/handbook/team#the-almighty-keyflare-bot). You need characters that synergize with each other and a game plan that scales well against tougher enemies.
+Alert 4 is when the game gets serious and you can't clear with random characters anymore. You need [weakness and vulnerable](/handbook/team#weakness-vulnerable) and a [keyflare bot](/handbook/team#keyflare). You need characters that synergize with each other and a game plan that scales well against tougher enemies.
 
 If the team has a strong limited carry like [Vortice](/handbook/awakeners/vortice/) or [GHelot](/handbook/awakeners/ghelot/), this difficulty is straightforward and you can get away with using level 60 soulforge 5 units. Otherwise, you may need more investment depending on how questionable your team is.
 </div>

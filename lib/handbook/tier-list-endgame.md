@@ -426,6 +426,15 @@ These characters provide defensive abilities, extra turns, Max HP % damage, or o
       </a>
     </li>
     <li>
+      <a href="/handbook/awakeners/gtulu/">
+        <img src="/images/awakeners/aequor/gtulu--mini.png" loading="lazy">
+        <div class="tierlist-label">
+          <div class="name">GTulu</div>
+          <div class="enlighten">E3</div>
+        </div>
+      </a>
+    </li>
+    <li>
       <a href="/handbook/awakeners/pontos/">
         <img src="/images/awakeners/aequor/pontos--mini.png" loading="lazy">
         <div class="tierlist-label">

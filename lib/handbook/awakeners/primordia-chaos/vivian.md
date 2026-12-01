@@ -24,8 +24,8 @@ awakener:
   builds:
     - name: Example Build (Support)
       covenants:
+        - mare-cogitans
         - twisted-twins-black
-        - deus-ex-machina
       covenants_note: (Any support)
       wheels:
         early_game:
@@ -42,7 +42,7 @@ awakener:
   suggested_posses_note: Any
   works_well_with:
     - mouchette
-    - daffodil
+    - kathigu-ra
     - sanga
     - anyone
 ---
@@ -99,9 +99,7 @@ Vivian fits into most teams, since her two main abilities, corrosion and aliemus
 
 If you're a new player doing story mode, putting Vivian with any AOE damage dealer, such as [Sanga](/handbook/awakeners/sanga/) or [Jenkin](/handbook/awakeners/jenkin/), is enough to make a functional team.
 
-Vivian's best teammates are those that want to rouse early, deal a lot of damage in one turn, and aren’t picky about what posse they get. DPS that function this way include [Mouchette](/handbook/awakeners/mouchette/), [Daffodil](/handbook/awakeners/daffodil/), and DPS [GOgier](/handbook/awakeners/gogier/).
-
-In contrast, due to Vivian’s Primordia: Chaos realm, she doesn’t work as well with DPS that want to spam a specific posse, like [Vortice](/handbook/awakeners/vortice/) or [Kathigu-Ra](/handbook/awakeners/kathigu-ra/). (But [Kathigu-Ra](/handbook/awakeners/kathigu-ra/) benefits enough from Vivian’s support that they work decently together anyway.)
+Vivian's best teammates are those that want to rouse early and deal a lot of damage in one turn. DPS that function this way include [Mouchette](/handbook/awakeners/mouchette/), [Kathigu-Ra](/handbook/awakeners/kathigu-ra/), [Daffodil](/handbook/awakeners/daffodil/).
 
 ## Investment
 

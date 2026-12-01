@@ -14,8 +14,8 @@ awakener:
     - Crit Rate
   ranks:
     dps:
-      - tier: B
-        note: Viable with Support
+      - tier: B+
+        note: Great in Normal Difficulty
     support:
       - tier: B
         note: Role Player
@@ -35,6 +35,7 @@ awakener:
           - id: analysis-of-death
   suggested_posses:
     - id: tiny-wish
+    - id: truth-behind-grey-mist
   works_well_with:
     - arachne
     - gdoll

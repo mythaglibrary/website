@@ -189,6 +189,14 @@ These characters deal enough damage to clear Normal difficulty stages and Threat
         </div>
       </a>
     </li>
+    <li>
+      <a href="/handbook/awakeners/daffodil/">
+        <img src="/images/awakeners/ultra/daffodil--mini.png" loading="lazy">
+        <div class="tierlist-label">
+          <div class="name">Daffodil</div>
+        </div>
+      </a>
+    </li>
   </ul>
 </div>
 
@@ -321,14 +329,6 @@ Note that this doesn’t mean these characters are weak (they can all clear Thre
         </div>
       </a>
     </li>
-    <li>
-      <a href="/handbook/awakeners/daffodil/">
-        <img src="/images/awakeners/ultra/daffodil--mini.png" loading="lazy">
-        <div class="tierlist-label">
-          <div class="name">Daffodil</div>
-        </div>
-      </a>
-    </li>
   </ul>
 </div>
 
@@ -401,6 +401,14 @@ These characters need an unrealistic amount of effort for a new player to clear 
         <img src="/images/awakeners/aequor/tulu--mini.png" loading="lazy">
         <div class="tierlist-label">
           <div class="name">Tulu</div>
+        </div>
+      </a>
+    </li>
+    <li>
+      <a href="/handbook/awakeners/gtulu/">
+        <img src="/images/awakeners/aequor/gtulu--mini.png" loading="lazy">
+        <div class="tierlist-label">
+          <div class="name">GTulu</div>
         </div>
       </a>
     </li>
@@ -578,6 +586,14 @@ These characters are premium supports that are strong in a variety of situations
         <div class="tierlist-label">
           <div class="name">Murphy</div>
           <div class="enlighten">E1</div>
+        </div>
+      </a>
+    </li>
+    <li>
+      <a href="/handbook/awakeners/gtulu/">
+        <img src="/images/awakeners/aequor/gtulu--mini.png" loading="lazy">
+        <div class="tierlist-label">
+          <div class="name">GTulu</div>
         </div>
       </a>
     </li>

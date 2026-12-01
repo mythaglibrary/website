@@ -12,9 +12,9 @@ icon: lucide/ship-wheel
 
 This is a reference for new players who are unsure what SSR wheels are worth pulling from banners or buying from the Store.
 
-As a new player, you have very limited resources. This tier list prioritizes wheels that are good in many different teams. This way, you can reuse the same wheels while trying out different teams, and you won’t regret pulling those wheels later.
+**This tier list prioritizes wheels that are good in many different teams.** Most SSR wheels are only useful for a few specific characters. As a new player, having “good enough” wheels for many different teams is more important than investing heavily in one team. You can worry about that after you’ve already completed the main story and are looking to push your D-Zone score.
 
-Eventually, you may want to invest further in your favorite characters, and get the wheels that are best for them specifically. You can check resources like [SKeyDB](https://skeydb.com){target="_blank"} or [Eremora](https://eremora.com){target="_blank"} to see what builds are used in endgame content.
+**For the absolute best wheels for each character,** you can check resources like [SKeyDB](https://skeydb.com){target="_blank"} or [Eremora](https://eremora.com){target="_blank"} to see what builds are used in endgame content.
 
 A yellow square <span style="color: var(--md-tier-free);">■</span> means you can buy it from the Store without using pulls.
 
@@ -120,6 +120,16 @@ These wheels are good in many teams and worth getting.
         <div class="name"><a href="https://skeydb.com/database/wheels/uteri-somnia" target="blank">Uteri Somnia</a></div>
         <div class="source"><a href="/handbook/awakeners/gmurphy/">GMurphy</a></div>
         <div class="notes" markdown>hand size, keyflare, aliemus</div>
+      </div>
+  </li>
+  <li class="wheel-tierlist-item" markdown>
+      <a href="https://skeydb.com/database/wheels/a-sleepless-wish" target="blank">
+        <img src="/images/wheels/a-sleepless-wish.png" loading="lazy">
+      </a>
+      <div class="wheel-tierlist-label">
+        <div class="name"><a href="https://skeydb.com/database/wheels/a-sleepless-wish" target="blank">A Sleepless Wish</a></div>
+        <div class="source"><a href="/handbook/awakeners/gtulu/">GTulu</a></div>
+        <div class="notes" markdown>arithmetica</div>
       </div>
   </li>
   <li class="wheel-tierlist-item" markdown>

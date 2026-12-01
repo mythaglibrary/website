@@ -25,7 +25,7 @@ awakener:
   builds:
     - name: Example Build (Support)
       covenants:
-        - dream-of-medicine
+        - doom-recurring
         - burial-grounds-sighs
       covenants_note: (Any support)
       wheels:

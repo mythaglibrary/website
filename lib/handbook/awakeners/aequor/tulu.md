@@ -43,6 +43,7 @@ awakener:
   works_well_with:
     - miryam
     - gmurphy
+    - gtulu
     - goliath
     - aurita
 ---
@@ -53,7 +54,7 @@ At E1, Tulu can deal AOE damage to all enemies with Abyss Order, which makes him
 
 ### Lemurians
 
-In [Astral Reign](/handbook/storylines#astral-reign-arc-2) stages, the Lemurian characters get huge buffs from their soulforge talents when used together. These are [Faros](/handbook/awakeners/faros/), [Goliath](/handbook/awakeners/goliath/), [Miryam](/handbook/awakeners/miryam/), [Tulu](/handbook/awakeners/tulu/), and [GMurphy](/handbook/awakeners/gmurphy/).
+In [Astral Reign](/handbook/storylines#astral-reign-arc-2) stages, the Lemurian characters get huge buffs from their soulforge talents when used together. These are [Faros](/handbook/awakeners/faros/), [Goliath](/handbook/awakeners/goliath/), [Miryam](/handbook/awakeners/miryam/), [Tulu](/handbook/awakeners/tulu/), [GMurphy](/handbook/awakeners/gmurphy/), and [GTulu](/handbook/awakeners/gtulu/).
 
 E1 Tulu is a good secondary DPS for supporting [GMurphy](/handbook/awakeners/gmurphy/), as she has trouble dealing with multiple enemies at once. Tulu also contributes Tentacle DMG, and his soulforge talent grants a unique damage multiplier.
 

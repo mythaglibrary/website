@@ -47,7 +47,7 @@ awakener:
 
 Hameln is a support who generates arithmetica and cards. When roused, he gives you 2 extra arithmetica per turn. His Memory Rondo also makes a lot of Insights (0-cost cards that give 1 arithmetica and draw a card).
 
-He works well as a [keyflare bot](/handbook/team#the-almighty-keyflare-bot), since you can spend arithmetica on Memory Rondo and immediately refund it with the Insights generated.
+He works well as a [keyflare bot](/handbook/team#keyflare), since you can spend arithmetica on Memory Rondo and immediately refund it with the Insights generated.
 
 Hameln’s exalt can apply **Rondino** to command cards to double their effects. This lets you get huge value out of Memory Rondo or other cards like [GLotan](/handbook/awakeners/glotan/)’s Long Blade: Perish. At E2, it also gives an arithmetica discount.
 

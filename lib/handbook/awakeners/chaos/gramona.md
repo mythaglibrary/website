@@ -53,7 +53,7 @@ awakener:
     - hameln
 ---
 
-Ramona: Timeworn (“GRamona”) is a complex but versatile [keyflare support](/handbook/team#the-almighty-keyflare-bot). In addition to her good keyflare generation, she brings three useful abilities to the team.
+Ramona: Timeworn (“GRamona”) is a complex but versatile [keyflare support](/handbook/team#keyflare). In addition to her good keyflare generation, she brings three useful abilities to the team.
 
 Firstly, she can search your Draw Pile for any card with Sight Unbound. This isn’t as powerful as base [Ramona](/handbook/awakeners/ramona/)’s exalt, but it remains useful for teams that rely on specific cards.
 
@@ -93,7 +93,7 @@ GRamona is mainly used as a support for the specific DPS who can make use of the
 
 [Mouchette](/handbook/awakeners/mouchette/) is the biggest winner, since she can get back a Strike, Mortal Blast, and Shining Crush to repeat her burst combo. Less commonly, [Kathigu-Ra](/handbook/awakeners/kathigu-ra/) can get Hyperflare, while [GLotan](/handbook/awakeners/glotan/) can get a bunch of strikes and Long Blade: Perish.
 
-GRamona can bring back [Tawil](/handbook/awakeners/tawil/)’s discovered cards, which lets you loop whatever card you want. For instance, in a [Mono Chaos team](/handbook/team#mono-chaos-teams), you can fetch [Doll](/handbook/awakeners/doll/)'s Equivalent Exchange with [Tawil](/handbook/awakeners/tawil/), and use GRamona to replay it every turn for shields and healing.
+GRamona can bring back [Tawil](/handbook/awakeners/tawil/)’s discovered cards, which lets you loop whatever card you want. For instance, in a [Mono Chaos team](/handbook/team#mono-chaos), you can fetch [Doll](/handbook/awakeners/doll/)'s Equivalent Exchange with [Tawil](/handbook/awakeners/tawil/), and use GRamona to replay it every turn for shields and healing.
 
 ### DPS
 
@@ -105,6 +105,6 @@ GRamona has a powerful OE that reduces the cost of the generated cards to 0. Thi
 
 ## Important Stats
 
-GRamona is a [keyflare support](/handbook/team#the-almighty-keyflare-bot) and should be built with :skey: Keyflare Regen.
+GRamona is a [keyflare support](/handbook/team#keyflare) and should be built with :skey: Keyflare Regen.
 
 Build :crit-dmg: Crit DMG if you’re using GRamona as a DPS. You can ignore :crit-rate: Crit Rate since her E2 and [Crimson Pulse](/handbook/team#crimson-pulse) are enough to reach 100% crit chance.

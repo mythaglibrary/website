@@ -59,7 +59,7 @@ Nautila’s cards are mostly not useful. Short-Term Memory is decent if you have
 
 ## Teambuilding
 
-Nautila is most often seen in [Mono Chaos teams](/handbook/team#mono-chaos-teams), which can quickly charge her exalt with Chaos Realm Mastery. For example, she can be put in a [Tawil](/handbook/awakeners/tawil/) and [Chaos 24](/handbook/awakeners/24/) team, boosting the defensive capabilities of the supports that are already there.
+Nautila is most often seen in [Mono Chaos teams](/handbook/team#mono-chaos), which can quickly charge her exalt with Chaos Realm Mastery. For example, she can be put in a [Tawil](/handbook/awakeners/tawil/) and [Chaos 24](/handbook/awakeners/24/) team, boosting the defensive capabilities of the supports that are already there.
 
 She can also be used with shield scaling DPS, like [Alva](/handbook/awakeners/alva/) or [Sanga](/handbook/awakeners/sanga/), since her exalt is effectively a damage buff for them.
 
@@ -75,4 +75,4 @@ Nautila’s OE inflicts more damage based on your counter, improving her niche s
 
 :realm-mastery: Realm Mastery gives a miniscule buff to the counter inflicted by Nautila’s exalt. This is so insignificant that it isn’t really worth building for.
 
-However, if Nautila is in a [Mono Chaos team](/handbook/team#mono-chaos-teams), you want Realm Mastery on the team anyway for the aliemus, so it doesn’t hurt to put more RM wheels on her.
+However, if Nautila is in a [Mono Chaos team](/handbook/team#mono-chaos), you want Realm Mastery on the team anyway for the aliemus, so it doesn’t hurt to put more RM wheels on her.

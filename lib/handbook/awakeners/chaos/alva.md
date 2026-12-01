@@ -93,6 +93,8 @@ DPS Alva likes teammates who can give her more copies of Precision Slash, like [
 
 [Arachne](/handbook/awakeners/arachne/) is also a good shielder, can get multiple uses out of one Precision Slash, and boosts the damage of command cards with her pursuit.
 
+If you’re a new player, you probably don’t have a lot of good shielders. You can run Alva in an Aequor team so you get access to the consistent shields from Tranquil Sea stance.
+
 ## High Investment
 
 Alva’s OE is good for her DPS build. It grants an extra Combat Stance and Precision Slash to burst with, and lets her permanently scale Crit DMG over time.

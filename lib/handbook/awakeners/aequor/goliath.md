@@ -54,6 +54,7 @@ awakener:
   works_well_with:
     - gmurphy
     - tulu
+    - gtulu
     - miryam
     - aurita
 ---

@@ -15,7 +15,7 @@ icon: lucide/blocks
     1. Pick a character as your **main DPS**.
     2. Add 3 **supports**.
     3. Make sure you have :weak: **weakness** and :vuln: **vulnerable**.
-    4. If you finished Faded Legacy Ch. 7, one support should be a **keyflare bot** holding the covenant [Life Drain](#life-drain) and two Keyflare Regen wheels.
+    4. Make sure you have a source of **keyflare** — either a Primordia: Chaos awakener, or a **keyflare bot** holding Keyflare Regen wheels.
 
 ## The Purpose of a Team
 
@@ -233,27 +233,24 @@ A good counter team has a plan B for when the enemies don’t trigger counter. T
 
 ## What Every Team Needs
 
-### The Almighty Keyflare Bot
+### Keyflare
 
 <figure markdown="span">
   [![Life Drain](/images/covenants/life-drain--icon.png "Life Drain"){width="128" loading=lazy}](#life-drain)
   <span class="flex-center">
     ![Rewinding Time](/images/wheels/rewinding-time.png "Rewinding Time"){width="64" loading=lazy} ![Winter’s Requiem](/images/wheels/winters-requiem.png "Winter’s Requiem"){width="64" loading=lazy} ![Core Meltdown](/images/wheels/core-meltdown.png "Core Meltdown"){width="64" loading=lazy} ![Moment of Reunion](/images/wheels/moment-of-reunion.png "Moment of Reunion"){width="64" loading=lazy} ![Elevated Focus](/images/wheels/elevated-focus.png "Elevated Focus"){width="64" loading=lazy} ![Gateway of Truth](/images/wheels/gateway-of-truth.png "Gateway of Truth"){width="64" loading=lazy}
-  </span> <figcaption>So much power…</figcaption>
+  </span> <figcaption>So much power...</figcaption>
 </figure>
 
 **Keyflare** :keyflare-regen: **is the best resource in the game.** Your posse is very powerful and having a lot of keyflare lets you use it every turn. Keyflare is even more important in [Astral Reign](/handbook/storylines#astral-reign-arc-2), as you need it to [Keyflare Rouse](/handbook/storylines#keyflare-rouse).
 
-**This is what your keyflare bot is for.** The job of a keyflare bot is to hold the covenant [Life Drain](#life-drain) (unlocked after completing Faded Legacy Chapter 7) and as much Keyflare Regen as possible. This will give you keyflare at the end of each turn and whenever you play their cards.
+The easiest way to get keyflare is by making one of your characters a **keyflare bot**. Their job to hold the covenant [Life Drain](#life-drain) (unlocked after completing Faded Legacy Chapter 7) and as much Keyflare Regen as possible. This will give you keyflare at the end of each turn and whenever you play their cards.
 
-Most teams are improved by a keyflare bot. There are only a few reasons not to put [Life Drain](#life-drain) on your team:
+If the team is Caro, [Life Drain](#life-drain) has a different effect, so you can run a different covenant if you want.
 
-- Your team is Caro, so [Life Drain](#life-drain) has a different effect. You still need a keyflare bot, but you can use a different covenant set if you don’t want the embryo.
-- Your team is [Primordia: Chaos](#mono-chaos-teams), so the keyflare system is different, and you get a lot of keyflare at the start of the battle.
-- You are a speedrunner and planning to finish every battle on turn 1, so [Life Drain](#life-drain)’s end-of-turn effect will never trigger.
-- You are playing a [GMurphy](/handbook/awakeners/gmurphy/) team and your main DPS already makes tons of keyflare.
+If the team is [Primordia: Chaos](#primordia-chaos), your posse is free, and you get a lot of keyflare at the start of the battle, so you don’t need a keyflare bot.
 
-Dedicated keyflare supports like [Ramona](/handbook/awakeners/ramona/) and [Aigis](/handbook/awakeners/aigis/) scale with Keyflare Regen and don’t need any other stats to work, making them the best keyflare bots. However, any character can be a keyflare bot as long as they hold [Life Drain](#life-drain) and Keyflare Regen wheels.
+Dedicated keyflare supports like [Ramona](/handbook/awakeners/ramona/) and [Aigis](/handbook/awakeners/aigis/) scale with Keyflare Regen and don’t need any other stats to work, making them the best keyflare bots. However, any character can be a keyflare bot as long as they hold Keyflare Regen wheels.
 
 <h3 class="flex-center-inline" markdown="span">
   ![](/images/icons/effects/weakness.png){width="24" loading=lazy}
@@ -299,7 +296,7 @@ However, realms do have an impact on how a team will play. If you need to choose
 
 Here is a quick guide to what each realm means for a team.
 
-### Mono Chaos Teams
+### Mono Chaos
 
 ![](/images/realms/chaos.png){width="64" loading=lazy}
 
@@ -309,9 +306,15 @@ In Mono Chaos you don’t have a gimmick to rely on like any of the other realms
 
 **Mono Chaos isn’t a good option for new players.** It’s great if you’re a veteran player with 50 unlocked posses, OE characters, and +12 Realm Mastery wheels. It sucks if your only options from dual posse are [Voices In Your Head](https://skeydb.com/database/posses/voices-in-your-head){target="_blank"} and [Tiny Wish](https://skeydb.com/database/posses/tiny-wish){target="_blank"}.
 
-**Primordia Chaos:** Some characters like [GLotan](/handbook/awakeners/glotan/) change how Chaos mechanics work when they’re on your team. In Primordia Chaos, the normal Chaos mechanics no longer apply; keyflare generation works differently; rouses have Prepare 1 and trigger your equipped posse; and your posse button lets you combine random unlocked posses.
+### Primordia: Chaos
 
-### Teams with Aequor
+**Tons of keyflare and posses.**
+
+Some characters like [GLotan](/handbook/awakeners/glotan/) change how Chaos mechanics work when they’re on your team. In Primordia: Chaos, the way keyflare works is different; your equipped posse activates whenever you play a rouse; and your keyflare button allows you to combine random unlocked posses. You can also activate your equipped posse manually without consuming keyflare, but at the cost of charges, which must be recharged over time.
+
+Since [keyflare is the best resource in Morimens](#keyflare), Primordia: Chaos is very powerful. The only downside is that you can get unlucky with the random posses.
+
+### Aequor
 
 ![](/images/realms/aequor.png){width="64" loading=lazy}
 
@@ -323,9 +326,15 @@ Aequor gives you a free shield every turn from Tranquil Sea stance, which adds u
 
 **Passive tentacle damage is good early but weak later on.** When you’re fighting level 40+ enemies, you need big damage buffs for your end-of-turn slaps to have any impact. Spamming Tranquil Sea stance for shields is usually better than sitting in Surging Tides stance to get more tentacles.
 
-**Benthos Aequor:** Some characters like [GMurphy](/handbook/awakeners/gmurphy/) change how Aequor mechanics work when they’re on your team. In Benthos Aequor, the stances are stronger but have a 3-turn cooldown.
+### Benthos: Aequor
 
-### Teams with Caro
+**Riskier but more powerful Aequor tentacles.**
+
+Some characters like [GMurphy](/handbook/awakeners/gmurphy/) change how Aequor mechanics work when they’re on your team. In Benthos: Aequor, the tentacle stances are stronger, but cost charges to use, which must be recharged over time.
+
+Since you can’t shield every turn, this realm is more fragile than regular Aequor. However, the tentacles deal much more damage.
+
+### Caro
 
 ![](/images/realms/caro.png){width="64" loading=lazy}
 
@@ -335,11 +344,17 @@ You get a lot of free healing by using Crimson Furnace. Embryos let you exalt mo
 
 **Caro is a well-rounded realm for both newbies and veterans.** Adding [Aigis](/handbook/awakeners/aigis/) and mixing in Caro is the easiest way for new players to make a good team.
 
-**Remember that you need to build more keyflare.** The [Life Drain](#life-drain) covenant provides embryo fusion instead of keyflare, so your [keyflare bot](#the-almighty-keyflare-bot) will be less effective.
+**Remember that you need to build more keyflare.** The [Life Drain](#life-drain) covenant provides embryo fusion instead of keyflare, so your [keyflare bot](#keyflare) will be less effective.
 
-**Propagation Caro:** Some characters like [Saya](/handbook/awakeners/saya/) change how Caro mechanics work when they’re on your team. In Propagation Caro, your exalts are buffed; embryos and Realm Mastery further buff your exalts instead of providing shields and STR; and Crimson Furnace is stronger but has a 3-turn cooldown.
+### Propagation: Caro
 
-### Teams with Ultra
+**Decent sustain and supercharged exalts.**
+
+Some characters like [Saya](/handbook/awakeners/saya/) change how Caro mechanics work when they’re on your team. In Propagation: Caro, your exalts are buffed; embryos and Realm Mastery further buff your exalts instead of providing shields and STR. Crimson Furnace is more powerful, but it costs charges to use, which must be recharged over time.
+
+This realm is generally weaker than normal Caro, but it makes your characters’ exalts much more powerful. For characters with high-impact exalts like [Sanga](/handbook/awakeners/sanga/), it’s worth the tradeoff.
+
+### Ultra
 
 ![](/images/realms/ultra.png){width="64" loading=lazy}
 
@@ -349,7 +364,13 @@ Ultra gives you more cards and arithmetica, so you can do more stuff each turn. 
 
 **Pure Ultra depends on how good your characters are.** If you aren’t in Aequor or Caro, you don’t have free damage, shields, or healing — your cards are all you have. Your characters need to function all by themselves, and you might need a defensive character like [Lily](/handbook/awakeners/lily/) or [Castor](/handbook/awakeners/castor/) to survive long fights.
 
-**Singularity Ultra:** Some characters like [Arachne](/handbook/awakeners/arachne/) change how Ultra mechanics work when they’re on your team. In Singularity Ultra, your command cards are buffed; Ultra Round extends the current turn instead of starting a new turn; and Annihilation is changed to put the leftmost card from Ultra Space into your hand with a 3-turn cooldown.
+### Singularity: Ultra
+
+**Supercharged command card combos.**
+
+Some characters like [Arachne](/handbook/awakeners/arachne/) change how Ultra mechanics work when they’re on your team. In Singularity: Ultra, your command cards are buffed; Ultra Round extends the current turn instead of starting a new turn; and Annihilation is changed to take the leftmost card from Ultra Space and reduces its cost to 0. However, Annihilation now costs charges to use, which must be recharged over time.
+
+This realm is riskier and harder to play than normal Ultra, but it boosts command cards even further. It also lets you carry over temporary buffs into the Ultra Round, enabling potentially insane combos (such as with [Arachne](/handbook/awakeners/arachne/)’s pursuits).
 
 ## Choosing a Posse
 
@@ -444,7 +465,7 @@ In [Astral Reign](/handbook/storylines#astral-reign-arc-2), they can hold wheels
 
 Some supports do need a specific stat to function. For example, [Faint](/handbook/awakeners/faint/)’s exalt is stronger the more :dr: Death Resistance her wheels and covenants have. In this case you should obviously give her as much death resistance as possible.
 
-**Remember to have a [keyflare bot](#the-almighty-keyflare-bot) holding [Life Drain](#life-drain)!**
+**Remember to have a [keyflare bot](#keyflare) holding [Life Drain](#life-drain)!**
 
 **Example SSR wheels:** [Dusk and Dawn](https://skeydb.com/database/wheels/dusk-and-dawn){target="_blank"}, [Incalculable Factor](https://skeydb.com/database/wheels/incalculable-factor){target="_blank"}
 
@@ -501,14 +522,14 @@ Start by making one of each covenant set you’re going to use. When you’re a 
 <div class="grid cards" markdown>
   <span class="grid-1/1/1">
     <span>**Source** <br /> Verboten Covenant <br /> *(Faded Legacy Ch. 7)*</span>
-    <span>**Used by** <br /> Your [keyflare bot](#the-almighty-keyflare-bot)</span>
+    <span>**Used by** <br /> Your [keyflare bot](#keyflare)</span>
     <span style="padding: 0 4px; background-color: var(--md-highlight-yes)">**Team Unique?** <br /> Yes</span>
   </span>
 </div>
 
 Gives keyflare every turn, or embryo fusion in Caro teams.
 
-[As you know](#the-almighty-keyflare-bot), this is one of the best covenant sets. In Caro it’s less good, but usually still better than other options.
+[As you know](#keyflare), this is one of the best covenant sets. In Caro it’s less good, but usually still better than other options.
 
 Build as much :skey: Keyflare Regen as possible.
 
@@ -590,7 +611,7 @@ Prioritize :crit-dmg: Crit DMG, :crit-rate: Crit Rate, and :skey: Keyflare Regen
   </span>
 </div>
 
-Gives crit rate when you activate your posse. (You have a [keyflare bot](#the-almighty-keyflare-bot), right?)
+Gives crit rate when you activate your posse. (You have a [keyflare bot](#keyflare), right?)
 
 If you haven’t unlocked [April Tribute](#april-tribute), this is the next best option. It’s also better in fights where enemies spend most of the fight below 75% HP, such as bosses that have death resistance or giant HP bars.
 
@@ -765,7 +786,7 @@ Almost useless in [Astral Reign](/handbook/storylines#astral-reign-arc-2) due to
 
 Generates keyflare the first 3 times the wielder hits each turn.
 
-This is a good covenant set, but it only works on supports that attack a lot, and they need to crit to make the most of it. It also costs Sediment, making it an expensive set to build.
+This is a good covenant set, but it only works on supports that attack a lot. It also costs Sediment, making it an expensive set to build.
 
 Not a good DPS set because it doesn’t actually increase damage.
 
@@ -787,6 +808,25 @@ Not a good DPS set because it doesn’t actually increase damage.
 Buffs command cards, but makes the wielder’s exalt cost more.
 
 For most DPS, this is a lower-damage option than [April Tribute](#april-tribute). Specific characters like [Kathigu-Ra](/handbook/awakeners/kathigu-ra/) and [Salvador](/handbook/awakeners/salvador/) can use this because they also benefit from the shielding and healing boost.
+
+#### Lunawright
+
+<p class="flex-center" markdown="span">
+  ![](/images/covenants/lunawright--icon.png){width="136" loading=lazy}
+  ![](/images/covenants/lunawright.png){width="96" loading=lazy}
+</p>
+
+<div class="grid cards" markdown>
+  <span class="grid-1/1/1">
+    <span>**Source** <br /> Store <br /> *(Sediment)*</span>
+    <span>**Used by** <br /> Supports with Resonance</span>
+    <span style="padding: 0 4px; background-color: var(--md-highlight-yes)">**Team Unique?** <br /> Yes</span>
+  </span>
+</div>
+
+Generates aliemus for other characters when the wielder triggers Resonance.
+
+[GTulu](/handbook/awakeners/gtulu/) is the only character who wants this. [Xu](/handbook/awakeners/xu/) can technically use it, but other covenants are usually better on her.
 
 #### Photosynthesis Ritual
 
@@ -881,9 +921,28 @@ Usually paired with the SR wheel [The Land of Nonexistence](https://skeydb.com/d
 
 Buffs the wielder’s exalt, but makes your posse cost more keyflare.
 
-Theoretically better than [April Tribute](#april-tribute) for characters like [Sorel](/handbook/awakeners/sorel/), but the drawback is very annoying. It’s like the anti-[Life Drain](#life-drain).
+Most of the time, [April Tribute](#april-tribute) is better, as the drawback on this covenant is very annoying. It’s like the anti-[Life Drain](#life-drain).
 
-Usable if you don’t mind having to work harder for your keyflare.
+It’s usable on characters like [Sorel](/handbook/awakeners/sorel/), where the exalt is powerful enough that giving up a posse or two is worth it.
+
+#### Doom Recurring
+
+<p class="flex-center" markdown="span">
+  ![](/images/covenants/doom-recurring--icon.png){width="136" loading=lazy}
+  ![](/images/covenants/doom-recurring.png){width="96" loading=lazy}
+</p>
+
+<div class="grid cards" markdown>
+  <span class="grid-1/1/1">
+    <span>**Source** <br /> Store <br /> *(Lightless)*</span>
+    <span>**Used by** <br /> Supports that use pursuits</span>
+    <span style="padding: 0 4px; background-color: var(--md-highlight-yes)">**Team Unique?** <br /> Yes</span>
+  </span>
+</div>
+
+Increases the Base DMG of the wielder's pursuit, and makes it grant a (DMG amplification)[#dmg-amplification-base-dmg] buff.
+
+[Arachne](/handbook/awakeners/arachne/) is the only character who wants this covenant. [Vortice](/handbook/awakeners/vortice/) doesn't benefit from it, since her pursuit is Fixed DMG. [Mouchette](/handbook/awakeners/mouchette/) can technically use it, but she benefits much more from [April Tribute](#april-tribute) or any DPS covenant.
 
 #### Cursed Rabbit
 
@@ -922,3 +981,22 @@ This set is expensive because it costs D-Jewels, which are needed for Dreamshard
 Essentially a budget [Madness Omen](/handbook/resources#madness-omen), this gives the wielder aliemus in the first fight. It also gives a very tiny amount over time.
 
 This set is expensive because it costs D-Jewels, which are needed for Dreamshards and other key materials. Since it’s at best a sidegrade compared to other options, it’s hard to recommend.
+
+#### Mare Cogitans
+
+<p class="flex-center" markdown="span">
+  ![](/images/covenants/mare-cogitans--icon.png){width="136" loading=lazy}
+  ![](/images/covenants/mare-cogitans.png){width="96" loading=lazy}
+</p>
+
+<div class="grid cards" markdown>
+  <span class="grid-1/1/1">
+    <span>**Source** <br /> Store <br /> *(D-Jewels)*</span>
+    <span>**Used by** <br /> Supports that inflict corrosion</span>
+    <span style="padding: 0 4px; background-color: var(--md-highlight-yes)">**Team Unique?** <br /> Yes</span>
+  </span>
+</div>
+
+Increases the corrosion inflicted by the wielder, and makes it also apply STR down.
+
+This is a good set for certain characters like [Vivian](/handbook/awakeners/vivian/). However, it’s expensive because it costs D-Jewels, which are needed for Dreamshards and other key materials. Make sure you actually need this to clear higher difficulties before you start building it.
