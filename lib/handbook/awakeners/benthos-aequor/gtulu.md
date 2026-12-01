@@ -93,11 +93,11 @@ If you form certain combinations, Stars Surge hits extra times:
 
 It doesn't matter what order you play the stars in.
 
-You can spend your Etched Memory stacks, shown in place of arithmetica, to play **Runes**. This lets you modify your hand to set up better Stars Surge combos. You can play Runes any time in between playing Asterisms. If you have E2 GTulu, Runes are cheaper to play if you've already played two Asterisms in the turn.
+You can spend your Etched Memory stacks, shown in place of arithmetica, to play **Runes**. This lets you modify your hand to set up better Stars Surge combos. You can play Runes any time in between playing Asterisms. If you have E2 GTulu, Runes are cheaper to play if you’ve already played two Asterisms in the turn.
 
 ### Morimens
 
-After Tulu: Theophany dies, or after 6 turns have passed, he will use his final attack, Morimens, dealing a big chunk of damage to all enemie, stunning them if he’s E3, and then peace out.
+After Tulu: Theophany dies, or after 6 turns have passed, he will use his final attack, Morimens, dealing a big chunk of damage to all enemies, stunning them if he’s E3, and then peace out.
 
 After this, you heal back to full HP and get back your old deck, minus GTulu’s cards. You then continue the fight with the remaining 3 awakeners, with a bonus Stars Surge from GTulu at the start of each turn.
 
