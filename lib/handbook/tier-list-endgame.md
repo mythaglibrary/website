@@ -116,6 +116,24 @@ Given enough investment and support, these characters can reliably reach the ~10
       </a>
     </li>
     <li>
+      <a href="/handbook/awakeners/nymphaea/" class="tierlist-standard-unit">
+        <img src="/images/awakeners/chaos/nymphaea--mini.png" loading="lazy">
+        <div class="tierlist-label">
+          <div class="name">Nymphaea</div>
+          <div class="enlighten">AA</div>
+        </div>
+      </a>
+    </li>
+    <li>
+      <a href="/handbook/awakeners/liz/" class="tierlist-standard-unit">
+        <img src="/images/awakeners/ultra/liz--mini.png" loading="lazy">
+        <div class="tierlist-label">
+          <div class="name">Liz</div>
+          <div class="enlighten">AA</div>
+        </div>
+      </a>
+    </li>
+    <li>
       <a href="/handbook/awakeners/kathigu-ra/">
         <img src="/images/awakeners/chaos/kathigu-ra--mini.png" loading="lazy">
         <div class="tierlist-label">
@@ -129,15 +147,6 @@ Given enough investment and support, these characters can reliably reach the ~10
         <img src="/images/awakeners/chaos/mouchette--mini.png" loading="lazy">
         <div class="tierlist-label">
           <div class="name">Mouchette</div>
-          <div class="enlighten">AA</div>
-        </div>
-      </a>
-    </li>
-    <li>
-      <a href="/handbook/awakeners/nymphaea/" class="tierlist-standard-unit">
-        <img src="/images/awakeners/chaos/nymphaea--mini.png" loading="lazy">
-        <div class="tierlist-label">
-          <div class="name">Nymphaea</div>
           <div class="enlighten">AA</div>
         </div>
       </a>
@@ -201,15 +210,6 @@ Given enough investment and support, these characters can reliably reach the ~10
         <img src="/images/awakeners/ultra/daffodil--mini.png" loading="lazy">
         <div class="tierlist-label">
           <div class="name">Daffodil</div>
-          <div class="enlighten">AA</div>
-        </div>
-      </a>
-    </li>
-    <li>
-      <a href="/handbook/awakeners/liz/" class="tierlist-standard-unit">
-        <img src="/images/awakeners/ultra/liz--mini.png" loading="lazy">
-        <div class="tierlist-label">
-          <div class="name">Liz</div>
           <div class="enlighten">AA</div>
         </div>
       </a>
