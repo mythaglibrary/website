@@ -39,7 +39,7 @@ awakener:
             note: (Any support)
         astral_reign:
           - id: a-sleepless-wish
-          - id: elevated-focus
+          - id: mind-barrier
             note: (Any support or Aliemus Regen)
   suggested_posses:
     - id: the-unfallen-throne
