@@ -3,7 +3,7 @@ title: Daffodil
 description: Builds, strategy, and gameplay tips for the Morimens character Daffodil.
 template: awakeners/awakener.html
 awakener:
-  tagline: Counter & Poison Combo Witch
+  tagline: Head-Hunting Card Combo DPS
   roles:
     - Temp. Counter
     - Poison
@@ -24,8 +24,8 @@ awakener:
   builds:
     - name: Example Build (DPS)
       covenants:
-        - april-tribute
         - steppenwolf
+        - april-tribute
       wheels:
         early_game:
           - id: elevated-focus
@@ -47,7 +47,7 @@ awakener:
     - nautila
 ---
 
-Daffodil is a burst DPS with high-damage command cards. She grows in power the more enemies she kills, and her Thousand Mirage enables powerful poison and counter combos.
+Daffodil is a burst DPS who kills enemies with high-damage command cards. She grows in power the more enemies she kills, and her Thousand Mirage enables powerful poison and counter combos.
 
 In addition to damage, Daffodil can inflict vulnerable, boost teamwide Crit Rate, and access many supportive effects with Thousand Mirage. She is the only character in the game that can speed up your Ultra Round.
 
@@ -59,23 +59,21 @@ Every time Daffodil inflicts the killing blow on an enemy, Skull Reaver permanen
 
 ### Thousand Mirage
 
-**Thousand Mirage**, the card you get from Daffodil’s exalt, is the biggest source of damage in her kit.
-
-In high-difficulty stages where enemies have too much HP to kill in one shot, or in short stages where you can’t get many last hits with Daffodil, Thousand Mirage is her main source of damage.
+**Thousand Mirage**, the card you get from Daffodil’s exalt, is a powerful source of both damage and utility.
 
 When you use Daffodil’s exalt, you can choose a card from the following options:
 
-- A 0-cost attack that inflicts **poison**, has an orison, and counts as a kill for Skull Reaver and her E2;
+- A 0-cost attack that inflicts **poison** and has an orison, and in [Astral Reign](/handbook/storylines#astral-reign-arc-2), counts as a kill for Skull Reaver and her E2;
 - A 2-cost attack that generates **temporary counter** and has an orison, plus a small bonus effect;
-- A 4-cost attack that deals **high upfront damage** and has an advanced orison, plus a large bonus effect.
+- A 4-cost attack that deals **high upfront damage** and has an advanced orison, plus a large bonus effect, and in [Astral Reign](/handbook/storylines#astral-reign-arc-2), hits twice against low-HP enemies.
 
 All of these options are useful at different times. Playing Daffodil is about understanding what to pick in any given situation.
 
-The **0-cost Mirage** helps Daffodil stack Skull Reaver and her E2 in the first fight. Against bosses with a lot of HP, it’s her best source of sustained damage. It also doesn’t cost any arithmetica, making it easier to fit into awkward turns.
+The **0-cost Mirage** is very important in [Astral Reign](/handbook/storylines#astral-reign-arc-2) stages, as it helps Daffodil quickly ramp up her Crit Rate and Skull Reaver damage in the first fight. It’s also a good source of sustained damage in long fights, and a good way to access supportive orisons.
 
 The **2-cost Mirage** is the strongest source of temporary counter in the game. It can do a lot of damage to enemies with multihit intentions. If you have a character that converts counter into damage like [Pandia](/handbook/awakeners/pandia/) or [OE Nautila](/handbook/awakeners/nautila/), this Mirage gives them a lot of ammunition.
 
-The **4-cost Mirage** has the highest Base DMG, which makes it good for securing kills and getting last hits on mobs. The bonus effects are also quite potent, and can do things like nullify enemy STR or make you immune to incoming debuffs.
+The **4-cost Mirage** has the highest Base DMG, which makes it good for securing kills and getting last hits on mobs. In [Singularity: Ultra](/handbook/teams#singularity-ultra), you can use Annihilation to play it from Ultra Space for 0 arithmetica. The bonus effects are also quite potent, and can do things like nullify enemy STR or make you immune to incoming debuffs.
 
 ## How to Play
 
@@ -87,9 +85,9 @@ Against elites and bosses, try to set up combo turns with Daffodil’s Thousand 
 
 Daffodil needs a lot of setup and aliemus to function, and she doesn’t have much defense built into her kit. Her supports need to solve these problems.
 
-[Arachne](/handbook/awakeners/arachne/) is Daffodil’s best teammate, as she provides a lot of shields and [DMG amplification](/handbook/team#dmg-amplification-base-dmg), while boosting the effectiveness of command cards. Arachne’s rouse also lets you double-play cards from Ultra Space, which lets you get a lot more Thousand Mirages out of one Daffodil exalt.
+[Arachne](/handbook/awakeners/arachne/) is Daffodil’s best teammate, as she provides a lot of shields and [DMG amplification](/handbook/team#dmg-amplification-base-dmg), while boosting the Final DMG of command cards. Arachne’s rouse also lets you manipulate Ultra Space and double-play cards with Annihilation, which lets you get a lot more Thousand Mirages out of one Daffodil exalt, and can even speed up your Ultra Round if you use Daffodil’s exalt after Annihilating a Thousand Mirage.
 
-[Vivian](/handbook/awakeners/vivian/) provides aliemus, corrosion, and crit buffs, which are all very beneficial to Daffodil, especially in early fights where her E2 and Skull Reaver aren’t stacked.
+[Vivian](/handbook/awakeners/vivian/) provides Primordia: Chaos, aliemus, corrosion, and crit buffs, which are all very beneficial to Daffodil, especially in early fights where her E2 and Skull Reaver aren’t stacked.
 
 [GDoll](/handbook/awakeners/gdoll/) helps with Daffodil’s aliemus issues, gives [DMG amplification](/handbook/team#dmg-amplification-base-dmg) buffs, has decent healing, and can trigger the poison from Daffodil’s 0-cost Mirages.
 
@@ -101,7 +99,7 @@ In addition, [Winkle](/handbook/awakeners/winkle/) is a good aliemus battery who
 
 ## High Investment
 
-Daffodil’s OE gives you three Thousand Mirages instead of one. This significantly raises her damage ceiling, and enables huge damage turns if you can line up her cards against the boss intentions.
+Daffodil’s OE gives you three Thousand Mirages instead of one. This lets her ramp very quickly with 0-cost Mirages, and significantly raises her damage ceiling with 2-cost and 4-cost Mirages.
 
 Her AA puts a free card into Ultra Space, which speeds up your Ultra Round by one turn and lets you burst faster.
 
