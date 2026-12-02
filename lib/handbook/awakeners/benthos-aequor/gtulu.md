@@ -52,13 +52,14 @@ awakener:
     - miryam
     - tulu
     - goliath
+    - anyone
 ---
 
 !!! warning "NEW UNIT DISCLAIMER"
 
     New unit, we are still testing! All builds and info are subject to change!
 
-Tulu: Godking ("GTulu") is a support who transforms during the boss battle, giving you extra lives and bonus attacks.
+Tulu: Godking ("GTulu") is a support who transforms during the boss battle, giving you extra lives and powerful bonus attacks.
 
 In his normal form, he's a rather clunky support. He provides a crit buff with his exalt, and can apply weakness or vulnerable if you trigger his Resonance. He can also deal AOE damage with Great Old Decree if you have a lot of tentacles.
 
@@ -68,7 +69,7 @@ In his normal form, he's a rather clunky support. He provides a crit buff with h
 
 During the boss fight, GTulu gains stacks of **Etched Memory** when his teammates are roused. You can also farm Etched Memory stacks during the exploration by rousing GTulu and using his teammates’ exalts.
 
-When you die for the first time in the boss fight, GTulu unlocks his true power. He will come back as **Tulu: Theophany** and fight the boss by himself. He’s more powerful in this form the more Etched Memory stacks you have, and he gains more HP the longer you survived before the transformation.
+At the end of turn 6 of the boss fight, or when you die for the first time, GTulu unlocks his true power. He will come back as **Tulu: Theophany** and fight the boss by himself. He’s more powerful in this form the more Etched Memory stacks you have, and he gains more HP the longer you survived before the transformation.
 
 (During the boss fight, GTulu also inflicts the **Erosion** debuff on himself, which causes you to take damage, in case you weren’t dying fast enough. What a nice guy.)
 
@@ -117,15 +118,19 @@ GTulu’s normal form doesn’t do much. He can contribute some buffs and a bit 
 
 Once at the boss, GTulu starts pulling his weight. Try to stall as long as possible, so Tulu: Theophany has more Max HP. Then use your Asterisms to deal as much damage as possible before the timer runs out.
 
-At low levels, Tulu: Theophany deals a ton of Fixed DMG and can basically solo boss fights. In hard mode and high-difficulty D-Effect Zone, he won't deal enough damage by himself, so you should focus on generating Tentacle DMG to boost your team.
+At low levels, Tulu: Theophany deals a ton of Fixed DMG and can basically solo boss fights. In hard mode and high-difficulty D-Effect Zone, he won't deal enough damage by himself, so you should make sure the rest of your team can deal the remaining damage.
 
 ## Teambuilding
+
+GTulu is a very flexible support, and fits into any team that needs extra help during boss fights.
 
 If you're a new player, GTulu is essentially a “beat the boss for free” card. The rest of your team can be any 3 characters who can clear normal enemies. GTulu will solo every boss until Chapter 9 by himself.
 
 In [Astral Reign](/handbook/storylines#astral-reign-arc-2) stages, GTulu works best in an all-Lemurian team with [GMurphy](/handbook/awakeners/gmurphy/) and [Miryam](/handbook/awakeners/miryam/). The last slot is usually [Tulu](/handbook/awakeners/tulu/), who helps with clearing normal enemies. If you don't need Tulu’s AOE, [Goliath](/handbook/awakeners/goliath/) provides more burst damage.
 
-Outside of Lemurian teams, you can use GTulu as a support purely for the extra HP bars in boss fights, like a way cooler [Celeste](/handbook/awakeners/celeste/). At E3, his final attack stuns the boss, buying an extra turn of time.
+He also fits into [Corposant](/handbook/awakeners/corposant/) teams, [Vortice](/handbook/awakeners/vortice/) teams, [Sanga](/handbook/awakeners/sanga/) teams, and really any team that has room for an Aequor character.
+
+If your GTulu is underleveled, you can use him as a support just for the extra HP bars in boss fights, like a cooler [Celeste](/handbook/awakeners/celeste/). At E3, his final attack stuns the boss, buying an extra turn of time.
 
 ## High Investment
 
