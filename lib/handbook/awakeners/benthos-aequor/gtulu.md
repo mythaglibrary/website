@@ -92,7 +92,9 @@ If you form certain combinations, Stars Surge hits extra times:
 * Three stars of different colors add +3 hits.
 * Three stars of the same color add +6 hits. They also grant extra damage (red), shield (blue), or Tentacle DMG (yellow).
 
-It doesn't matter what order you play the stars in.
+You can play the stars in any order. It doesn’t matter for calculating the extra hits.
+
+### Runes
 
 You can spend your Etched Memory stacks, shown in place of arithmetica, to play **Runes**. This lets you modify your hand to set up better Stars Surge combos.
 

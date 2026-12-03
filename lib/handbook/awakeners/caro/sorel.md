@@ -39,6 +39,7 @@ awakener:
     - pickman
     - thais
     - gmurphy
+    - gtulu
     - celeste
 ---
 
@@ -62,7 +63,7 @@ The number one support for Sorel is [Pickman](/handbook/awakeners/pickman/). Pic
 
 If you don’t have or can’t spare either of these characters, you can use other embryo generators, like [Aigis](/handbook/awakeners/aigis/), [Agrippa](/handbook/awakeners/agrippa/), or [Leigh](/handbook/awakeners/leigh/); and other supports for buffing her damage, like [Clementine](/handbook/awakeners/clementine/), [Saya](/handbook/awakeners/saya/), or [Vivian](/handbook/awakeners/vivian/).
 
-Sorel works best in Aequor/Caro teams, since every hit of her exalt will be followed up by a tentacle attack in Raging Waves stance. Good Aequor teammates to bring include [GMurphy](/handbook/awakeners/gmurphy/), [Murphy](/handbook/awakeners/murphy/), and [Celeste](/handbook/awakeners/celeste/).
+Sorel works best in Aequor/Caro teams, since every hit of her exalt will be followed up by a tentacle attack in Raging Waves stance. Good Aequor teammates to bring include [GMurphy](/handbook/awakeners/gmurphy/), [GTulu](/handbook/awakeners/gtulu/), [Murphy](/handbook/awakeners/murphy/), and [Celeste](/handbook/awakeners/celeste/).
 
 ## High Investment
 
