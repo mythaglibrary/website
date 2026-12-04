@@ -14,13 +14,14 @@ awakener:
     - Pierce DMG
   ranks:
     dps:
-      - tier: D
-        note: Meme Tier
+      - tier: C
+        note: Not Recommended
     support:
       - tier: B
         note: Role Player
   stopping_points:
-    - 'E0, E2, OE'
+    - 'Support: E0, E2, OE'
+    - 'DPS: E3, OE, AA'
   builds:
     - name: Example Build (Keyflare Support)
       covenants:

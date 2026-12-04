@@ -15,8 +15,8 @@ awakener:
     - Pierce DMG
   ranks:
     dps:
-      - tier: B+
-        note: Great in Normal Difficulty
+      - tier: A
+        note: Viable with Scraps
     support:
       - tier: A
         note: Game Changing

@@ -16,13 +16,11 @@ awakener:
     - AOE
   ranks:
     dps:
-      - tier: C
-        note: Not Recommended
       - tier: S
-        note: against bosses
+        note: Newbie Solo Carry
     support:
-      - tier: A
-        note: Game Changing
+      - tier: S
+        note: Newbie Solo Carry
   stopping_points:
     - 'Support: E0, E3, OE'
     - 'DPS: E1, E3, OE'
@@ -116,17 +114,17 @@ If you run GTulu in a Lemurian team, his Theophany form gets stronger, and he pr
 
 ## How to Play
 
-GTulu’s normal form doesn’t do much. He can contribute some buffs and a bit of AOE damage, but realistically, he will need to be carried by his team.
+GTulu’s normal form doesn’t do much. He can contribute some buffs and AOE damage, but realistically, he will need to be carried by his team.
 
 Once at the boss, GTulu starts pulling his weight. Try to stall as long as possible, so Tulu: Theophany has more Max HP. Then use your Asterisms to deal as much damage as possible before the timer runs out.
 
-At low levels, Tulu: Theophany deals a ton of Fixed DMG and can basically solo boss fights. In hard mode and high-difficulty D-Effect Zone, he won't deal enough damage by himself, so you should make sure the rest of your team can deal the remaining damage.
+At low levels, Tulu: Theophany deals a ton of Fixed DMG and can basically solo boss fights. In hard mode and high-difficulty D-Effect Zone, he might not deal enough damage by himself, so you should make sure the rest of your team can deal the remaining damage.
 
 ## Teambuilding
 
 GTulu is a very flexible support, and fits into any team that needs extra help during boss fights.
 
-If you're a new player, GTulu is essentially a “beat the boss for free” card. The rest of your team can be any 3 characters who can clear normal enemies. GTulu will solo every boss until Chapter 9 by himself.
+If you're a new player, GTulu is essentially a “beat the boss for free” card. The rest of your team can be any 3 characters who can clear normal enemies. GTulu will solo every boss by himself.
 
 In [Astral Reign](/handbook/storylines#astral-reign-arc-2) stages, GTulu works best in an all-Lemurian team with [GMurphy](/handbook/awakeners/gmurphy/) and [Miryam](/handbook/awakeners/miryam/). The last slot is usually [Tulu](/handbook/awakeners/tulu/), who helps with clearing normal enemies. If you don't need Tulu’s AOE, [Goliath](/handbook/awakeners/goliath/) provides more burst damage.
 

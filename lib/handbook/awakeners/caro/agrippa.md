@@ -11,8 +11,8 @@ awakener:
     - Shields
   ranks:
     dps:
-      - tier: B
-        note: Viable with Support
+      - tier: C
+        note: Not Recommended
     support:
       - tier: B
         note: Role Player

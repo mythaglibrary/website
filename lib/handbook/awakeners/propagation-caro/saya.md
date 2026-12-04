@@ -20,7 +20,7 @@ awakener:
         note: ???
     support:
       - tier: S
-        note: Meta Defining
+        note: Newbie Solo Carry
   stopping_points:
     - 'E0, E1, E3'
   builds:

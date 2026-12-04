@@ -14,8 +14,8 @@ awakener:
     - Vulnerable
   ranks:
     dps:
-      - tier: B+
-        note: Great in Normal Difficulty
+      - tier: B
+        note: Viable with Support
     support:
       - tier: A
         note: Game Changing

@@ -14,8 +14,8 @@ awakener:
     - Crit Rate
   ranks:
     dps:
-      - tier: B+
-        note: Great in Normal Difficulty
+      - tier: A
+        note: Viable with Scraps
     support:
       - tier: B
         note: Role Player

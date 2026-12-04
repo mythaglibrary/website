@@ -10,8 +10,8 @@ awakener:
     - Remove Enemy Counter
   ranks:
     dps:
-      - tier: C
-        note: Not Recommended
+      - tier: B
+        note: Viable with Support
     support:
       - tier: C+
         note: Niche Role

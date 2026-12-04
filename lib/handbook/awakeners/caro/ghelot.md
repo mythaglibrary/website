@@ -13,7 +13,7 @@ awakener:
   ranks:
     dps:
       - tier: A
-        note: Great in Hard Difficulty
+        note: Viable with Scraps
     support:
       - tier: C+
         note: Niche Role

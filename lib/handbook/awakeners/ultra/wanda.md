@@ -15,8 +15,8 @@ awakener:
       - tier: C
         note: Not Recommended
     support:
-      - tier: C+
-        note: Niche Role
+      - tier: B
+        note: Role Player
   stopping_points:
     - 'E0, E2, E3, OE, AA'
   builds:
@@ -46,7 +46,9 @@ awakener:
 
 Wanda is a defensive cornerstone for [counter teams](/handbook/team#counter). She shields, inflicts a lot of STR down, and can turn enemy attacks into multihits.
 
-Unlike weakness, STR down scales with your levels, and its usefulness varies widely depending on the enemies you’re facing. For example, if the enemies only attack in single big hits, STR down is useless. This makes Wanda a very situational character, who needs high levels to stay relevant in the mid- to late-game, and is only really useful when the stage plays to her strengths.
+Unlike weakness, STR down scales with your levels, and its usefulness varies widely depending on the enemies you’re facing. For example, if the enemies only attack in single big hits, STR down is useless.
+
+This makes Wanda a very situational character. While she’s fine in story mode and low-difficulty stages, at endgame she fluctuates between amazing and useless depending on the stage.
 
 ### Dreamlure
 

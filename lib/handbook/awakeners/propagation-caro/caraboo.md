@@ -15,11 +15,11 @@ awakener:
     - STR
   ranks:
     dps:
-      - tier: B+
-        note: Great in Normal Difficulty
+      - tier: A
+        note: Viable with Scraps
     support:
       - tier: S
-        note: Meta Defining
+        note: Newbie Solo Carry
   stopping_points:
     - 'Support: Any'
     - 'DPS: E1, E3'

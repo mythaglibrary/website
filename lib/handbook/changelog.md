@@ -8,6 +8,7 @@ icon: lucide/file-clock
 
 | Date | Notes |
 | --: | :-- |
+| **4 Dec 2026** | Reworked the newbie tier list with a more useful ranking method. Re-tiered all units. GTulu is now S tier in both lists lol. |
 | **3 Dec 2026** | Clarified Daffodil and GTulu guide wording. Added a mention of GTulu in Sorel’s guide. |
 | **2 Dec 2026** | Updated GTulu guide with info on non-Lemurian comps. Edited Daff guide. |
 | **1 Dec 2026** | 3RD ANNIVERSARY UPDATE. Updated all pages. Added Origin of Time guide. Updated realm overview. Added new covenants. Added GTulu tier ranking and guide. Added his wheel to the tier list. Moved E2 Daff up to B+ tier dps for newbies. Moved AA Nymphaea, AA Daff, and AA Liz up to B tier dps for endgame. Updated Alva, Miryam, Goliath, Tulu, GMurphy, Castor, Daffodil, and Wanda guides. Updated Tawil, Vivian, and Arachne builds. |

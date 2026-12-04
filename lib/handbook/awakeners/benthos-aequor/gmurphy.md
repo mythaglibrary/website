@@ -15,10 +15,8 @@ awakener:
     - Sacrifice
   ranks:
     dps:
-      - tier: B+
-        note: Great in Normal Difficulty
       - tier: A
-        note: at OE
+        note: Viable with Scraps
     support:
       - tier: A
         note: Game Changing

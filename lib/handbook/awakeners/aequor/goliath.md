@@ -11,8 +11,8 @@ awakener:
     - Strikes
   ranks:
     dps:
-      - tier: C
-        note: Not Recommended
+      - tier: B
+        note: Viable with Support
     support:
       - tier: B
         note: Role Player

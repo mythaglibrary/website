@@ -12,7 +12,7 @@ awakener:
   ranks:
     dps:
       - tier: A
-        note: Great in Hard Difficulty
+        note: Viable with Scraps
     support:
       - tier: C
         note: Technically Usable
@@ -46,7 +46,7 @@ Kathigu-Ra (“Kath”) is a frontline battle tank. She’s a good damage dealer
 
 While Kath doesn’t deal as much damage as dedicated DPS like [Mouchette](/handbook/awakeners/mouchette/), she has the shielding and damage ramping to stay in the fight for a long time, scaling her damage higher and higher until it kills the boss.
 
-As a result, Kath is reliable and self-sufficient, and a good choice for new players who are just starting out.
+As a result, Kath is reliable and self-sufficient, and a good choice in any stage that favors [stalling](/handbook/team#stall).
 
 ### Fiamma
 

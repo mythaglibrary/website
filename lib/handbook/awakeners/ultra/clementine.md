@@ -19,7 +19,7 @@ awakener:
         note: at AA
     support:
       - tier: S
-        note: Meta Defining
+        note: Newbie Solo Carry
   stopping_points:
     - 'Support: Any, OE'
     - 'DPS: E2, AA'

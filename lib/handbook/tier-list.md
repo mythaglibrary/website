@@ -36,7 +36,7 @@ If a character isn’t listed, it means you would need a crazy reason to use the
 
 ### S (Newbie Solo Carry) {.tier .text-center style="background-color: var(--md-tier-s);"}
 
-These characters need very little help to clear Hard difficulty stages and Threat Level S in D-Zone, and are excellent support awakeners to borrow for [event stages](/handbook/resources#events) and [D-Effect Zone](/handbook/d-zone).
+These characters will effortlessly clear most stages if they’re on your team. They’re good support awakeners to borrow for [event stages](/handbook/resources#events) and [D-Effect Zone](/handbook/d-zone).
 
 <div class="awakener-index-group">
   <ul class="awakener-index-grid grid-96">
@@ -58,12 +58,20 @@ These characters need very little help to clear Hard difficulty stages and Threa
         </div>
       </a>
     </li>
+    <li>
+      <a href="/handbook/awakeners/gtulu/">
+        <img src="/images/awakeners/aequor/gtulu--mini.png" loading="lazy">
+        <div class="tierlist-label">
+          <div class="name">GTulu</div>
+        </div>
+      </a>
+    </li>
   </ul>
 </div>
 
-### A (Great in Hard Difficulty) {.tier .text-center style="background-color: var(--md-tier-a);"}
+### A (Viable with Scraps) {.tier .text-center style="background-color: var(--md-tier-a);"}
 
-These characters deal enough damage to clear Hard difficulty stages and Threat Level S in D-Zone, even with a suboptimal team.
+These characters deal enough damage to clear story stages and Threat Level S of D-Effect Zone, and they don’t need good relics or limited teammates to do so.
 
 <div class="awakener-index-group">
   <ul class="awakener-index-grid grid-96">
@@ -77,40 +85,14 @@ These characters deal enough damage to clear Hard difficulty stages and Threat L
       </a>
     </li>
     <li>
-      <a href="/handbook/awakeners/vortice/">
-        <img src="/images/awakeners/aequor/vortice--mini.png" loading="lazy">
+      <a href="/handbook/awakeners/lily/">
+        <img src="/images/awakeners/chaos/lily--mini.png" loading="lazy">
         <div class="tierlist-label">
-          <div class="name">Vortice</div>
-        </div>
-      </a>
-    </li>
-    <li>
-      <a href="/handbook/awakeners/ghelot/">
-        <img src="/images/awakeners/caro/ghelot--mini.png" loading="lazy">
-        <div class="tierlist-label">
-          <div class="name">GHelot</div>
+          <div class="name">Lily</div>
           <div class="enlighten">E3</div>
         </div>
       </a>
     </li>
-    <li>
-      <a href="/handbook/awakeners/pollux/">
-        <img src="/images/awakeners/ultra/pollux--mini.png" loading="lazy">
-        <div class="tierlist-label">
-          <div class="name">Pollux</div>
-          <div class="enlighten">E3</div>
-        </div>
-      </a>
-    </li>
-  </ul>
-</div>
-
-### B+ (Great in Normal Difficulty) {#b-plus .tier .text-center style="background-color: var(--md-tier-b-plus);"}
-
-These characters deal enough damage to clear Normal difficulty stages and Threat Level A in D-Zone, even with a suboptimal team. However, they need specific teammates or high investment to beat Threat Level S.
-
-<div class="awakener-index-group">
-  <ul class="awakener-index-grid grid-96">
     <li>
       <a href="/handbook/awakeners/tawil/">
         <img src="/images/awakeners/chaos/tawil--mini.png" loading="lazy">
@@ -121,11 +103,10 @@ These characters deal enough damage to clear Normal difficulty stages and Threat
       </a>
     </li>
     <li>
-      <a href="/handbook/awakeners/corposant/">
-        <img src="/images/awakeners/aequor/corposant--mini.png" loading="lazy">
+      <a href="/handbook/awakeners/24/">
+        <img src="/images/awakeners/chaos/24--mini.png" loading="lazy">
         <div class="tierlist-label">
-          <div class="name">Corposant</div>
-          <div class="enlighten">E3</div>
+          <div class="name">“24”</div>
         </div>
       </a>
     </li>
@@ -148,10 +129,36 @@ These characters deal enough damage to clear Normal difficulty stages and Threat
       </a>
     </li>
     <li>
+      <a href="/handbook/awakeners/vortice/">
+        <img src="/images/awakeners/aequor/vortice--mini.png" loading="lazy">
+        <div class="tierlist-label">
+          <div class="name">Vortice</div>
+        </div>
+      </a>
+    </li>
+    <li>
       <a href="/handbook/awakeners/doresain/">
         <img src="/images/awakeners/caro/doresain--mini.png" loading="lazy">
         <div class="tierlist-label">
           <div class="name">Doresain</div>
+        </div>
+      </a>
+    </li>
+    <li>
+      <a href="/handbook/awakeners/ghelot/">
+        <img src="/images/awakeners/caro/ghelot--mini.png" loading="lazy">
+        <div class="tierlist-label">
+          <div class="name">GHelot</div>
+          <div class="enlighten">E3</div>
+        </div>
+      </a>
+    </li>
+    <li>
+      <a href="/handbook/awakeners/salvador/">
+        <img src="/images/awakeners/caro/salvador--mini.png" loading="lazy">
+        <div class="tierlist-label">
+          <div class="name">Salvador</div>
+          <div class="enlighten">E2</div>
         </div>
       </a>
     </li>
@@ -173,14 +180,6 @@ These characters deal enough damage to clear Normal difficulty stages and Threat
       </a>
     </li>
     <li>
-      <a href="/handbook/awakeners/arachne/">
-        <img src="/images/awakeners/ultra/arachne--mini.png" loading="lazy">
-        <div class="tierlist-label">
-          <div class="name">Arachne</div>
-        </div>
-      </a>
-    </li>
-    <li>
       <a href="/handbook/awakeners/castor/">
         <img src="/images/awakeners/ultra/castor--mini.png" loading="lazy">
         <div class="tierlist-label">
@@ -198,14 +197,29 @@ These characters deal enough damage to clear Normal difficulty stages and Threat
         </div>
       </a>
     </li>
+    <li>
+      <a href="/handbook/awakeners/pollux/">
+        <img src="/images/awakeners/ultra/pollux--mini.png" loading="lazy">
+        <div class="tierlist-label">
+          <div class="name">Pollux</div>
+          <div class="enlighten">E3</div>
+        </div>
+      </a>
+    </li>
+    <li>
+      <a href="/handbook/awakeners/arachne/">
+        <img src="/images/awakeners/ultra/arachne--mini.png" loading="lazy">
+        <div class="tierlist-label">
+          <div class="name">Arachne</div>
+        </div>
+      </a>
+    </li>
   </ul>
 </div>
 
 ### B (Viable with Support) {.tier .text-center style="background-color: var(--md-tier-b);"}
 
-These characters deal enough damage to clear Normal difficulty stages and Threat Level A in D-Zone, but they need specific teammates or high investment to work well.
-
-Note that this doesn’t mean these characters are weak (they can all clear Threat Level SS if used properly). They’re just more difficult for new players to use.
+These characters deal enough damage to clear story stages and Threat Level S of D-Effect Zone, but they need to be supported with specific relics or limited characters to work well.
 
 <div class="awakener-index-group">
   <ul class="awakener-index-grid grid-96">
@@ -245,6 +259,14 @@ Note that this doesn’t mean these characters are weak (they can all clear Thre
       </a>
     </li>
     <li>
+      <a href="/handbook/awakeners/pandia/" class="tierlist-standard-unit">
+        <img src="/images/awakeners/chaos/pandia--mini.png" loading="lazy">
+        <div class="tierlist-label">
+          <div class="name">Pandia</div>
+        </div>
+      </a>
+    </li>
+    <li>
       <a href="/handbook/awakeners/caecus/" class="tierlist-standard-unit">
         <img src="/images/awakeners/aequor/caecus--mini.png" loading="lazy">
         <div class="tierlist-label">
@@ -262,11 +284,18 @@ Note that this doesn’t mean these characters are weak (they can all clear Thre
       </a>
     </li>
     <li>
-      <a href="/handbook/awakeners/agrippa/" class="tierlist-standard-unit">
-        <img src="/images/awakeners/caro/agrippa--mini.png" loading="lazy">
+      <a href="/handbook/awakeners/goliath/" class="tierlist-standard-unit">
+        <img src="/images/awakeners/aequor/goliath--mini.png" loading="lazy">
         <div class="tierlist-label">
-          <div class="name">Agrippa</div>
-          <div class="enlighten">E3</div>
+          <div class="name">Goliath</div>
+        </div>
+      </a>
+    </li>
+    <li>
+      <a href="/handbook/awakeners/sanga/" class="tierlist-standard-unit">
+        <img src="/images/awakeners/aequor/sanga--mini.png" loading="lazy">
+        <div class="tierlist-label">
+          <div class="name">Sanga</div>
         </div>
       </a>
     </li>
@@ -289,36 +318,11 @@ Note that this doesn’t mean these characters are weak (they can all clear Thre
       </a>
     </li>
     <li>
-      <a href="/handbook/awakeners/lily/">
-        <img src="/images/awakeners/chaos/lily--mini.png" loading="lazy">
+      <a href="/handbook/awakeners/corposant/">
+        <img src="/images/awakeners/aequor/corposant--mini.png" loading="lazy">
         <div class="tierlist-label">
-          <div class="name">Lily</div>
+          <div class="name">Corposant</div>
           <div class="enlighten">E3</div>
-        </div>
-      </a>
-    </li>
-    <li>
-      <a href="/handbook/awakeners/24/">
-        <img src="/images/awakeners/chaos/24--mini.png" loading="lazy">
-        <div class="tierlist-label">
-          <div class="name">“24”</div>
-        </div>
-      </a>
-    </li>
-    <li>
-      <a href="/handbook/awakeners/miryam/">
-        <img src="/images/awakeners/aequor/miryam--mini.png" loading="lazy">
-        <div class="tierlist-label">
-          <div class="name">Miryam</div>
-        </div>
-      </a>
-    </li>
-    <li>
-      <a href="/handbook/awakeners/salvador/">
-        <img src="/images/awakeners/caro/salvador--mini.png" loading="lazy">
-        <div class="tierlist-label">
-          <div class="name">Salvador</div>
-          <div class="enlighten">E2</div>
         </div>
       </a>
     </li>
@@ -335,7 +339,7 @@ Note that this doesn’t mean these characters are weak (they can all clear Thre
 
 ### C (Not Recommended) {.tier .text-center style="background-color: var(--md-tier-c);"}
 
-These characters need an unrealistic amount of effort for a new player to clear normal story mode with. They can be used as the main DPS in early chapters, but are better used later on as supports or secondary DPS.
+These characters are viable as DPS, but have highly specific requirements, or are otherwise difficult for new players to use. You can one of these characters as your main DPS, but you’ll have to put in extra work to make it happen.
 
 <div class="awakener-index-group">
   <ul class="awakener-index-grid grid-96">
@@ -349,26 +353,11 @@ These characters need an unrealistic amount of effort for a new player to clear 
       </a>
     </li>
     <li>
-      <a href="/handbook/awakeners/pandia/" class="tierlist-standard-unit">
-        <img src="/images/awakeners/chaos/pandia--mini.png" loading="lazy">
+      <a href="/handbook/awakeners/agrippa/" class="tierlist-standard-unit">
+        <img src="/images/awakeners/caro/agrippa--mini.png" loading="lazy">
         <div class="tierlist-label">
-          <div class="name">Pandia</div>
-        </div>
-      </a>
-    </li>
-    <li>
-      <a href="/handbook/awakeners/goliath/" class="tierlist-standard-unit">
-        <img src="/images/awakeners/aequor/goliath--mini.png" loading="lazy">
-        <div class="tierlist-label">
-          <div class="name">Goliath</div>
-        </div>
-      </a>
-    </li>
-    <li>
-      <a href="/handbook/awakeners/sanga/" class="tierlist-standard-unit">
-        <img src="/images/awakeners/aequor/sanga--mini.png" loading="lazy">
-        <div class="tierlist-label">
-          <div class="name">Sanga</div>
+          <div class="name">Agrippa</div>
+          <div class="enlighten">E3</div>
         </div>
       </a>
     </li>
@@ -389,6 +378,15 @@ These characters need an unrealistic amount of effort for a new player to clear 
       </a>
     </li>
     <li>
+      <a href="/handbook/awakeners/hameln/">
+        <img src="/images/awakeners/chaos/hameln--mini.png" loading="lazy">
+        <div class="tierlist-label">
+          <div class="name">Hameln</div>
+          <div class="enlighten">E3</div>
+        </div>
+      </a>
+    </li>
+    <li>
       <a href="/handbook/awakeners/gogier/">
         <img src="/images/awakeners/chaos/gogier--mini.png" loading="lazy">
         <div class="tierlist-label">
@@ -398,18 +396,18 @@ These characters need an unrealistic amount of effort for a new player to clear 
       </a>
     </li>
     <li>
-      <a href="/handbook/awakeners/tulu/">
-        <img src="/images/awakeners/aequor/tulu--mini.png" loading="lazy">
+      <a href="/handbook/awakeners/miryam/">
+        <img src="/images/awakeners/aequor/miryam--mini.png" loading="lazy">
         <div class="tierlist-label">
-          <div class="name">Tulu</div>
+          <div class="name">Miryam</div>
         </div>
       </a>
     </li>
     <li>
-      <a href="/handbook/awakeners/gtulu/">
-        <img src="/images/awakeners/aequor/gtulu--mini.png" loading="lazy">
+      <a href="/handbook/awakeners/tulu/">
+        <img src="/images/awakeners/aequor/tulu--mini.png" loading="lazy">
         <div class="tierlist-label">
-          <div class="name">GTulu</div>
+          <div class="name">Tulu</div>
         </div>
       </a>
     </li>
@@ -449,17 +447,25 @@ A blue bar <span style="color: var(--md-tier-standard);">■</span> means it’s
 
 If a character isn’t listed, it means you would need a crazy reason to use them as a support.
 
-### S (Meta Defining) {.tier .text-center style="background-color: var(--md-tier-s);"}
+### S (Newbie Solo Carry) {.tier .text-center style="background-color: var(--md-tier-s);"}
 
-These characters are extremely powerful supports that are good in many different teams. As a new player, you should strongly consider investing in them.
+These supports are extremely powerful at low levels. If you have one of them in your team, you will probably clear story stages and Threat Level S of D-Effect Zone without much difficulty.
 
 <div class="awakener-index-group">
   <ul class="awakener-index-grid grid-96">
     <li>
-      <a href="/handbook/awakeners/thais/">
-        <img src="/images/awakeners/caro/thais--mini.png" loading="lazy">
+      <a href="/handbook/awakeners/vivian/">
+        <img src="/images/awakeners/chaos/vivian--mini.png" loading="lazy">
         <div class="tierlist-label">
-          <div class="name">Thais</div>
+          <div class="name">Vivian</div>
+        </div>
+      </a>
+    </li>
+    <li>
+      <a href="/handbook/awakeners/gtulu/">
+        <img src="/images/awakeners/aequor/gtulu--mini.png" loading="lazy">
+        <div class="tierlist-label">
+          <div class="name">GTulu</div>
         </div>
       </a>
     </li>
@@ -488,15 +494,6 @@ These characters are extremely powerful supports that are good in many different
       </a>
     </li>
     <li>
-      <a href="/handbook/awakeners/horla/">
-        <img src="/images/awakeners/ultra/horla--mini.png" loading="lazy">
-        <div class="tierlist-label">
-          <div class="name">Horla</div>
-          <div class="enlighten">E1</div>
-        </div>
-      </a>
-    </li>
-    <li>
       <a href="/handbook/awakeners/arachne/">
         <img src="/images/awakeners/ultra/arachne--mini.png" loading="lazy">
         <div class="tierlist-label">
@@ -509,7 +506,7 @@ These characters are extremely powerful supports that are good in many different
 
 ### A (Game Changing) {.tier .text-center style="background-color: var(--md-tier-a);"}
 
-These characters are premium supports that are strong in a variety of situations. They can help otherwise weak teams punch above their weight.
+These characters are powerful supports that multiply the effectiveness of their teammates. They can allow otherwise weak teams to punch above their weight.
 
 <div class="awakener-index-group">
   <ul class="awakener-index-grid grid-96">
@@ -557,14 +554,6 @@ These characters are premium supports that are strong in a variety of situations
       </a>
     </li>
     <li>
-      <a href="/handbook/awakeners/vivian/">
-        <img src="/images/awakeners/chaos/vivian--mini.png" loading="lazy">
-        <div class="tierlist-label">
-          <div class="name">Vivian</div>
-        </div>
-      </a>
-    </li>
-    <li>
       <a href="/handbook/awakeners/corposant/">
         <img src="/images/awakeners/aequor/corposant--mini.png" loading="lazy">
         <div class="tierlist-label">
@@ -587,14 +576,6 @@ These characters are premium supports that are strong in a variety of situations
         <div class="tierlist-label">
           <div class="name">Murphy</div>
           <div class="enlighten">E1</div>
-        </div>
-      </a>
-    </li>
-    <li>
-      <a href="/handbook/awakeners/gtulu/">
-        <img src="/images/awakeners/aequor/gtulu--mini.png" loading="lazy">
-        <div class="tierlist-label">
-          <div class="name">GTulu</div>
         </div>
       </a>
     </li>
@@ -625,6 +606,14 @@ These characters are premium supports that are strong in a variety of situations
       </a>
     </li>
     <li>
+      <a href="/handbook/awakeners/thais/">
+        <img src="/images/awakeners/caro/thais--mini.png" loading="lazy">
+        <div class="tierlist-label">
+          <div class="name">Thais</div>
+        </div>
+      </a>
+    </li>
+    <li>
       <a href="/handbook/awakeners/xu/">
         <img src="/images/awakeners/caro/xu--mini.png" loading="lazy">
         <div class="tierlist-label">
@@ -637,6 +626,15 @@ These characters are premium supports that are strong in a variety of situations
         <img src="/images/awakeners/ultra/castor--mini.png" loading="lazy">
         <div class="tierlist-label">
           <div class="name">Castor</div>
+        </div>
+      </a>
+    </li>
+    <li>
+      <a href="/handbook/awakeners/horla/">
+        <img src="/images/awakeners/ultra/horla--mini.png" loading="lazy">
+        <div class="tierlist-label">
+          <div class="name">Horla</div>
+          <div class="enlighten">E1</div>
         </div>
       </a>
     </li>
@@ -891,12 +889,20 @@ These characters are good at one or two specific things, which makes them valuab
         </div>
       </a>
     </li>
+    <li>
+      <a href="/handbook/awakeners/wanda/">
+        <img src="/images/awakeners/ultra/wanda--mini.png" loading="lazy">
+        <div class="tierlist-label">
+          <div class="name">Wanda</div>
+        </div>
+      </a>
+    </li>
   </ul>
 </div>
 
 ### C+ (Niche Role) {#c-plus .tier .text-center style="background-color: var(--md-tier-c-plus);"}
 
-These characters have a unique ability that no other character has, which makes them valuable in some rare situations.
+These characters have a unique ability that no other character has, which makes them valuable in certain stages.
 
 <div class="awakener-index-group">
   <ul class="awakener-index-grid grid-96">
@@ -914,14 +920,6 @@ These characters have a unique ability that no other character has, which makes 
         <div class="tierlist-label">
           <div class="name">GHelot</div>
           <div class="enlighten">E3</div>
-        </div>
-      </a>
-    </li>
-    <li>
-      <a href="/handbook/awakeners/wanda/">
-        <img src="/images/awakeners/ultra/wanda--mini.png" loading="lazy">
-        <div class="tierlist-label">
-          <div class="name">Wanda</div>
         </div>
       </a>
     </li>

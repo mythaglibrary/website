@@ -17,8 +17,8 @@ awakener:
       - tier: F
         note: ???
     support:
-      - tier: A
-        note: Game Changing
+      - tier: S
+        note: Newbie Solo Carry
   stopping_points:
     - 'Any, OE, AA'
   builds:

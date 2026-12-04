@@ -15,11 +15,11 @@ awakener:
     - Dispel Stagnation
   ranks:
     dps:
-      - tier: B+
-        note: Great in Normal Difficulty
+      - tier: A
+        note: Viable with Scraps
     support:
       - tier: S
-        note: Meta Defining
+        note: Newbie Solo Carry
   stopping_points:
     - 'E0, E2, E3'
   builds:

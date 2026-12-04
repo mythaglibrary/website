@@ -13,8 +13,8 @@ awakener:
     - Barrier
   ranks:
     dps:
-      - tier: B
-        note: Viable with Support
+      - tier: A
+        note: Viable with Scraps
     support:
       - tier: A
         note: Game Changing

@@ -17,8 +17,8 @@ awakener:
       - tier: D
         note: Meme Tier
     support:
-      - tier: S
-        note: Meta Defining
+      - tier: A
+        note: Game Changing
   stopping_points:
     - 'E0, E1, E2, OE'
   builds:

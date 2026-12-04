@@ -10,10 +10,8 @@ awakener:
     - Dispel Fragile
   ranks:
     dps:
-      - tier: C
-        note: Not Recommended
       - tier: B
-        note: at OE
+        note: Viable with Support
     support:
       - tier: B
         note: Role Player

@@ -11,8 +11,8 @@ awakener:
     - Strikes
   ranks:
     dps:
-      - tier: B
-        note: Viable with Support
+      - tier: A
+        note: Viable with Scraps
     support:
       - tier: A
         note: Game Changing
@@ -48,7 +48,9 @@ awakener:
 
 Lily is a simple but powerful tank who shields and heals for a lot. She gains **Endure** from taking damage, which her exalt converts into healing.
 
-She’s also good at applying and triggering poison, and can function as a secondary DPS. Because she’s an offensive and defensive all-rounder, a built Lily can solo story stages by herself.
+She’s also good at applying and triggering poison, and can function as a secondary DPS.
+
+Because she functions on both offense and defense, a built Lily can solo story stages by herself.
 
 ## How to Play
 
