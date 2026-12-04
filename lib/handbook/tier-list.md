@@ -14,7 +14,7 @@ This is a quick guide for new players who are just starting out and want to know
 
 There are two tier lists provided here. The DPS Tier List is for the main damage dealer that [a team is built around](/handbook/team). The Support Tier List is for the other 3 characters who help to enable the DPS.
 
-**These are “poverty newbie tier lists.”** They assume you’re a new player and your goal is to do story stages, event stages, and D-Zone up to SS difficulty. They also assume the character is at most E3 and you don’t have many limited awakeners or SSR wheels.
+**These are “poverty newbie tier lists.”** They assume you’re a new player and your goal is to do story stages, event stages, and D-Zone up to SS difficulty. A character is ranked higher if they don’t need limited teammates or SSR wheels to be good.
 
 For notes on D-Zone SSS and ▼ difficulty, you can check [Awakener Tier Lists (For Endgame)](/handbook/tier-list-endgame).
 
@@ -339,7 +339,7 @@ These characters deal enough damage to clear story stages and Threat Level S of 
 
 ### C (Not Recommended) {.tier .text-center style="background-color: var(--md-tier-c);"}
 
-These characters are viable as DPS, but have highly specific requirements, or are otherwise difficult for new players to use. You can one of these characters as your main DPS, but you’ll have to put in extra work to make it happen.
+These characters are viable as DPS, but have highly specific requirements, or are otherwise difficult for new players to use. You can use one of these characters as your main DPS, but you’ll have to put in extra work to make it happen.
 
 <div class="awakener-index-group">
   <ul class="awakener-index-grid grid-96">
