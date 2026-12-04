@@ -38,12 +38,11 @@ awakener:
             note: (Any Crit DMG)
   suggested_posses:
     - id: encounter-in-pure-white
-      note: Faded Legacy Ch. 3
   works_well_with:
     - corposant
     - casiah
+    - wanda
     - caecus
-    - caraboo
 ---
 
 A flexible support and DPS for Aequor teams, Pontos massively reduces enemy STR while giving various boosts with his Gaunt cards.

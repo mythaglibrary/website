@@ -46,18 +46,17 @@ awakener:
             note: (Any Keyflare Regen)
   suggested_posses:
     - id: tiny-wish
-      note: Faded Legacy Ch. 1
     - id: feast-of-decay
-      note: 'Psyche Deepdive: Wanda'
+    - id: voracious-resolve
+      note: With Pickman
   works_well_with:
-    - tawil
-    - daffodil
-    - arachne
+    - vivian
     - pickman
+    - daffodil
+    - wanda
+    - tawil
 ---
 
-Pandia’s exalt converts your counter into high AOE damage. She’s a solid damage dealer in [Faded Legacy](/handbook/storylines#faded-legacy-arc-1), but [Astral Reign](/handbook/storylines#astral-reign-arc-2) rules severely nerf her damage output.
-
-In endgame content, Pandia is most commonly used as a secondary DPS in Mono Chaos [Tawil](/handbook/awakeners/tawil/) teams to help with mob fights.
+Pandia’s exalt converts your counter into high AOE damage. She’s a solid damage dealer in [Faded Legacy](/handbook/storylines#faded-legacy-arc-1), but [Astral Reign](/handbook/storylines#astral-reign-arc-2) rules nerf her damage output.
 
 She can also be brought as a support to dispel counter from enemies with Wax-Hot Desire.

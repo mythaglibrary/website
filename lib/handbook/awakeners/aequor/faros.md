@@ -51,9 +51,7 @@ awakener:
           - id: cursed-binding
   suggested_posses:
     - id: plague-of-illusions
-      note: Astral Reign Ch. 1
     - id: festival-of-tides
-      note: 'Dreamscape: "Desecrate"'
   works_well_with:
     - miryam
     - xu

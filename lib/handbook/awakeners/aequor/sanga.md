@@ -44,15 +44,14 @@ awakener:
     - id: tiny-wish
     - id: bone-chilling-embrace
     - id: ephemeral-eternity
-      note: at OE
+      note: At OE
   works_well_with:
     - saya
-    - caraboo
     - miryam
-    - winkle
+    - gtulu
+    - caraboo
     - castor
-    - salvador
-    - nautila
+    - winkle
 ---
 
 Sanga is a DPS whose exalt deals AOE damage based on your current shields. She’s also a decent shielder herself.
@@ -75,7 +74,7 @@ Her AA further boosts her damage scaling.
 
 ## Teambuilding
 
-At low levels, your biggest concern is getting enough aliemus for Sanga to exalt and kill everything. Aliemus supports like [Miryam](/handbook/awakeners/miryam/) and [Winkle](/handbook/awakeners/winkle/) ensure that Sanga’s exalt is ready when you need it.
+At low levels, your biggest concern is getting enough aliemus for Sanga to exalt and kill everything. Aliemus supports like [Miryam](/handbook/awakeners/miryam/), [Vivian](/handbook/awakeners/miryam/), and [Winkle](/handbook/awakeners/winkle/) ensure that Sanga’s exalt is ready when you need it.
 
 In higher difficulties, Sanga works best as a support for teams that have trouble killing mobs fast. For example, if your main DPS is [GTulu](/handbook/awakeners/gtulu/), you might struggle to kill normal enemies before they start [Gazing](/handbook/storylines#light-cone-of-fate) you. Sanga can provide the upfront AOE damage to ferry your [GTulu](/handbook/awakeners/gtulu/) to the boss.
 

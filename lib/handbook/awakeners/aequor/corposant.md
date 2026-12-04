@@ -50,10 +50,10 @@ awakener:
           - id: to-my-dearest-friend
   suggested_posses:
     - id: encounter-in-pure-white
-      note: Faded Legacy Ch. 3
   works_well_with:
     - saya
     - pontos
+    - gmurphy
     - aurita
     - casiah
 ---

@@ -37,11 +37,11 @@ awakener:
           - id: cloaked-in-the-night
             note: (Any DR)
   suggested_posses: []
+  suggested_posses_note: Any
   works_well_with:
     - gdoll
     - lotan
-  suggested_posses_note: Any
-  works_well_with_note: Anyone
+    - anyone
 ---
 
 Faint is a defensive support with one purpose: to pad your :death-resistance: Death Resistance with her exalt.

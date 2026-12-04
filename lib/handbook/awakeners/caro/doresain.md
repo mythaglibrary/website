@@ -39,9 +39,9 @@ awakener:
       note: Faded Legacy Ch. 1
   works_well_with:
     - pickman
+    - vivian
     - clementine
     - thais
-    - vortice
 ---
 
 A burst DPS who snowballs with kills. He excels at executing enemies that are low on health. He can also generate a lot of STR, apply vulnerable, and heal.

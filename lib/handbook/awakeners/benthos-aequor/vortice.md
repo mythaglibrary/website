@@ -37,12 +37,12 @@ awakener:
             note: (Any RM)
   suggested_posses:
     - id: drowned-innocence
-      note: 'Psyche Deepdive: Vortice'
   works_well_with:
     - murphy
     - celeste
-    - tawil
     - caraboo
+    - saya
+    - tawil
 ---
 
 A supportive DPS who steadily blasts enemies with pursuits while boosting your Tentacle DMG and Tranquil Sea shields.

@@ -47,10 +47,10 @@ awakener:
           - id: cloaked-in-the-night
   suggested_posses:
     - id: feast-of-decay
-      note: 'Psyche Deepdive: Wanda'
   works_well_with:
     - pickman
     - pontos
+    - wanda
     - arachne
     - tawil
 ---

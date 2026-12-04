@@ -45,6 +45,8 @@ awakener:
     - doresain
     - thais
     - caecus
+    - pandia
+    - gogier
 ---
 
 Pickman is a versatile support who can discover any Skill or Relic you need for the situation. At E2, he can inflict two turns of weakness or vulnerable.

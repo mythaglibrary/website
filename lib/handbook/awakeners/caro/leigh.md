@@ -34,12 +34,12 @@ awakener:
           - id: the-gluttons-tale
           - id: noblemans-staff
   suggested_posses: []
+  suggested_posses_note: Any
   works_well_with:
     - ghelot
     - uvhash
     - sorel
-  suggested_posses_note: Any
-  works_well_with_note: Anyone
+    - anyone
 ---
 
 A dedicated healer who heals for a ton when you’re low on HP. This makes her a good partner for characters that need to stay under a HP threshold like [Uvhash](/handbook/awakeners/uvhash/) and [Sorel](/handbook/awakeners/sorel/).

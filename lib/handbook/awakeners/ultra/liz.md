@@ -33,7 +33,6 @@ awakener:
           - id: critical-point
   suggested_posses:
     - id: black-swans-dance
-      note: 'Psyche Deepdive: Liz'
   works_well_with:
     - xu
     - clementine

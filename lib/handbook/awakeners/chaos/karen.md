@@ -43,6 +43,8 @@ awakener:
     - tawil
     - glotan
     - ryker
+    - xu
+    - gdoll
 ---
 
 Karen is a dedicated support for generating arithmetica. Her exalt gives you a card called Marvelous Cuisine, which is effectively 3 arithmetica that you can cash in at any time. (Black Lotus, anyone?)
@@ -62,6 +64,8 @@ You can play her cards for weakness and a bit of healing, or keep them in hand i
 ## Teambuilding
 
 Karen is used to support DPS that need a lot of arithmetica, like [Kathigu-Ra](/handbook/awakeners/kathigu-ra/), [Tawil](/handbook/awakeners/tawil/), and [GLotan](/handbook/awakeners/glotan/).
+
+In [Astral Reign](/handbook/storylines#astral-reign-arc-2) stages, she can also be used in [poison teams](/handbook/team#poison), with teammates like [Xu](/handbook/awakeners/xu/) and [GDoll](/handbook/awakeners/gdoll/).
 
 ## High Investment
 

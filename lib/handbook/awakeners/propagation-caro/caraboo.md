@@ -77,7 +77,7 @@ Play Snowy Hex to deal damage and inflict weakness if needed.
 
 Caraboo can fit into any team as a defensive character. Her biggest issue is that her Blessings can randomly inflict weakness on you, which is more of a hindrance to some teams than a boon.
 
-At endgame, Caraboo is most commonly seen in [poison teams](/handbook/team#poison), which aren’t affected by weakness. By increasing the team’s Max HP, she also raises the [Astral Reign](/handbook/storylines#astral-reign-arc-2) poison cap, significantly boosting the poison you can inflict. Common teammates include [Xu](/handbook/awakeners/xu/), [GDoll](/handbook/awakeners/gdoll/), [Lily](/handbook/awakeners/lily/), and [Nymphaea](/handbook/awakeners/nymphaea/).
+At endgame, Caraboo is most commonly seen as a support in [poison teams](/handbook/team#poison), which aren’t affected by weakness. By increasing the team’s Max HP, she raises the [Astral Reign](/handbook/storylines#astral-reign-arc-2) poison cap, significantly boosting the poison you can inflict. Common teammates include [Xu](/handbook/awakeners/xu/), [GDoll](/handbook/awakeners/gdoll/), [Lily](/handbook/awakeners/lily/), and [Nymphaea](/handbook/awakeners/nymphaea/).
 
 Caraboo also works well in Aequor, as Tranquil Sea shields scale with your Max HP. She can be used with various Aequor DPS that deal Fixed DMG and aren’t affected by weakness, like [Vortice](/handbook/awakeners/vortice/) and [Pontos](/handbook/awakeners/pontos/).
 

@@ -55,7 +55,7 @@ awakener:
     - doresain
     - kathigu-ra
     - corposant
-  works_well_with_note: Anyone
+    - anyone
 ---
 
 Clementine is the best keyflare generator and the best STR stacking support in the game. The unique debuffs from her exalt are multiplicative with weakness, vulnerable, and Final DMG.

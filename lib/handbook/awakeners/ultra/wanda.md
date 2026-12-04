@@ -39,6 +39,7 @@ awakener:
   works_well_with:
     - arachne
     - caecus
+    - pontos
     - winkle
     - daffodil
     - pandia
@@ -73,6 +74,8 @@ Otherwise, just stall as long as possible and hope that the enemies die to your 
 Wanda is usually part of a [stall team](/handbook/team#stall) which looks to grind out enemies over many, many turns. She’s often seen with [Caecus](/handbook/awakeners/caecus/), another character who stalls and generates counter.
 
 [Arachne](/handbook/awakeners/arachne/) is a good support for Wanda, because she boosts Wanda’s cards with [DMG amplification](/handbook/team#dmg-amplification-base-dmg) and Singularity Beacon buffs, effectively increasing all of Wanda’s numbers.
+
+[Pontos](/handbook/awakeners/pontos/) is another character focused on STR down, who works well with Wanda's game plan. In [Astral Reign](/handbook/storylines#astral-reign-arc-2) stages, his STR down can help reduce the cost of Keeper of the Lost.
 
 [Winkle](/handbook/awakeners/winkle/) is a solid support who provides weakness in addition to aliemus and shielding. Her counter synergy is also actually relevant in a Wanda team.
 

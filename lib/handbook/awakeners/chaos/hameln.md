@@ -43,6 +43,7 @@ awakener:
     - tawil
     - mouchette
     - glotan
+    - gogier
     - ryker
 ---
 
@@ -64,4 +65,4 @@ If you expect the fight to go long, you can rouse Hameln for more arithmetica pe
 
 ## Teambuilding
 
-Hameln is mainly used for setting up DPS who want to play a lot of cards in one turn, like [Tawil](/handbook/awakeners/tawil/) and [GLotan](/handbook/awakeners/glotan/).
+Hameln is mainly used for setting up DPS who want to play a lot of cards in one turn, like [Tawil](/handbook/awakeners/tawil/) and [GLotan](/handbook/awakeners/glotan/). He also notably has good synergy with DPS [GOgier](/handbook/awakeners/gogier/).

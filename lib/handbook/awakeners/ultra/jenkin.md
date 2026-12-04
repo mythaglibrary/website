@@ -51,8 +51,9 @@ awakener:
     - id: tiny-wish
     - id: giants-reign
   works_well_with:
-    - saya
     - castor
+    - vivian
+    - saya
     - clementine
     - arachne
     - winkle
@@ -80,7 +81,7 @@ Jenkin works with any damage dealer who wants to crit, such as [GHelot](/handboo
 
 ### DPS
 
-Jenkin has low damage, so she works well with teammates who apply corrosion for her to trigger, like [Saya](/handbook/awakeners/saya/), [Castor](/handbook/awakeners/castor/), or [Vivian](/handbook/awakeners/vivian/).
+Jenkin has low damage, so she works well with teammates who apply corrosion for her to trigger, like [Castor](/handbook/awakeners/castor/), [Vivian](/handbook/awakeners/vivian/), or [Saya](/handbook/awakeners/saya/).
 
 [Clementine](/handbook/awakeners/clementine/) is a universal support, but she is especially good at carrying Jenkin because Jenkin benefits greatly from STR.
 

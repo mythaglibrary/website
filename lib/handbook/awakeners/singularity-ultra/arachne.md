@@ -41,14 +41,12 @@ awakener:
             note: (Any RM)
   suggested_posses:
     - id: orbis-fatum
-      note: Astral Reign Ch. 5
     - id: festival-of-tides
-      note: 'Dreamscape: "Desecrate"'
   works_well_with:
     - daffodil
     - castor
     - jenkin
-  works_well_with_note: Anyone
+    - anyone
 ---
 
 A complex but powerful support. Each trigger of her pursuit multiplies the power of command cards for that turn. She also brings big shields and huge [DMG amplification](/handbook/team#dmg-amplification-base-dmg) buffs.

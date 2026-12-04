@@ -34,7 +34,6 @@ awakener:
           - id: blade-of-the-titan
   suggested_posses:
     - id: roaring-blood-and-sand
-      note: 'Psyche Deepdive: Uvhash'
   works_well_with:
     - saya
     - thais

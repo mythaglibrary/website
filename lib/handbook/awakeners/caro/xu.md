@@ -65,7 +65,7 @@ awakener:
     - agrippa
 ---
 
-Xu is the ultimate poison support. She supercharges your poison team with her Spellbound debuff, and brings the biggest poison triggers in the game.
+Xu is the ultimate poison support. She supercharges your [poison team](/handbook/team#poison) with her Spellbound debuff, and brings the biggest poison triggers in the game.
 
 She also has strong defensive abilities, and her high CON boosts your max HP, which boosts your poison cap in [Astral Reign](/handbook/storylines#astral-reign-arc-2).
 

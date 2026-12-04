@@ -75,7 +75,7 @@ In boss fights, play Illusion’s End, then use Fate’s Descent to apply lots o
 
 ## Teambuilding
 
-GDoll’s natural home is in a poison team, where she can battery her teammates and trigger poison in her Finale Form. Common teammates include [Xu](/handbook/awakeners/xu/), [Nymphaea](/handbook/awakeners/nymphaea/), [Lily](/handbook/awakeners/lily/), and [Caraboo](/handbook/awakeners/caraboo/).
+GDoll’s natural home is in a [poison team](/handbook/team#poison), where she can battery her teammates and trigger poison in her Finale Form. Common teammates include [Xu](/handbook/awakeners/xu/), [Nymphaea](/handbook/awakeners/nymphaea/), [Lily](/handbook/awakeners/lily/), and [Caraboo](/handbook/awakeners/caraboo/).
 
 She also works well as a support for exalt-dependent Base DMG characters, such as [“24”](/handbook/awakeners/24/) and [Daffodil](/handbook/awakeners/daffodil/).
 

@@ -37,9 +37,11 @@ awakener:
     - id: from-the-mist-realm
       note: 'Multiverse Link: Mouchette'
   works_well_with:
-    - aigis
+    - vivian
+    - arachne
     - helot
     - ramona
+    - aigis
     - casiah
 ---
 

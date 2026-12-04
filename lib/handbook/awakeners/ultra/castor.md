@@ -57,7 +57,7 @@ awakener:
     - pollux
     - agrippa
     - erica
-  works_well_with_note: Anyone
+    - anyone
 ---
 
 Castor is a defensive support who generates shields by retaining cards in hand. He also contributes card draw and a source of weakness.

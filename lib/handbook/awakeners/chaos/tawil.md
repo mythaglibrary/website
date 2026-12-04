@@ -97,7 +97,7 @@ At endgame, Tawil is usually used as a support in a [Mono Chaos team](/handbook/
 
 Chaos lets Tawil discover a lot of shielding and healing cards (e.g. from [Doll](/handbook/awakeners/doll/), [GDoll](/handbook/awakeners/gdoll/), or [Karen](/handbook/awakeners/Karen/)), but unlike the original owners of those cards, Tawil has much better DEF and CON stats, and the Shield and Heal values of those cards are boosted to match. This makes Tawil the best Chaos defensive support in the game.
 
-In addition to being a good tank, Monowil has good access to weakness, and can deal good damage in long fights with [GRamona](/handbook/awakeners/gramona/)’s Predetermined Strike.
+In addition to being a good tank, Monowil has good access to weakness, and can deal decent damage in long fights with [GRamona](/handbook/awakeners/gramona/)’s Predetermined Strike.
 
 Mono Chaos is probably the strongest team for Tawil, but it’s difficult for new players to use, as it relies on having many unlocked posses and high Realm Mastery.
 

@@ -48,15 +48,12 @@ awakener:
           - id: analysis-of-death
   suggested_posses:
     - id: giants-reign
-      note: 'Psyche Deepdive: Goliath'
-    - id: tiny-wish
-      note: Faded Legacy Ch. 1
   works_well_with:
     - gmurphy
     - tulu
     - gtulu
     - miryam
-    - aurita
+    - vivian
 ---
 
 The Usurp mode of Goliath's exalt effectively multiplies your current STR bonus, giving your team a hefty one-turn damage boost.

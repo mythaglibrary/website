@@ -48,7 +48,7 @@ awakener:
     - id: all-of-her
       note: In Mono Chaos
   works_well_with:
-    - thais
+    - vivian
     - helot
     - tawil
     - faint
@@ -77,7 +77,7 @@ Endgame players usually ignore the rest of Lotan’s kit and use her as a “dea
 
 ## Teambuilding
 
-**Strike build:** Strike Lotan works well with supports that can copy her cards, like [Thais](/handbook/awakeners/thais/) and [Hameln](/handbook/awakeners/hameln/), or buff them, like [Helot](/handbook/awakeners/helot/) and [Arachne](/handbook/awakeners/arachne/).
+**Strike build:** Strike Lotan should be run with supports that buff her damage, like [Vivian](/handbook/awakeners/vivian/), [Helot](/handbook/awakeners/helot/), and [Arachne](/handbook/awakeners/arachne/).
 
 **OE build:** OE Lotan is usually run in two types of teams.
 

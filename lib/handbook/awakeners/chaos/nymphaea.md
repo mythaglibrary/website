@@ -66,7 +66,7 @@ Rouse Nymphaea. Play her cards to get aliemus and inflict poison (and generate k
 
 ## Teambuilding
 
-Nymphaea works best in a team full of poison characters such as [GDoll](/handbook/awakeners/gdoll/), [Xu](/handbook/awakeners/xu/), or [Lily](/handbook/awakeners/lily/). [Caraboo](/handbook/awakeners/caraboo/) can help to raise the poison cap in [Astral Reign](/handbook/storylines#astral-reign-arc-2).
+Nymphaea works best in a [poison team](/handbook/team#poison) with characters like [GDoll](/handbook/awakeners/gdoll/), [Xu](/handbook/awakeners/xu/), or [Lily](/handbook/awakeners/lily/). [Caraboo](/handbook/awakeners/caraboo/) can help to raise the poison cap in [Astral Reign](/handbook/storylines#astral-reign-arc-2).
 
 She has few defensive capabilities of her own, so tanky teammates like [Lily](/handbook/awakeners/lily/), [Caraboo](/handbook/awakeners/caraboo/), or [Faint](/handbook/awakeners/faint/) may be needed.
 

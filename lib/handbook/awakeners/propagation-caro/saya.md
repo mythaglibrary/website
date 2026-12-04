@@ -41,14 +41,13 @@ awakener:
             note: (Any support or Sigil Yield)
   suggested_posses:
     - id: encounter-in-pure-white
-      note: Faded Legacy Ch. 3
     - id: gateway-of-retrospection
-      note: 'Psyche Deepdive: GRamona'
   works_well_with:
-    - sanga
+    - vortice
     - glotan
     - corposant
-  works_well_with_note: Anyone
+    - sanga
+    - anyone
 ---
 
 Viscera Blossoms applies an absurd amount of corrosion, multiplying your damage by 4× and enabling even [bottom-tier DPS](/handbook/tier-list) to clear.

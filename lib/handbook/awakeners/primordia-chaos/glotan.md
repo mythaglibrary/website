@@ -52,8 +52,8 @@ awakener:
       note: 'Psyche Deepdive: GLotan'
   works_well_with:
     - ryker
-    - ramona
     - saya
+    - ramona
     - casiah
 ---
 
