@@ -195,7 +195,7 @@ Poison on enemies is reduced each turn if they have more poison than 50× your m
 
 Poison and counter are 25% more effective for each roused awakener in the battle.
 
-Attacks that get bonus damage based on your counter have severely reduced scaling. This means [Pandia](/handbook/awakeners/pandia/), Ultra [“24”](/handbook/awakeners/24/), and [Wanda](/handbook/awakeners/wanda/) are much weaker (but not [Nautila](/handbook/awakeners/nautila/)’s Fixed DMG).
+Attacks that get bonus damage based on your counter have reduced scaling. This means [Pandia](/handbook/awakeners/pandia/), Ultra [“24”](/handbook/awakeners/24/), and [Wanda](/handbook/awakeners/wanda/) are weaker (but not [Nautila](/handbook/awakeners/nautila/)’s Fixed DMG).
 
 #### Light Cone of Fate
 
