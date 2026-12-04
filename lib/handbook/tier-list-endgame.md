@@ -210,7 +210,7 @@ Given enough investment and support, these characters can reliably reach the ~10
         <img src="/images/awakeners/caro/ghelot--mini.png" loading="lazy">
         <div class="tierlist-label">
           <div class="name">GHelot</div>
-          <div class="enlighten">E3</div>
+          <div class="enlighten">OE</div>
         </div>
       </a>
     </li>
@@ -264,6 +264,15 @@ Given enough investment and support, these characters can reliably reach the ~5 
         <img src="/images/awakeners/caro/helot--mini.png" loading="lazy">
         <div class="tierlist-label">
           <div class="name">Helot</div>
+          <div class="enlighten">AA</div>
+        </div>
+      </a>
+    </li>
+    <li>
+      <a href="/handbook/awakeners/pandia/" class="tierlist-standard-unit">
+        <img src="/images/awakeners/chaos/pandia--mini.png" loading="lazy">
+        <div class="tierlist-label">
+          <div class="name">Pandia</div>
           <div class="enlighten">AA</div>
         </div>
       </a>
