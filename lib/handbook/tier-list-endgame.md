@@ -125,6 +125,15 @@ Given enough investment and support, these characters can reliably reach the ~10
       </a>
     </li>
     <li>
+      <a href="/handbook/awakeners/jenkin/" class="tierlist-standard-unit">
+        <img src="/images/awakeners/ultra/jenkin--mini.png" loading="lazy">
+        <div class="tierlist-label">
+          <div class="name">Jenkin</div>
+          <div class="enlighten">AA</div>
+        </div>
+      </a>
+    </li>
+    <li>
       <a href="/handbook/awakeners/liz/" class="tierlist-standard-unit">
         <img src="/images/awakeners/ultra/liz--mini.png" loading="lazy">
         <div class="tierlist-label">
@@ -260,15 +269,6 @@ Given enough investment and support, these characters can reliably reach the ~5 
       </a>
     </li>
     <li>
-      <a href="/handbook/awakeners/jenkin/" class="tierlist-standard-unit">
-        <img src="/images/awakeners/ultra/jenkin--mini.png" loading="lazy">
-        <div class="tierlist-label">
-          <div class="name">Jenkin</div>
-          <div class="enlighten">AA</div>
-        </div>
-      </a>
-    </li>
-    <li>
       <a href="/handbook/awakeners/hameln/">
         <img src="/images/awakeners/chaos/hameln--mini.png" loading="lazy">
         <div class="tierlist-label">
@@ -331,6 +331,24 @@ These characters provide insane damage multipliers or survivability which can el
 
 <div class="awakener-index-group">
   <ul class="awakener-index-grid grid-96">
+    <li>
+      <a href="/handbook/awakeners/vivian/">
+        <img src="/images/awakeners/chaos/vivian--mini.png" loading="lazy">
+        <div class="tierlist-label">
+          <div class="name">Vivian</div>
+          <div class="enlighten">E3</div>
+        </div>
+      </a>
+    </li>
+    <li>
+      <a href="/handbook/awakeners/gtulu/">
+        <img src="/images/awakeners/aequor/gtulu--mini.png" loading="lazy">
+        <div class="tierlist-label">
+          <div class="name">GTulu</div>
+          <div class="enlighten">OE</div>
+        </div>
+      </a>
+    </li>
     <li>
       <a href="/handbook/awakeners/caraboo/">
         <img src="/images/awakeners/caro/caraboo--mini.png" loading="lazy">
@@ -431,15 +449,6 @@ These characters provide defensive abilities, extra turns, Max HP % damage, or o
         <div class="tierlist-label">
           <div class="name">Murphy</div>
           <div class="enlighten">E1</div>
-        </div>
-      </a>
-    </li>
-    <li>
-      <a href="/handbook/awakeners/gtulu/">
-        <img src="/images/awakeners/aequor/gtulu--mini.png" loading="lazy">
-        <div class="tierlist-label">
-          <div class="name">GTulu</div>
-          <div class="enlighten">E3</div>
         </div>
       </a>
     </li>
@@ -655,15 +664,6 @@ In specific teams, this character might be useful enough to run in high-difficul
       </a>
     </li>
     <li>
-      <a href="/handbook/awakeners/vivian/">
-        <img src="/images/awakeners/chaos/vivian--mini.png" loading="lazy">
-        <div class="tierlist-label">
-          <div class="name">Vivian</div>
-          <div class="enlighten">E3</div>
-        </div>
-      </a>
-    </li>
-    <li>
       <a href="/handbook/awakeners/corposant/">
         <img src="/images/awakeners/aequor/corposant--mini.png" loading="lazy">
         <div class="tierlist-label">
@@ -727,7 +727,7 @@ In specific teams, this character might be useful enough to run in high-difficul
 
 ### C (Niche Role) {.tier .text-center style="background-color: var(--md-tier-c);"}
 
-This character isn’t a useful support in the majority of high-difficulty stages, but might be useful for specific fights.
+This character has a unique ability that makes them useful as a support in specific stages.
 
 <div class="awakener-index-group">
   <ul class="awakener-index-grid grid-96">
