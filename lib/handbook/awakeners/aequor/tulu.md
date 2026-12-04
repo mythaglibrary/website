@@ -68,6 +68,10 @@ If you have E1 Tulu, Abyss Order is useful for clearing mobs with AOE damage. Hi
 
 Tulu supports damage dealers that rely on triggering tentacle hits, such as [GMurphy](/handbook/awakeners/gmurphy/), [Corposant](/handbook/awakeners/corposant/), and [Aurita](/handbook/awakeners/aurita/).
 
+## High Investment
+
+Tulu’s OE generates a big burst of Tentacle DMG, and is very good for clearing mobs.
+
 ## Important Stats
 
 :aliemus-regen: Aliemus Regen boosts the STR multiplier of Abyss Order. For E1 Tulu, this is a significant boost to his AOE damage. Unfortunately, Aliemus Regen is a pretty useless stat outside of this, so whether it’s worth building on Tulu depends on how badly you need that extra damage.
