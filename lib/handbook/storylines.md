@@ -159,7 +159,7 @@ For full details, you can click the Astral Reign icon in each stage, or check th
 
 #### Archive Mark
 
-Your relics and posses have 1% higher numbers for each posse you've unlocked.
+Your relics and posses have higher numbers for each posse you’ve unlocked.
 
 #### Arithmetica Harmony
 
