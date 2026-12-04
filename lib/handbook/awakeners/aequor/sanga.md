@@ -59,7 +59,7 @@ Sanga is a DPS whose exalt deals AOE damage based on your current shields. She�
 
 At low levels, Sanga is one of the best carries, as you can end fights simply by using Tranquil Sea stance followed by her exalt. This strategy is viable all the way up to Chapter 7.
 
-However, Sanga’s damage is limited by the shield cap (you can’t generate more shields than your Max HP). Because of this, she falls off as enemies get tougher, and needs specific teammates to be useful.
+However, Sanga’s damage is limited by the shield cap (you can’t generate more shields than your Max HP). Because of this, she falls off as enemies get tougher, and becomes better suited to a secondary DPS role.
 
 ## High Investment
 
@@ -77,7 +77,7 @@ Her AA further boosts her damage scaling.
 
 At low levels, your biggest concern is getting enough aliemus for Sanga to exalt and kill everything. Aliemus supports like [Miryam](/handbook/awakeners/miryam/) and [Winkle](/handbook/awakeners/winkle/) ensure that Sanga’s exalt is ready when you need it.
 
-In higher difficulties, Sanga can work in [stall teams](/handbook/team#stall) that have trouble killing mobs fast. For example, if your main strategy is stalling with [Caecus](/handbook/awakeners/caecus/), you might not be able to kill normal enemies before they start [Gazing](/handbook/storylines#light-cone-of-fate) you. Sanga can provide the upfront AOE damage to ferry your [Caecus](/handbook/awakeners/caecus/) to the boss.
+In higher difficulties, Sanga works best as a support for teams that have trouble killing mobs fast. For example, if your main DPS is [GTulu](/handbook/awakeners/gtulu/), you might struggle to kill normal enemies before they start [Gazing](/handbook/storylines#light-cone-of-fate) you. Sanga can provide the upfront AOE damage to ferry your [GTulu](/handbook/awakeners/gtulu/) to the boss.
 
 If you’re relying on Sanga as your main DPS, she needs ways to boost her damage. She works well with characters that inflict corrosion, like [Saya](/handbook/awakeners/saya/) and [Castor](/handbook/awakeners/castor/).
 
