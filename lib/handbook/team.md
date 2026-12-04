@@ -744,9 +744,9 @@ If you have a really stacked [Xu](/handbook/awakeners/xu/), this covenant set mi
 
 Gives a tiny amount of STR at the start of the battle; or in Aequor teams, gives a chance to get extra tentacle slaps at end of turn.
 
-Many people misread the effect and think this set generates extra permanent tentacles. In fact, Tentacle Gathering only lasts one turn.
+This effect isn’t worth it unless you’re running a Pure Aequor team heavily focused on Tentacle DMG, with characters like [Tulu](/handbook/awakeners/tulu/) and [GTulu](/handbook/awakeners/gtulu/). However, if you are in fact running such a team, the extra slaps can add up to significant damage.
 
-[Vortice](/handbook/awakeners/vortice/) is the only character that can use this effectively.
+This covenant set is also a good option for [Vortice](/handbook/awakeners/vortice/), who doesn’t benefit much from other covenant sets.
 
 #### Organic Form
 
@@ -767,7 +767,7 @@ Increases the wielder’s aliemus generation, at the cost of reducing your death
 
 If you’re a god gamer who never dies, you can put this on [Thais](/handbook/awakeners/thais/) or [GDoll](/handbook/awakeners/gdoll/) to push your Phantasmal Dive Madness leaderboard score.
 
-Almost useless in [Astral Reign](/handbook/storylines#astral-reign-arc-2) due to rules changes.
+Very weak in [Astral Reign](/handbook/storylines#astral-reign-arc-2) due to rules changes.
 
 #### Scarlet Embrace
 

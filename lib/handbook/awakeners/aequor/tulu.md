@@ -25,7 +25,7 @@ awakener:
     - name: Example Build (Support)
       covenants:
         - burial-grounds-sighs
-        - deus-ex-machina
+        - returnal-line
       covenants_note: (Any support)
       wheels:
         early_game:

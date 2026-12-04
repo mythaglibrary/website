@@ -21,8 +21,8 @@ awakener:
   builds:
     - name: Example Build (Support)
       covenants:
-        - burial-grounds-sighs
         - scarlet-embrace
+        - burial-grounds-sighs
       covenants_note: (Any support)
       wheels:
         early_game:
