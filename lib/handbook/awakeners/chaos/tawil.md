@@ -85,7 +85,7 @@ They’re good at generating keyflare, making Them a good [keyflare support](/ha
 
 Tawil’s most unique and useful feature is Their exalt. When activated, it discovers 5 random skill cards from other Morimens characters, from which you can choose up to 3 to add to your hand.
 
-The discovered cards come from the realm of Tawil’s teammates. If there is any non-Chaos realm, it takes precedence. For example, if there are any Aequor characters in the team, Tawil will *only* discover cards from the Aequor realm.
+If there are any non-Chaos characters in the team, Tawil will discover cards from their realm. Otherwise, Tawil will discover cards from the Chaos realm.
 
 After using Tawil’s exalt, the next Tawil card played will take effect twice. You should take advantage of this to double a particularly impactful card.
 
