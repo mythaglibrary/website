@@ -134,9 +134,10 @@ Each level of Soulforge Aptitude also increases CON, ATK, and DEF by 3% in Astra
 
 Here are some of the most impactful soulforge talents:
 
-- [Kathigu-Ra](/handbook/awakeners/kathigu-ra/), [Pollux](/handbook/awakeners/pollux/), and [Vortice](/handbook/awakeners/vortice/) become much stronger.
+- [Daffodil](/handbook/awakeners/daffodil/), [Kathigu-Ra](/handbook/awakeners/kathigu-ra/), [Pollux](/handbook/awakeners/pollux/), and [Vortice](/handbook/awakeners/vortice/) become much stronger.
 - [Corposant](/handbook/awakeners/corposant/) deals massive bonus damage to Aequor enemies.
-- The Lemurians — [Faros](/handbook/awakeners/faros/), [Goliath](/handbook/awakeners/goliath/), [Miryam](/handbook/awakeners/miryam/), [Tulu](/handbook/awakeners/tulu/), and [GMurphy](/handbook/awakeners/gmurphy/) — get gigantic buffs when put in a team together.
+- [Pandia](/handbook/awakeners/pandia/)’s gameplay completely changes.
+- The Lemurians — [Faros](/handbook/awakeners/faros/), [Goliath](/handbook/awakeners/goliath/), [Miryam](/handbook/awakeners/miryam/), [Tulu](/handbook/awakeners/tulu/), [GMurphy](/handbook/awakeners/gmurphy/), and [GTulu](/handbook/awakeners/gtulu/) — get gigantic buffs when put in a team together.
 
 ### Keyflare Rouse
 
