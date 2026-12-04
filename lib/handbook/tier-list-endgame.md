@@ -45,6 +45,15 @@ These characters deal Max HP % damage or have very high damage scaling, allowing
       </a>
     </li>
     <li>
+      <a href="/handbook/awakeners/mouchette/">
+        <img src="/images/awakeners/chaos/mouchette--mini.png" loading="lazy">
+        <div class="tierlist-label">
+          <div class="name">Mouchette</div>
+          <div class="enlighten">AA</div>
+        </div>
+      </a>
+    </li>
+    <li>
       <a href="/handbook/awakeners/24/">
         <img src="/images/awakeners/chaos/24--mini.png" loading="lazy">
         <div class="tierlist-label">
@@ -147,15 +156,6 @@ Given enough investment and support, these characters can reliably reach the ~10
         <img src="/images/awakeners/chaos/kathigu-ra--mini.png" loading="lazy">
         <div class="tierlist-label">
           <div class="name">Kathigu-Ra</div>
-          <div class="enlighten">AA</div>
-        </div>
-      </a>
-    </li>
-    <li>
-      <a href="/handbook/awakeners/mouchette/">
-        <img src="/images/awakeners/chaos/mouchette--mini.png" loading="lazy">
-        <div class="tierlist-label">
-          <div class="name">Mouchette</div>
           <div class="enlighten">AA</div>
         </div>
       </a>
