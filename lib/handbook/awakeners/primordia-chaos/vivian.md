@@ -99,7 +99,7 @@ Vivian fits into most teams, since her two main abilities, corrosion and aliemus
 
 If you're a new player doing story mode, putting Vivian with any AOE damage dealer, such as [Sanga](/handbook/awakeners/sanga/) or [Jenkin](/handbook/awakeners/jenkin/), is enough to make a functional team.
 
-Vivian's best teammates are those that want to rouse early and deal a lot of damage in one turn. DPS that function this way include [Mouchette](/handbook/awakeners/mouchette/), [Kathigu-Ra](/handbook/awakeners/kathigu-ra/), [Daffodil](/handbook/awakeners/daffodil/).
+Vivian's best teammates are those that want to rouse early and deal a lot of damage in one turn. DPS that function this way include [Mouchette](/handbook/awakeners/mouchette/), [Kathigu-Ra](/handbook/awakeners/kathigu-ra/), and [Daffodil](/handbook/awakeners/daffodil/).
 
 ## Investment
 
