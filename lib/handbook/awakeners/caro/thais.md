@@ -19,7 +19,7 @@ awakener:
       - tier: A
         note: Game Changing
   stopping_points:
-    - ‘E0, E1, E2, OE, AA’
+    - 'E0, E1, E2, OE, AA'
   builds:
     - name: Example Build (Keyflare Support)
       covenants:
@@ -79,7 +79,7 @@ Before [Saya](/handbook/awakeners/saya) released, E2 Thais was considered the be
 
 When you rouse Thais, she generates **Scions of Purity**. These are super embryos that grant more aliemus and can trigger Devour twice.
 
-Scions of Purity are game-changing for many Caro characters. For example, [GHelot](/handbook/awakeners/ghelot) gets double the cost reduction from Devouring them; [Sorel](/handbook/awakeners/sorel) gets double the damage from a single embryo; [Agrippa](/handbook/awakeners/agrippa) and [Uvhash](/handbook/awakeners/uvhash) can scale twice as fast each turn; and so on.
+Scions of Purity are game-changing for many Caro characters. For example, [GHelot](/handbook/awakeners/ghelot) gets double the cost reduction from Devouring them; [Sorel](/handbook/awakeners/sorel) gets double the damage from one embryo; and [Agrippa](/handbook/awakeners/agrippa) and [Uvhash](/handbook/awakeners/uvhash) can scale twice as fast each turn.
 
 ## How to Play
 
@@ -89,20 +89,18 @@ Thais’s exalt can print extra copies of the best card in your hand. She can al
 
 ## Teambuilding
 
-Thais is so insanely versatile that it’s faster to list the characters she *doesn’t* work well with.
+Thais is so versatile that it’s faster to list the characters she *doesn’t* work well with.
 
-Thais doesn’t work well with characters that don't rely on their command cards or exalt. An example of such a character is [Vortice](/handbook/awakeners/vortice), who relies on her Fixed DMG pursuit for damage, and doesn’t benefit from most of Thais’s abilities.
+Firstly, she doesn’t work well with characters that don't rely on their command cards or exalt. An example of such a character is [Vortice](/handbook/awakeners/vortice), who relies on her Fixed DMG pursuit for damage, and doesn’t benefit from most of Thais’s abilities.
 
-Because Thais is a generalist, she is sometimes less effective than a more specialized support. For example, while she can be used in a [GMurphy](/handbook/awakeners/gmurphy) team, a Lemurian support like [Miryam](/handbook/awakeners/miryam) would be more effective in [Astral Reign](/handbook/storylines#astral-reign-arc-2) stages because of GMurphy’s soulforge talent.
+Secondly, because Thais is a generalist, she is sometimes less effective than a more specialized support. For example, while she can be used in a [GMurphy](/handbook/awakeners/gmurphy) team, a Lemurian support like [Miryam](/handbook/awakeners/miryam) is better in [Astral Reign](/handbook/storylines#astral-reign-arc-2) stages because of GMurphy’s soulforge talent.
 
-Finally, Thais doesn’t provide any damage multipliers other than vulnerable, so a support like [Saya](/handbook/awakeners/saya) or [Arachne](/handbook/awakeners/arachne) may be more effective if the team needs more damage to clear.
+Finally, Thais doesn’t provide any damage multipliers other than vulnerable, so if the team needs more damage to clear, a support like [Saya](/handbook/awakeners/saya) or [Arachne](/handbook/awakeners/arachne) may be more effective.
 
 ## High Investment
 
-Thais’s OE generates a lot of embryos and Scions of Purity.
-
-Her AA makes her exalt create an extra copy of the card, which is bonkers.
+Thais’s OE generates a lot of embryos and Scions of Purity. Her AA makes her exalt create three copies of the selected card instead of two.
 
 ## Important Stats
 
-Thais gets extra benefits from :skey: Keyflare Regen, making her a good [keyflare support](/handbook/team#keyflare).
+Thais’s keyflare generation scales with :skey: Keyflare Regen, making her a good [keyflare support](/handbook/team#keyflare).

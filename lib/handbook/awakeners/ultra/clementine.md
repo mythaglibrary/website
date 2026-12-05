@@ -46,7 +46,7 @@ awakener:
     - anyone
 ---
 
-Clementine is a very powerful [keyflare support](/handbook/team#keyflare) who also provides unique debuffs, healing, and AOE damage.
+Clementine is a very powerful [keyflare support](/handbook/team#keyflare) who provides unique debuffs, healing, and AOE damage.
 
 ### Quasar
 
@@ -58,7 +58,7 @@ When Clementine is roused, the first Clementine card played each turn will also 
 
 Each time Clementine deals damage, she gains a stack of **Symbiosis**. Her exalt converts these stacks into unique debuffs: either **Psychic Trauma**, which increases the damage taken by enemies, or **Phobic Fixation**, which reduces the damage they deal.
 
-Clementine’s debuffs are like weakness and vulnerable, except much more powerful, because they are unique multipliers that stack with weakness and vulnerable.
+Clementine’s debuffs are like weakness and vulnerable, except more powerful, because they are unique multipliers that stack with weakness and vulnerable.
 
 At E1 and E3, Clementine gains more Symbiosis, so her debuffs are more consistent and effective.
 
@@ -68,7 +68,9 @@ At E2, Clementine’s exalt permanently scales Base DMG after each fight. This m
 
 ## How to Play
 
-Rouse Clementine. Play her cards for STR, keyflare, and healing. Use her exalt to reduce incoming damage, or to multiply the damage dealt by your DPS.
+Rouse Clementine. Play her cards for STR, keyflare, and healing.
+
+Use her exalt to reduce incoming damage, or to multiply the damage dealt by your DPS.
 
 ## Teambuilding
 
@@ -86,4 +88,4 @@ Her AA boosts her Symbiosis generation and doubles the damage of her exalt, maki
 
 ## Important Stats
 
-Clementine is a [keyflare support](/handbook/team#keyflare) and should be built with as much :skey: Keyflare Regen as possible. This also increases her Crit Rate and Crit DMG, and thus her personal damage.
+Clementine is a [keyflare support](/handbook/team#keyflare) and should be built with as much :skey: Keyflare Regen as possible. This also increases her Crit Rate and Crit DMG.
