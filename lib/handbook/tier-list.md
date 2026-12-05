@@ -171,7 +171,7 @@ These characters deal enough damage to clear story stages and Threat Level S of 
       </a>
     </li>
     <li>
-      <a href="/handbook/awakeners/Caraboo/">
+      <a href="/handbook/awakeners/caraboo/">
         <img src="/images/awakeners/caro/caraboo--mini.png" loading="lazy">
         <div class="tierlist-label">
           <div class="name">Caraboo</div>
