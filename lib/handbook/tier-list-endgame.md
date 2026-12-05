@@ -97,15 +97,6 @@ These characters deal Max HP % damage or have very high damage scaling, allowing
         </div>
       </a>
     </li>
-    <li>
-      <a href="/handbook/awakeners/clementine/">
-        <img src="/images/awakeners/ultra/clementine--mini.png" loading="lazy">
-        <div class="tierlist-label">
-          <div class="name">Clementine</div>
-          <div class="enlighten">AA</div>
-        </div>
-      </a>
-    </li>
   </ul>
 </div>
 
@@ -219,6 +210,15 @@ Given enough investment and support, these characters can reliably reach the ~10
         <img src="/images/awakeners/caro/sorel--mini.png" loading="lazy">
         <div class="tierlist-label">
           <div class="name">Sorel</div>
+          <div class="enlighten">AA</div>
+        </div>
+      </a>
+    </li>
+    <li>
+      <a href="/handbook/awakeners/clementine/">
+        <img src="/images/awakeners/ultra/clementine--mini.png" loading="lazy">
+        <div class="tierlist-label">
+          <div class="name">Clementine</div>
           <div class="enlighten">AA</div>
         </div>
       </a>

@@ -66,7 +66,7 @@ His Onyx Plumes inflict corrosion when played, boosting the damage dealt by Cast
 
 ### Onyx Plumes
 
-If you play a Castor card at the start of the turn, you trigger its **Quasar**. All of his cards have the same Quasar effect, which is to make a shield and add an **Onyx Plume** to your Draw Pile.
+If you play a Castor card at the start of the turn, you trigger its **Quasar**. All his cards have the same Quasar effect, which is to make a shield and add an **Onyx Plume** to your Draw Pile.
 
 Onyx Plumes are 0-cost cards which you can retain in hand to get shields at the end of each turn.
 
