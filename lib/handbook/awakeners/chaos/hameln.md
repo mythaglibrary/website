@@ -37,8 +37,19 @@ awakener:
             note: (Any Keyflare Regen)
           - id: gateway-of-truth
             note: (Any Keyflare Regen)
-  suggested_posses: []
-  suggested_posses_note: Any
+    - name: Example Build (DPS)
+      covenants:
+        - dream-of-medicine
+        - deus-ex-machina
+      wheels:
+        early_game:
+          - id: critical-point
+          - id: elevated-focus
+        astral_reign:
+          - id: eternal-requiem
+          - id: elevated-focus
+  suggested_posses:
+    - id: symphony-fourth
   works_well_with:
     - tawil
     - mouchette
@@ -57,12 +68,32 @@ Soul Overture inflicts random debuffs on enemies, which can inflict weakness and
 
 Hameln is fairly powerful in [Faded Legacy](/handbook/storylines#faded-legacy-arc-1) stages, as if you put him with other card draw and arithmetica supports, he can loop Memory Rondo and set up near-infinite combo turns. He falls off in [Astral Reign](/handbook/storylines#astral-reign-arc-2) because [Arithmetica Harmony](/handbook/storylines#arithmetica-harmony) limits the number of cards you can play each turn.
 
+### Damage
+
+If Hameln is E3 and equipped with his wheel, [Eternal Requiem](https://skeydb.com/database/wheels/eternal-requiem){target="_blank"}, his damage scales over time in long fights, allowing him to work as a slow and grindy damage dealer in [stall teams](/handbook/team#stall).
+
 ## How to Play
+
+### Support
 
 Play Memory Rondo to get Insights. Use Hameln’s exalt to copy good cards.
 
 If you expect the fight to go long, you can rouse Hameln for more arithmetica per turn.
 
+### DPS
+
+Spam Hameln’s exalt and Rondino/Crescendo cards. This will slowly boost Hameln’s damage over time.
+
 ## Teambuilding
 
 Hameln is mainly used for setting up DPS who want to play a lot of cards in one turn, like [Tawil](/handbook/awakeners/tawil/) and [GLotan](/handbook/awakeners/glotan/). He also notably has good synergy with DPS [GOgier](/handbook/awakeners/gogier/).
+
+DPS Hameln is used in [Mono Chaos teams](/handbook/team#mono-chaos).
+
+## High Investment
+
+Hameln's OE applies Rondino to two cards instead of one. His AA boosts the power of his DPS build.
+
+## Important Stats
+
+Build :skey: Keyflare Regen if Hameln is your [keyflare bot](/handbook/team#keyflare).

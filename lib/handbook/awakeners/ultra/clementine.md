@@ -27,6 +27,7 @@ awakener:
     - name: Example Build (Keyflare Support)
       covenants:
         - life-drain
+        - twisted-twins-black
       wheels:
         early_game:
           - id: analysis-of-death
@@ -84,7 +85,7 @@ At endgame, AA Clementine can also used as a main DPS with [Saya](/handbook/awak
 
 Clementine’s OE generates even more STR and keyflare, and inflicts both sets of debuffs at once.
 
-Her AA boosts her Symbiosis generation and doubles the damage of her exalt, making her a viable main DPS in long stages.
+Her AA boosts her Symbiosis generation and her Symbiosis cap. It also doubles the damage of her exalt, making her a viable main DPS in long stages.
 
 ## Important Stats
 

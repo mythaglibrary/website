@@ -8,7 +8,7 @@ icon: lucide/file-clock
 
 | Date | Notes |
 | --: | :-- |
-| **4 Dec 2026** | Overhauled guides for Ryker, Corposant, Thais, and Clementine. Lowered Clementine endgame dps ranking. |
+| **4 Dec 2026** | Overhauled guides for Ryker, Corposant, Thais, and Clementine. Lowered Clementine endgame dps ranking. Added notes on DPS Hameln to the Hameln guide. |
 | **4 Dec 2026** | Reworked the newbie tier list with a more useful ranking method. Re-tiered all units. Updated recommended teammates for many awakeners. Updated Tulu guide with a mention of his OE. Also updated the endgame tier list, and updated Returnal Line to note that it’s slightly better with GTulu and the RM changes. |
 | **3 Dec 2026** | Clarified Daffodil and GTulu guide wording. Added a mention of GTulu in Sorel’s guide. |
 | **2 Dec 2026** | Updated GTulu guide with info on non-Lemurian comps. Edited Daff guide. |
