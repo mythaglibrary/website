@@ -44,7 +44,7 @@ awakener:
   works_well_with_note: Anyone
 ---
 
-Murphy is a [keyflare support](/handbook/team#keyflare) who also function as a powerful tank.
+Murphy is a [keyflare support](/handbook/team#keyflare) who also functions as a powerful tank.
 
 Her exalt converts half of incoming damage into Sacrifice, a damage-over-time effect. You can then use her Vortex Reversal skill, or other sources of shielding, to mitigate the damage. In this way, Murphy can help you survive massive attacks, and provides a powerful defensive cooldown for [stall teams](/handbook/team#stall).
 
