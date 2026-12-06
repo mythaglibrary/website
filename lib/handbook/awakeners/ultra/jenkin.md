@@ -18,7 +18,7 @@ awakener:
         note: Role Player
   stopping_points:
     - 'Support: Any'
-    - 'DPS: E1, E3, OE'
+    - 'DPS: E1, E3, OE, AA'
   builds:
     - name: Example Build (Support)
       covenants:
@@ -38,24 +38,26 @@ awakener:
             note: (Any support)
     - name: Example Build (DPS)
       covenants:
+        - steppenwolf
         - april-tribute
-        - crimson-pulse
       wheels:
         early_game:
           - id: analysis-of-death
           - id: critical-point
         astral_reign:
-          - id: blade-of-the-titan
+          - id: path-forsaken
           - id: analysis-of-death
   suggested_posses:
     - id: tiny-wish
     - id: giants-reign
+    - id: a-mouses-wisdom
   works_well_with:
     - castor
     - vivian
     - saya
     - clementine
     - arachne
+    - horla
     - winkle
 ---
 
@@ -71,7 +73,7 @@ Rouse Jenkin. Use her exalt and play the generated cards to stack crit buffs for
 
 ### DPS
 
-Spend a lot of arithmetica on Mice Assemble to get a high-damage Swarm Impact. Try to set up a burst turn with all your STR and damage buffs, so Swarm Impact deals as much damage as possible.
+Use Jenkin’s exalt, then play Get ’em! Brown! and Swarm Impact to deal damage.
 
 ## Teambuilding
 
@@ -83,14 +85,24 @@ Jenkin works with any damage dealer who wants to crit, such as [GHelot](/handboo
 
 Jenkin has low damage, so she works well with teammates who apply corrosion for her to trigger, like [Castor](/handbook/awakeners/castor/), [Vivian](/handbook/awakeners/vivian/), or [Saya](/handbook/awakeners/saya/).
 
+[Vivian](/handbook/awakeners/vivian/) is Jenkin’s strongest teammate. She can feed Jenkin aliemus and apply corrosion to amplify Jenkin’s damage. Her Cauldron buff also gives Jenkin the damage multiplier needed to kill bosses.
+
 [Clementine](/handbook/awakeners/clementine/) is a universal support, but she is especially good at carrying Jenkin because Jenkin benefits greatly from STR.
 
 [Arachne](/handbook/awakeners/arachne/) boosts the damage of command cards, which Jenkin appreciates. Jenkin’s multiple-card burst is also useful for triggering [Arachne](/handbook/awakeners/arachne/)’s pursuits.
+
+[Horla](/handbook/awakeners/horla/) can grant Jenkin aliemus for her exalt, and the arithmetica-retaining effect of Happiness is useful for setting up Mice Assemble.
 
 [E3 Winkle](/handbook/awakeners/winkle/) lets Jenkin exalt multiple times in one turn, and the crit buff stacks.
 
 Defensive teammates like [Castor](/handbook/awakeners/castor/) or [Lily](/handbook/awakeners/lily/) can make up for Jenkin’s lack of survivability, and help her survive more dangerous stages.
 
+## High Investment
+
+Jenkin’s OE and AA are significant boosts to her DPS.
+
 ## Important Stats
 
-Build :crit-dmg: Crit DMG and :crit-rate: Crit Rate if you want Jenkin to deal damage.
+Build :crit-rate: Crit Rate if you’re using Jenkin as a DPS. She benefits less from :crit-dmg: Crit DMG because she already generates a lot of it herself.
+
+Jenkin benefits from going over 100% Crit Rate, because it increases the Base DMG of her cards. Alternatively, if you have good :dmg-amplification: [DMG Amplification](/handbook/team#dmg-amplification-base-dmg) and Base DMG wheels, you can give them to Jenkin.
