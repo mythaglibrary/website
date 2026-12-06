@@ -105,4 +105,4 @@ Jenkin’s OE and AA are significant boosts to her DPS.
 
 Build :crit-rate: Crit Rate if you’re using Jenkin as a DPS. She benefits less from :crit-dmg: Crit DMG because she already generates a lot of it herself.
 
-Jenkin benefits from going over 100% Crit Rate, because it increases the Base DMG of her cards. Alternatively, if you have good :dmg-amplification: [DMG Amplification](/handbook/team#dmg-amplification-base-dmg) and Base DMG wheels, you can give them to Jenkin.
+Jenkin benefits from going over 100% Crit Rate, because it increases the Base DMG of her cards. Alternatively, if you have good :dmg-amp: [DMG Amplification](/handbook/team#dmg-amplification-base-dmg) and Base DMG wheels, you can give them to Jenkin.

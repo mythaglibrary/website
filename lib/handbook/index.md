@@ -79,6 +79,10 @@ Thanks to Sor and Fjant for building the web version of the guide.
 - [Dracozion on Reddit](https://www.reddit.com/user/Dracozion/submitted/){target="_blank"} - in-depth D-Effect Zone explanations
 - [Kiro Takahashi](https://www.youtube.com/@linireo){target="_blank"} - stage clears with silly teams
 
+---
+
+- [My ko-fi page](https://ko-fi.com/cherimorimens) - if you want to give me a tip for making this guide ;w;
+
 
 !!! info "What about Flares?"
 
