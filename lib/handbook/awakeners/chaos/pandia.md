@@ -74,7 +74,7 @@ Pandia needs aliemus to do her thing, so she appreciates aliemus supports like [
 
 ### Astral Reign
 
-In [Astral Reign](/handbook/storylines#astral-reign-arc-2), Pandia benefits twice from damage buffs: once when dealing damage with Whip of Madness, and a second time when using her exalt. This means that unlike other characters, Pandia scales quadratically with STR and crit buffs, making her a good payoff for teams that generate a lot of STR.
+In [Astral Reign](/handbook/storylines#astral-reign-arc-2), Pandia benefits twice from damage buffs: once when dealing damage with Whip of Madness, and a second time when using her exalt. This means that unlike other characters, Pandia scales quadratically with crit buffs and multipliers, making her a good payoff for teams that generate a lot of STR.
 
 At high levels, Pandia is most commonly used with either [Pickman](/handbook/awakeners/pickman/) (in a Caro team) or [Tawil](/handbook/awakeners/tawil/) (in a [Mono Chaos team](/handbook/team#mono-chaos)). In both teams, the other character is the focus, and Pandia is simply used as a finisher to make use of the STR that they generate.
 
