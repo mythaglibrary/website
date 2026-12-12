@@ -42,6 +42,8 @@ awakener:
 
 Pollux is a DPS who retains cards in hand and sets up combos with Sacred Heart. Once prepared, he can unleash big bursts of damage that also inflict bleed.
 
+At the end of each battle, his damage is increased for the rest of the exploration. This makes him very strong in long exploration stages.
+
 ### Sacred Heart
 
 ![](/images/handbook/awakeners/pollux-sacred-heart.png){width=”640” class=”on-glb” loading=lazy}
@@ -63,8 +65,6 @@ Each individual Sacred Heart keeps track of the number of times you play it. A S
 * after using a Sacred Heart for the third time.
 
 If Pollux has Atonement by Pain, the next card he plays will deal a lot of bonus damage, and generate bonus shields and aliemus.
-
-The Atonement by Pain damage buff permanently increases at the end of each battle, making Pollux very strong in long exploration stages.
 
 ## How to Play
 
@@ -114,4 +114,4 @@ His AA is an absurd power spike which makes Sacred Hearts cost 0 arithmetica and
 
 Build :crit-rate: Crit Rate and :crit-dmg: Crit DMG.
 
-Don't bother with :dmg-amp: DMG Amplification or Base DMG. These are almost useless for Pollux, since most of his damage comes from the Atonement by Pain bonus.
+:dmg-amp: [DMG Amplification](/handbook/team#dmg-amplification-base-dmg) is a worse but still usable option. Base DMG is good if you can get it from wheels or relics.
