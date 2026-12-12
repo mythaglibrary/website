@@ -108,7 +108,7 @@ E1 is the bare minimum for Pollux, as it’s needed for his Sin Mark scaling. E3
 
 His OE is a very powerful damage buff which applies 50% of Atonement by Pain to every single card he plays that turn. This significantly boosts his damage ceiling, and makes him much easier to use, since you don’t have to spend so much time setting up Sacred Hearts.
 
-His AA is an absurd power spike which makes Sacred Hearts cost 0 arithmetica and deal double damage.
+His AA is an absurd power spike which makes Sacred Hearts cost 0 arithmetica and deal more damage.
 
 ## Important Stats
 
