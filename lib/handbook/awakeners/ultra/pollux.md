@@ -64,7 +64,7 @@ Each individual Sacred Heart keeps track of the number of times you play it. A S
 
 If Pollux has Atonement by Pain, the next card he plays will deal a lot of bonus damage, and generate bonus shields and aliemus.
 
-The Atonement by Pain damage buff increases at the end of each battle, making Pollux very strong in long exploration stages.
+The Atonement by Pain damage buff permanently increases at the end of each battle, making Pollux very strong in long exploration stages.
 
 ## How to Play
 
