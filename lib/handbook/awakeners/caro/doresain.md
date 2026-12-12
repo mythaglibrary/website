@@ -45,9 +45,9 @@ awakener:
     - saya
 ---
 
-Doresain is a DPS that specializes in executing mobs and enemies that are low on HP. He deals increased damage to such enemies, and gets a new Evernight’s Revel each time he gets a kill, allowing him to chain many kills in one turn.
+Doresain is a DPS that specializes in executing mobs and enemies that are low on HP. He deals increased damage to such enemies, and can chain many kills in one turn with Evernight’s Revels.
 
-He can also heal, generate STR, inflict vulnerable and access many supportive effects with Evernight’s Revel, making him a strong support.
+He can also heal, generate STR, inflict vulnerable, and in [Astral Reign](/handbook/storylines#astral-reign-arc-2), access many supportive effects with Evernight’s Revel.
 
 Doresain is very powerful in stages that give him opportunities to farm kills. His biggest issue is that he has a hard time getting enemies low on his own, so he often needs to be paired with a secondary DPS.
 

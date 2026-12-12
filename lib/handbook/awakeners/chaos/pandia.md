@@ -68,7 +68,7 @@ Alternatively, if you have another teammate building a lot of STR, you can run a
 
 ### Faded Legacy
 
-Pandia is a straightforward DPS who can go into any team that needs more damage. She works best with other counter-focused characters like [Daffodil](/handbook/awakeners/daffodil/), [Caecus](/handbook/awakeners/caecus/), or [Wanda](/handbook/awakeners/wanda/).
+Pandia is a straightforward DPS who can go into any team that needs AOE damage. She works best with other counter-focused characters like [Daffodil](/handbook/awakeners/daffodil/), [Caecus](/handbook/awakeners/caecus/), or [Wanda](/handbook/awakeners/wanda/).
 
 Pandia needs aliemus to do her thing, so she appreciates aliemus supports like [Vivian](/handbook/awakeners/vivian/) and [Winkle](/handbook/awakeners/winkle/). She also lacks defense, and may need defensive supports like [Caecus](/handbook/awakeners/caecus/) or [Castor](/handbook/awakeners/castor/) to survive harder stages.
 
