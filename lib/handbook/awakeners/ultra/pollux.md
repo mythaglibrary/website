@@ -113,5 +113,3 @@ His AA is an absurd power spike which makes Sacred Hearts cost 0 arithmetica and
 ## Important Stats
 
 Build :crit-rate: Crit Rate and :crit-dmg: Crit DMG.
-
-:dmg-amp: [DMG Amplification](/handbook/team#dmg-amplification-base-dmg) is a worse but still usable option. Base DMG is good if you can get it from wheels or relics.
