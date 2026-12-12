@@ -73,4 +73,4 @@ If you already have OE Pickman, you can consider pulling for Sorel enlightens. H
 
 ## Important Stats
 
-Build :crit-dmg: Crit DMG and :crit-rate: Crit Rate.
+Build :crit-rate: Crit Rate and :crit-dmg: Crit DMG.

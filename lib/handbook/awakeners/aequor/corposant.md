@@ -108,4 +108,4 @@ Corposant’s OE generates a lot of tentacles and speeds up her STR generation. 
 
 :death-resistance: Death Resistance improves Corposant’s shielding, in addition to its usual effect of making you harder to kill. This makes it a good stat for supportive Corposant builds.
 
-:crit-dmg: Crit DMG and :crit-rate: Crit Rate improve Corposant’s damage output, and also boost your teamwide tentacle damage.
+:crit-rate: Crit Rate and :crit-dmg: Crit DMG improve Corposant’s damage output, and also boost your teamwide tentacle damage.

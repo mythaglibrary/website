@@ -137,7 +137,7 @@ members:
 
 A stall team is based on surviving as long as possible. If you can survive forever, you don’t need to do much damage to beat a stage — a bit of damage each turn is enough.
 
-This type of team is most useful against chapter-end bosses and D-Effect Zone ▼ difficulty, where the enemies have too much HP for any damage dealer to kill in one shot.
+In [Astral Reign](/handbook/storylines), you can buy relics that generate poison or counter and use them as your main source of damage. This strategy is effective all the way into D-Effect Zone SS difficulty.
 
 Stall teams have to be wary of [Gaze](/handbook/storylines#light-cone-of-fate) if they take too long in normal fights. They also have to actually survive every attack to work properly. Some bosses deal too much damage, or scale too much over time, to be stalled.
 
@@ -185,7 +185,7 @@ A poison team is usually also a stall team, but it can be faster depending on th
 
 Poison teams are not very effective in high-difficulty [Astral Reign](/handbook/storylines) stages, such as D-Effect Zone ▼ difficulty, because of the poison cap. To deal with this, endgame players often run [Caraboo](/handbook/awakeners/caraboo/), to increase the team’s Max HP, and thus raise the poison cap.
 
-**Poison teams need to rouse everyone in [Astral Reign](/handbook/storylines).** This is because [Prismatic Lens](/handbook/storylines/#prismatic-lens) makes poison tick faster each turn for each roused character in the team.
+**Poison teams should rouse everyone in [Astral Reign](/handbook/storylines).** This is because [Prismatic Lens](/handbook/storylines/#prismatic-lens) makes poison tick faster each turn for each roused character in the team. You should also buy as many poison relics as possible to get the Corrosion set bonus.
 
 ### Counter
 
@@ -223,13 +223,13 @@ members:
 
 **A niche strategy for specific fights.**
 
-Counter teams are about stacking so much counter that enemies die when they attack you. At low levels, this is pretty easy. At endgame, it’s harder, but [Daffodil](/handbook/awakeners/daffodil/) and [Caecus](/handbook/awakeners/caecus/) can do it because their counter scales with buffs.
+Counter teams are about stacking so much counter that enemies die when they attack you. At low levels, this is pretty easy. At endgame, it’s harder, but [Daffodil](/handbook/awakeners/daffodil/) and [AA Caecus](/handbook/awakeners/caecus/) can do it because their counter scales with buffs.
 
 The effectiveness of counter varies depending on the stage. It’s amazing when enemies do a lot of multihit attacks. It’s awful against enemies that attack in big single hits, or against attacks that don’t trigger counter (such as poison, bleed, or tentacles).
 
 A good counter team has a plan B for when the enemies don’t trigger counter. The example team can use [Wanda](/handbook/awakeners/wanda/) to trigger counter extra times or convert counter directly into damage. It can also use [Arachne](/handbook/awakeners/arachne/)’s Final Verdict as an alternate win condition.
 
-**If you rely on permanent counter, you need to rouse everyone in [Astral Reign](/handbook/storylines).** This is because [Prismatic Lens](/handbook/storylines/#prismatic-lens) gives you bonus temporary counter each turn for each roused character in the team.
+**If you rely on permanent counter, you should rouse everyone in [Astral Reign](/handbook/storylines).** This is because [Prismatic Lens](/handbook/storylines/#prismatic-lens) gives you bonus temporary counter each turn for each roused character in the team. You should also buy as many counter relics as possible to get the Discernment set bonus.
 
 ## What Every Team Needs
 

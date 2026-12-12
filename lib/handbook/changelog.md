@@ -8,6 +8,7 @@ icon: lucide/file-clock
 
 | Date | Notes |
 | --: | :-- |
+| **12 Dec 2026** | Overhauled guides for Pandia, Caecus, Doresain, and Pollux. Also mentioned poison and counter relics in How to Build a Team. |
 | **7 Dec 2026** | Added shaggai to links. Removed draco’s weak/vuln guide since she isn’t updating it. |
 | **6 Dec 2026** | Updated Jenkin guide after feedback from fish. Also added ko-fi link. |
 | **4 Dec 2026** | Overhauled guides for Ryker, Corposant, Thais, and Clementine. Lowered Clementine endgame dps ranking. Added notes on DPS Hameln to the Hameln guide. |

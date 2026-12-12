@@ -3,7 +3,7 @@ title: Pandia
 description: Builds, strategy, and gameplay tips for the Morimens character Pandia.
 template: awakeners/awakener.html
 awakener:
-  tagline: Niche Counter DPS / Counter Removal Bot
+  tagline: Counter Scaling DPS
   roles:
     - Counter
     - AOE
@@ -30,33 +30,60 @@ awakener:
         astral_reign:
           - id: drifting-in-desire
           - id: analysis-of-death
-    - name: Example Build (Keyflare Support)
-      covenants:
-        - life-drain
-      wheels:
-        early_game:
-          - id: gluttony
-            note: (Any support)
-          - id: frenzy
-            note: (Any support)
-        astral_reign:
-          - id: merciful-nurturing
-            note: (Any Keyflare Regen)
-          - id: gateway-of-truth
-            note: (Any Keyflare Regen)
   suggested_posses:
     - id: tiny-wish
-    - id: feast-of-decay
+    - id: the-lone-seed
+      note: In Astral Reign
     - id: voracious-resolve
       note: With Pickman
   works_well_with:
     - vivian
     - pickman
-    - daffodil
-    - wanda
     - tawil
+    - daffodil
+    - caecus
 ---
 
-Pandia’s exalt converts your counter into high AOE damage. She’s a solid damage dealer in [Faded Legacy](/handbook/storylines#faded-legacy-arc-1), but [Astral Reign](/handbook/storylines#astral-reign-arc-2) rules nerf her damage output.
+Pandia is a DPS who generates counter, and uses her exalt to convert it into a big AOE attack.
 
-She can also be brought as a support to dispel counter from enemies with Wax-Hot Desire.
+In [Faded Legacy](/handbook/storylines#faded-legacy-arc-1) and [Astral Reign](/handbook/storylines#astral-reign-arc-2), she has very different playstyles, because of the rules changes and her Astral Reign soulforge talent.
+
+In addition to her damage-dealing role, Pandia is also the only character who can remove enemy counter (other than [Tawil](/handbook/awakeners/tawil/), who can copy her cards). She can be brought as a support if you’re having problems with that.
+
+## How to Play
+
+### Faded Legacy
+
+Use Pandia’s rouse or other awakeners to generate counter, then use Pandia’s exalt to deal high AOE damage.
+
+### Astral Reign
+
+Use [The Lone Seed](https://skeydb.com/database/posses/the-lone-seed) to stockpile many copies of Whip of Madness in hand. On your burst turn, stack all your damage buffs, then play all the Whips at once, and use Pandia’s exalt.
+
+![](/images/handbook/awakeners/pandia-whips.png){width="100%" class="on-glb" loading=lazy}
+
+Alternatively, if you have another teammate building a lot of STR, you can run a different posse and use one Whip of Madness to accomplish the same thing.
+
+## Teambuilding
+
+### Faded Legacy
+
+Pandia is a straightforward DPS who can go into any team that needs more damage. She works best with other counter-focused characters like [Daffodil](/handbook/awakeners/daffodil/), [Caecus](/handbook/awakeners/caecus/), or [Wanda](/handbook/awakeners/wanda/).
+
+Pandia needs aliemus to do her thing, so she appreciates aliemus supports like [Vivian](/handbook/awakeners/vivian/) and [Winkle](/handbook/awakeners/winkle/). She also lacks defense, and may need defensive supports like [Caecus](/handbook/awakeners/caecus/) or [Castor](/handbook/awakeners/castor/) to survive harder stages.
+
+### Astral Reign
+
+In [Astral Reign](/handbook/storylines#astral-reign-arc-2), Pandia benefits twice from damage buffs: once when dealing damage with Whip of Madness, and a second time when using her exalt. This means that unlike other characters, Pandia scales quadratically with STR and crit buffs, making her a good payoff for teams that generate a lot of STR.
+
+At high levels, Pandia is most commonly used with either [Pickman](/handbook/awakeners/pickman/) (in a Caro team) or [Tawil](/handbook/awakeners/tawil/) (in a [Mono Chaos team](/handbook/team#mono-chaos)). In both teams, the other character is the focus, and Pandia is simply used as a finisher to make use of the STR that they generate.
+
+Pandia works very well with [Vivian](/handbook/awakeners/vivian/), who supplies her with aliemus and damage buffs. She also benefits from other generically useful teammates like [Thais](/handbook/awakeners/thais/), [Ryker](/handbook/awakeners/ryker/), [Aigis](/handbook/awakeners/aigis/), etc.
+
+## High Investment
+
+Pandia’s OE inflicts vulnerable, reducing the need for a vulnerable applier on her team.
+
+## Important Stats
+
+Build :crit-rate: Crit Rate and :crit-dmg: Crit DMG.

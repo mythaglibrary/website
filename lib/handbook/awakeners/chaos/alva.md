@@ -103,4 +103,4 @@ Her AA grants bonus shields, which are significant both for damage and survivabi
 
 ## Important Stats
 
-Build :crit-dmg: Crit DMG and :crit-rate: Crit Rate if you’re using Alva as a DPS.
+Build :crit-rate: Crit Rate and :crit-dmg: Crit DMG if you’re using Alva as a DPS.

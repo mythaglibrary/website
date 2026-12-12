@@ -196,4 +196,4 @@ Tawil’s rouse adds a multiplier to Their :skey: Keyflare Regen, making Them a 
 
 If Tawil is in a [Mono Chaos team](/handbook/team#mono-chaos), They can also hold :realm-mastery: Realm Mastery to boost the Chaos Realm Mastery effect.
 
-Build :crit-dmg: Crit DMG and :crit-rate: Crit Rate if you’re using Tawil as a DPS.
+Build :crit-rate: Crit Rate and :crit-dmg: Crit DMG if you’re using Tawil as a DPS.

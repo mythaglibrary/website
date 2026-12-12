@@ -89,4 +89,4 @@ In both cases, [GDoll](/handbook/awakeners/gdoll/) can provide Lotan with aliemu
 
 ## Important Stats
 
-Build :crit-dmg: Crit DMG and :crit-rate: Crit Rate if you want Lotan to deal damage with her cards.
+Build :crit-rate: Crit Rate and :crit-dmg: Crit DMG if you want Lotan to deal damage with her cards.

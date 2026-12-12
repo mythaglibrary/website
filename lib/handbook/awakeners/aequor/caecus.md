@@ -3,11 +3,12 @@ title: Caecus
 description: Builds, strategy, and gameplay tips for the Morimens character Caecus.
 template: awakeners/awakener.html
 awakener:
-  tagline: Offensive Healer / Counter Driver
+  tagline: Healer & Counter Support
   roles:
     - Heals
     - Vulnerable
     - Counter
+    - Tentacle DMG
     - Dispel Weakness
   ranks:
     dps:
@@ -46,6 +47,7 @@ awakener:
           - id: drifting-in-desire
           - id: cloaked-in-the-night
   suggested_posses:
+    - id: ephemeral-eternity
     - id: feast-of-decay
   works_well_with:
     - pickman
@@ -55,8 +57,32 @@ awakener:
     - tawil
 ---
 
-A support who brings easy access to vulnerable, and also heals for a lot after being roused.
+Caecus is a support who provides healing over time, and easy access to vulnerable with his exalt.
 
-In long fights where you can stall and build counter, Caecus works as a (very slow) DPS.
+In [counter teams](/handbook/team#counter), he can use Protective Scales to multiply your counter triggers.
 
-His counter scales with STR and critical hits, making him one of the rare endgame viable counter stackers (with enough buffs from his teammates).
+When given STR and crit buffs, he can also generate a decent amount of counter himself with Shattered Halberd.
+
+## How to Play
+
+Rouse Caecus and play his cards. Use his exalt to inflict vulnerable.
+
+## Teambuilding
+
+Caecus is a decent filler support who fits into any team as a cheap and effective healer.
+
+He works best in a [stall](/handbook/team#stall) strategy that looks to grind out bosses over many turns, with teammates like [Pontos](/handbook/awakeners/pontos), [Wanda](/handbook/awakeners/wanda), or [Caraboo](/handbook/awakeners/caraboo).
+
+Caecus can be used as a DPS if paired with a support that buffs his Shattered Halberd. Options for supports include [Pickman](/handbook/awakeners/pickman), [Arachne](/handbook/awakeners/arachne), and [Tawil](/handbook/awakeners/tawil).
+
+## High Investment
+
+Caecus’s AA supercharges his counter generation, making him a viable counter DPS by himself.
+
+There is a common Reddit myth that Caecus’s E3 is important. The 15 HP heal per turn is not, in fact, particularly impactful. Caecus’s rouse, his soulforge talent, and the wheel [Fin of Sorrow](https://skeydb.com/database/wheels/fin-of-sorrow) all contribute more healing.
+
+## Important Stats
+
+Build :crit-rate: Crit Rate and :crit-dmg: Crit DMG if you want Caecus to deal damage with Shattered Halbard.
+
+:sigil-yield: Sigil Yield makes Caecus’s Strike deal more damage. This is effectively useless and can be ignored.
