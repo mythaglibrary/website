@@ -48,7 +48,7 @@ Pandia is a DPS who generates counter, and uses her exalt to convert it into a b
 
 In [Faded Legacy](/handbook/storylines#faded-legacy-arc-1) and [Astral Reign](/handbook/storylines#astral-reign-arc-2), she has very different playstyles, because of the rules changes and her Astral Reign soulforge talent.
 
-In addition to her damage-dealing role, Pandia is also the only character who can remove enemy counter (other than [Tawil](/handbook/awakeners/tawil/), who can copy her cards). She can be brought as a support if you’re having problems with that.
+In addition to her damage-dealing role, Pandia is the only character who can remove enemy counter (other than [Tawil](/handbook/awakeners/tawil/), who can copy her cards). She can be brought as a support if you’re having problems with that.
 
 ## How to Play
 

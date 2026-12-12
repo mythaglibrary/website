@@ -35,7 +35,8 @@ awakener:
   suggested_posses:
     - id: cruel-homage
     - id: tiny-wish
-    - id: giants-reign
+    - id: voracious-resolve
+      note: With Pickman
   works_well_with:
     - pickman
     - vivian
