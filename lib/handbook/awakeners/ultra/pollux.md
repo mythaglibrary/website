@@ -74,9 +74,9 @@ At low levels, Pollux can end fights just by using his exalt followed by Soulsea
 
 ### Sin Mark Stacking
 
-In long fights, you should first focus on building Sin Mark stacks, then try to set up a Sacred Heart combo turn.
+In long fights, you should focus on building Sin Mark stacks to boost Pollux’s damage.
 
-Sin Mark is a multiplier for Pollux’s damage. Every time you play a Sacred Heart, Pollux’s damage is increased by 3% for that fight. Naturally, you should rouse Pollux at the start of every fight, then spam Sacred Hearts to build up Sin Mark as fast as possible.
+Every time you play a Sacred Heart, Pollux’s damage is increased by 3% for that fight. Naturally, you should rouse Pollux at the start of every fight, then spam Sacred Hearts to build up Sin Mark as fast as possible.
 
 You can redraw Sacred Hearts with Insights from Annihilation, the posse [Sacred Bleeding Heart](https://skeydb.com/database/posses/sacred-bleeding-heart){target=”_blank”}, or other sources of card draw such as [Castor](/handbook/awakeners/castor/)’s Onyx Plumes.
 
