@@ -50,7 +50,7 @@ Pollux is a DPS who retains cards in hand and sets up combos with Sacred Heart. 
 
 When you play Sacred Heart, it deals a small amount of damage, generates stacks of **Sin Mark**, and replaces itself on top of your Draw Pile.
 
-**Sin Mark** is a buff that acts as a unique damage multiplier for Pollux. It inflicts bonus bleed every time Pollux deals damage, and stacks up to 100 times.
+**Sin Mark** is a buff that acts as a unique damage multiplier for Pollux. It inflicts bonus bleed every time Pollux deals damage, and stacks infinitely.
 
 Each individual Sacred Heart keeps track of the number of times you play it. A Sacred Heart that has been played two times will glow yellow in your hand. When it’s played for the third time, it’s exhausted, and gives the **Atonement by Pain** buff to the next card Pollux plays. At E3, it also makes that card take effect twice.
 
@@ -82,7 +82,7 @@ You can redraw Sacred Hearts with Insights from Annihilation, the posse [Sacred 
 
 ### Atonement by Pain Combo
 
-Once you have 50 or 100 Sin Mark stacks, you can start setting up a combo turn. The idea is to play a lot of Pollux cards in one turn, all of them benefiting from the Atonement by Pain buff.
+Once you have 100 Sin Mark stacks, you can start setting up a combo turn. The idea is to play a lot of Pollux cards in one turn, all of them benefiting from the Atonement by Pain buff.
 
 On your burst turn, you should have a hand of 0-cost 3/3 Sacred Hearts. First use Pollux’s exalt, then play all of the Sacred Hearts, and finally play Cleansing Judgment or Soulsearing Light.
 
