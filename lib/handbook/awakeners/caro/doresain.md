@@ -57,7 +57,7 @@ Use Doresain’s cards to generate STR and inflict vulnerable.
 
 Use his exalt and Revels to deal damage, and hopefully kill enemies that are low on HP.
 
-Evernight’s Revel increases the damage of all other Revels played in the same turn, so if you can’t get a kill right away, you should save them for a burst turn where you can play many Revels at once.
+At E3, each extra Evernight’s Revel played in the same turn deals bonus damage, so if you can’t get a kill right away, you should save them for a burst turn where you can play many Revels at once.
 
 If Doresain is equipped with his SSR wheel, [Kiss of Repose](https://skeydb.com/database/wheels/kiss-of-repose){target="_blank"}, remember to feed him an embryo every 3 turns to get the bonus aliemus.
 
