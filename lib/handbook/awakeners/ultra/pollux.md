@@ -113,3 +113,5 @@ His AA is an absurd power spike which makes Sacred Hearts cost 0 arithmetica and
 ## Important Stats
 
 Build :crit-rate: Crit Rate and :crit-dmg: Crit DMG.
+
+Don't bother with :dmg-amp: DMG Amplification or Base DMG. These are almost useless for Pollux, since most of his damage comes from the Atonement by Pain bonus.
