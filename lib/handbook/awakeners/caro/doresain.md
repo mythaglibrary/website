@@ -45,7 +45,7 @@ awakener:
     - saya
 ---
 
-Doresain is a DPS that specializes in executing mobs and enemies that are low on HP. He deals increased damage to such enemies, and can chain many kills in one turn with Evernight’s Revels.
+Doresain is a DPS that specializes in executing mobs and enemies that are low on HP. He deals increased damage to such enemies, and can use Evernight’s Revel to chain many kills in one turn.
 
 He can also heal, generate STR, inflict vulnerable, and in [Astral Reign](/handbook/storylines#astral-reign-arc-2), access many supportive effects with Evernight’s Revel.
 
@@ -57,7 +57,7 @@ Use Doresain’s cards to generate STR and inflict vulnerable.
 
 Use his exalt and Revels to deal damage, and hopefully kill enemies that are low on HP.
 
-Evernight’s Revel increases the damage of all other Revels you play in the same turn, so if you can’t get a kill right away, you should save them for a burst turn where you can play many Revels at once.
+Evernight’s Revel increases the damage of all other Revels played in the same turn, so if you can’t get a kill right away, you should save them for a burst turn where you can play many Revels at once.
 
 If Doresain is equipped with his SSR wheel, [Kiss of Repose](https://skeydb.com/database/wheels/kiss-of-repose){target="_blank"}, remember to feed him an embryo every 3 turns to get the bonus aliemus.
 

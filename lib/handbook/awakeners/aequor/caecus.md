@@ -18,7 +18,7 @@ awakener:
       - tier: B
         note: Role Player
   stopping_points:
-    - 'E0, E2, AA'
+    - 'E0, E2, OE, AA'
   builds:
     - name: Example Build (Support)
       covenants:
@@ -77,7 +77,7 @@ Caecus can be used as a DPS if paired with a support that buffs his Shattered Ha
 
 ## High Investment
 
-Caecus’s AA supercharges his counter generation, making him a viable counter DPS by himself.
+Caecus’s OE generates more counter than usual. His AA supercharges his counter generation, making him a viable counter DPS by himself.
 
 There is a common Reddit myth that Caecus’s E3 is important. The 15 HP heal per turn is not, in fact, particularly impactful. Caecus’s rouse, his soulforge talent, and the wheel [Fin of Sorrow](https://skeydb.com/database/wheels/fin-of-sorrow) all contribute more healing.
 
