@@ -83,6 +83,6 @@ There is a common Reddit myth that Caecus’s E3 is important. The 15 HP heal pe
 
 ## Important Stats
 
-Build :crit-rate: Crit Rate and :crit-dmg: Crit DMG if you want Caecus to deal damage with Shattered Halbard.
+Build :crit-rate: Crit Rate and :crit-dmg: Crit DMG if you want Caecus to deal damage with Shattered Halberd.
 
 :sigil-yield: Sigil Yield makes Caecus’s Strike deal more damage. This is effectively useless and can be ignored.
