@@ -58,7 +58,7 @@ Use Pandia’s rouse or other awakeners to generate counter, then use Pandia’s
 
 ### Astral Reign
 
-Use [The Lone Seed](https://skeydb.com/database/posses/the-lone-seed) to stockpile many copies of Whip of Madness in hand. On your burst turn, stack all your damage buffs, then play all the Whips at once, and use Pandia’s exalt.
+Use [The Lone Seed](https://skeydb.com/database/posses/the-lone-seed) to stockpile many copies of Whip of Madness in hand. On your burst turn (ideally a turn where the enemy is attacking you), stack all your damage buffs, then play all the Whips at once, and use Pandia’s exalt.
 
 ![](/images/handbook/awakeners/pandia-whips.png){width="100%" class="on-glb" loading=lazy}
 

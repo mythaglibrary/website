@@ -8,6 +8,7 @@ icon: lucide/file-clock
 
 | Date | Notes |
 | --: | :-- |
+| **13 Dec 2026** | Updated Pandia guide. |
 | **12 Dec 2026** | Overhauled guides for Pandia, Caecus, Doresain, and Pollux. Also mentioned poison and counter relics in How to Build a Team. |
 | **7 Dec 2026** | Added shaggai to links. Removed draco’s weak/vuln guide since she isn’t updating it. |
 | **6 Dec 2026** | Updated Jenkin guide after feedback from fish. Also added ko-fi link. |
