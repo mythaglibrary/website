@@ -22,13 +22,13 @@ The **Main Stat** that can appear in each position is shown in this table:
 
 At **player level 35,** you will have the option to use **Thousand Face Seals** (commonly referred to as **Stamps**) to **upgrade the Main Stat** up to +12. The price goes up every 4 increments.
 
-If you decide you no longer need a particular piece, you can **Dismantle** it. This refunds the **Stamps** used to upgrade the piece and gives you a **Covenant Remnant.** **Covenant Remnants** can be converted into more **Seals.** Do note, however, that dismantling does not refund the **Stamps** used to roll for **Sub-Stats.**
+If you decide you no longer need a particular piece, you can **Dismantle** it. This gives you 1 **Stamp** and refunds the ones used to upgrade the piece. Do note, however, that dismantling does not refund the **Stamps** used to roll for **Sub-Stats.**
 
 ## Substats
 
-At **Player Level 45,** you unlock the ability to use **Stamps** to roll for a **set of 3 Random Sub-Stats.** Once you have reached this player level, every time you get a new piece, it will come with preexisting substats. But you can use 3 **Stamps** to add them to an old one that didn't have them.
+At **Player Level 45,** you unlock the ability to use **Stamps** to roll **(Transcribe)** for a **set of 3 Random Sub-Stats.** Once you have reached this player level, every time you get a new piece, it will come with preexisting substats. But you can use 3 **Stamps** to add them to an old one that didn't have them (particularly usefull for sets that you have to buy in the shops or that already have the desired main stat).
 
-You can spend **Stamps** to **reroll Sub-Stats,** which are completely random from all possible stats. You can lock 1 or 2 of them with **Remembrance Quills,** which will keep them from changing when you continue to reroll the rest. Locking 1 **Sub-Stat** requires 1 **Quill** per reroll. Locking 2 **Sub-Stats** requires 10.
+You can spend **Stamps** to **reroll Sub-Stats,** which are completely random from all possible stats. You can lock 1 or 2 of them with **Remembrance Quills or 20 Stamps,** which will keep them from changing when you continue to reroll the rest. Locking 1 **Sub-Stat** requires 1 **Quill** per reroll. Locking 2 **Sub-Stats** requires 10.
 
 Each **Sub-stat** can have a **range of values,** which is maxed out at 8/8. The values of each **Sub-stat** can be seen in this table:
 
@@ -47,17 +47,30 @@ Substats go from 1/8 of the full value up to the max.
 | <span class="inline-flex-center">![](/images/icons/stats/aliemus-regen.png#only-dark){width="14" loading=lazy} ![](/images/icons/stats/aliemus-regen--dark.png#only-light){width="14" loading=lazy} Aliemus Regen</span>                                                    |           0.1 |       0.8 |
 | <span class="inline-flex-center">![](/images/icons/stats/realm-mastery.png#only-dark){width="14" loading=lazy} ![](/images/icons/stats/realm-mastery--dark.png#only-light){width="14" loading=lazy} Realm Mastery</span>                                                    |           0.5 |         4 |
 
+You will have the option to **Manually Transcribe** or use the **Auto-transcription feature**. 
+With it you will be able to **set the desired substat value and the desired stat(s)** you are rolling for, and **automatically reroll until you find them**.
+**IMPORTANT NOTE:** At the moment you **can't decide how many times to roll** (there is only a limit of 100), and **can't stop the process once it's started**, or select different values for different stats. So **we recommend using lower values to start**, unless you are ready to potentially spend thousands of Seals, and to **Manually Reroll after you lock 1 or 2 of them**. 
+
+## Covenant Binding
+
+At higher Account Levels, you will be able to **Bind Covenants to a unit** from the **Covenant section** of each unit (where you can see their Overview, Talents etc.).
+**Binding a covenant piece will remove it from the general pool** shared by all units and leave it **usable only on the bound one** (to use it in the lineup you have to completly remove the current covenat pieces, or plan, and it will appear automatically), but they can still use normal non-bounded sets, if you equip them.
+**Binding a piece** will **increase his Main Stat by 50%**; this is a nice boost if you are struggling with crit, want extra keyflare and can give a high amount of DR, but not mandatory to immediately get.
+But **to remove a Bound piece** you will have to **spend 10 others of the same set each**; this can become costly for the ones you have to buy from the shop, or by using an Origin of Time to reset a unit (mostly a qof bonus).
+
+We recommend **focusing first on building General Sets** that can be shared around in various teams, and **later on on specific and custom-made ones** for each unit's needs, with the bounded one being the more frequently used for them (like how we explain below).
+
 ## Stat Priority and How to Build Them
 
 ### General Stat Priorities
 
-The general priority for **Main and Sub-stats for a DPS** is: **Crit Rate** (more important in Astral Reign as relics give lots of Crit Rate in Faded Legacy) \> **Crit Damage** \> **Keyflare** \> **DMG Amp/DR** \> **Others.**
+The general priority for **Main and Sub-stats for a DPS** is (generally): **Crit Rate** (more important in Astral Reign as relics give lots of Crit Rate in Faded Legacy) \> **Crit Damage** \> **Keyflare** \> **DMG Amp/DR** \> **Others.**
 
-**For supports,** the general priority is: **Keyflare** (Very important in Astral Reign as it is needed to Rouse units) \> **DMG Amp/DR** \> **Sigil Yield/Aliemus/Realm Mastery.**
+**For supports,** the general priority is: **Keyflare** (Very important in Astral Reign as it is needed to Rouse units) \> **DR/DMG Amp** \> **Sigil Yield/Realm Mastery/Aliemus.**
 
 Some covenants may need a specific stat to focus on, which you can see in the next section.
 
-Some units may scale with a specific stat from their talents. The [Mythag Compendium](https://docs.google.com/spreadsheets/d/1TCU7LJRzqKeuvLe97y_TfGZ-j6jq5bZX6hskAAJ2mFQ/){target="_blank"} offers a helpful general guide as to what they may prefer.
+Some units may scale with a specific stat from their talents. The [New Player Handbook](https://mythag.net/handbook/awakeners/){target="_blank"} and [Mythag Compendium](https://docs.google.com/spreadsheets/d/1TCU7LJRzqKeuvLe97y_TfGZ-j6jq5bZX6hskAAJ2mFQ/){target="_blank"} can offer a helpful general guide as to what they may prefer, but you can decide what to use depending on your team's needs and applications.
 
 ### How to Build Them and What to Go for First
 
@@ -65,11 +78,11 @@ At the start, it's better to build **more universal sets** that can be used in a
 
 After taking the desired Main Stats on the 6 pieces, **upgrade them to +12** (adding substats, for the older ones that don't have them, should be done first).
 
-At the very start, you can get by with the +12 main stats and even low rolls for some of the desired substats, to then refine them later on. When you want to refine them, you can look at the substats you have and **prepare to reroll.** The objective is to **get a max roll (8), or even a 7** if you don't want to strive for absolute perfection (a point of difference will not make or break a cov or a team), **then lock it and roll for other** high core stats.
+At the very start, you can get by with the +12 main stats and even low rolls for some of the desired substats, to then refine them later on. When you want to refine them, you can look at the substats you have and **prepare to reroll.** The initial objective, when you are still very low on resources, can be to settle for even 1 useful stat in every piece at 4-5, and later on you can work on refining them to **get a max roll (8), or even a 7** (be warry of selecting 8 with the automatic reroll feature, especiallty for just 1 or 2 stats, because you can't stop it when it start) if you don't want to strive for absolute perfection (a point of difference will not make or break a cov or a team), **then lock it and MANUALY roll for other** high core stats. 
 
 **When you roll a second good substat,** you can **continue to the next piece,** because locking 2 will spend 10 Quills per reroll, so it's better to focus on improving the rest before doing further refining (and in general, it's better to be less picky for the last slot).
 
-**Do the same for the other pieces** until you have the set ready to go. Around 80% completion could be an ok place for the start (considering full +12 mainstats), but if it's lower, it's ok, there will be time to optimize later too.
+**Do the same for the other pieces** until you have the set ready to go. Around 80% completion could be an alright place to start (considering full +12 mainstats), but if it's lower, it's ok; there will be time to optimize later too.
 
 ## Universal Starting Sets
 
@@ -91,12 +104,12 @@ The first to consider building (after completing Story Chapter 7).
   - Main Stats
     {.heading}
 
-    I Keyflare &middot; II MR/Sigil &middot; III AMP/DR &middot; IV Keyflare &middot; V Keyflare &middot; VI Any
+    I Keyflare &middot; II MR/Sigil &middot; III DR/AMP &middot; IV Keyflare &middot; V Keyflare &middot; VI Any
 
   - Substats
     {.heading}
 
-    Focus on **Keyflare > AMP/DR > RM > Aliemus/Sigil**
+    Focus on **Keyflare > RR/AMP > RM > Aliemus/Sigil**
 
     (the important thing is just Keyflare, the rest is extra)
 </div>
@@ -127,34 +140,6 @@ A second pretty versatile set, that you could consider building 2 of in time.
     Focus on **DR > Keyflare > AMP > RM > Aliemus/Sigil**
 
     (the important thing is just DR, and some Keyflare, the rest is extra)
-</div>
-
-### Re-evolution (Team Unique)
-
-<p class="flex-center" markdown="span">
-  ![](/images/covenants/re-evolution--icon.png){width="136" loading=lazy}
-  ![](/images/covenants/re-evolution.png){width="96" loading=lazy}
-</p>
-
-A possible third option, but it's more costly to acquire from the shop, and the effect is less impactful than the rest, so it can be considered, but not a full priority.
-
-<div class="grid cards" markdown style="grid-template-columns: 1fr;">
-  - Reason
-    {.heading}
-
-    It's a valid option for units that want and can exalt multiple times per fight. Do remember that the regeneration takes effect only after you exalt, so it's not to charge the first faster, but to use it more frequently during a single fight.
-
-  - Main Stats
-    {.heading}
-
-    I Aliemus &middot; II MR/Sigil &middot; III AMP/DR &middot; IV Aliemus &middot; V Aliemus &middot; VI Any
-
-  - Substats
-    {.heading}
-
-    Focus on **Aliemus > Keyflare > AMP/DR > RM > Sigil**
-
-    (The focus is Aliemus with Keyflare when possible, the rest is extra)
 </div>
 
 ## DPS Sets
@@ -191,7 +176,7 @@ Now, **for DPS,** some covenants can be flexibly used in most cases, but the Bes
     (the important thing is Crit/Crit DMG and maybe some Keyflare, the rest is extra)
 </div>
 
-### Crimson Pulse
+### Crimson Pulse (optional)
 
 <p class="flex-center" markdown="span">
   ![](/images/covenants/crimson-pulse--icon.png){width="136" loading=lazy}
@@ -219,7 +204,7 @@ Now, **for DPS,** some covenants can be flexibly used in most cases, but the Bes
     (the important thing is Crit/Crit DMG and maybe some Keyflare, the rest is extra)
 </div>
 
-### Dream of Medicine (Team Unique)
+### Dream of Medicine (Good when needed, Team Unique)
 
 <p class="flex-center" markdown="span">
   ![](/images/covenants/dream-of-medicine--icon.png){width="136" loading=lazy}
@@ -230,7 +215,7 @@ Now, **for DPS,** some covenants can be flexibly used in most cases, but the Bes
   - Reason
     {.heading}
 
-    Different units can appreciate having 2 extra skill cards in the deck; no other set can do this kind of effect. It's always useful to have a built set (after you get to Keeper lv 58).
+    Different units can appreciate having 2 extra skill cards in the deck; no other set can do this kind of effect. The build is for DPS, but many supports can also use the set, so, in time, you can also make a general support one or custom-made for them. It's always useful to have a built set.
 
   - Main Stats
     {.heading}
@@ -253,7 +238,8 @@ Now, **for DPS,** some covenants can be flexibly used in most cases, but the Bes
 
 **Notes:**
 
-* **Steppenwolf** likes to be built with Damage AMP, too.
-* **Scarlet Embrace** likes to secure Crit Rate more.
+* **Deus Ex** is a nice initial cov for some extra resources, and can be particularly useful in Primordia: Chaos, or specific teams, to enable more combo plays.
+* **Steppenwolf** is good for high base damage or heavy poison\counter generators; depending on the unit, it can build crit or amp more.
+* **Scarlet Embrace** is now a useful secondary KF generator, if you can hit a couple of times, particularly in caro (where Life-drain changes passive).
 
-**Some units prefer to run specific Covenants with particular main and substats.** You can look in the [Compendium](https://docs.google.com/spreadsheets/d/1TCU7LJRzqKeuvLe97y_TfGZ-j6jq5bZX6hskAAJ2mFQ/){target="_blank"} to see what Covenant and Stat they may like and build personalized ones in time, when you have spare resources to invest.
+**Some units prefer to run specific Covenants with particular main and substats.** You can look in the [New Player Handbook](https://mythag.net/handbook/awakeners/){target="_blank"} or [Compendium](https://docs.google.com/spreadsheets/d/1TCU7LJRzqKeuvLe97y_TfGZ-j6jq5bZX6hskAAJ2mFQ/){target="_blank"} to see what Covenant and Stat they may like and build personalized ones in time, when you have spare resources to invest.
