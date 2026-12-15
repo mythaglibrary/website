@@ -98,7 +98,9 @@ Characters that generate alert, like [Agrippa](/handbook/awakeners/agrippa/) and
 
 ## High Investment
 
-Castor’s OE is a nice defensive boost if you can afford it. His AA improves his corrosion, making mob fights easier.
+Castor’s OE is a nice defensive boost if you can afford it.
+
+His AA improves the damage dealt by triggering corrosion. This makes mob fights easier, and can result in huge damage boosts if paired with another corrosion applier like [Vivian](/handbook/awakeners/vivian/).
 
 ## Important Stats
 
