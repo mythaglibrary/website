@@ -22,7 +22,7 @@ icon: lucide/book-open
 
 !!! note ""
 
-    Last updated 15 December 2026 (V2.7.0.8 - 3rd Anniversary + GTulu)
+    Last updated 17 December 2026 (V2.7.0.8 - 3rd Anniversary + GTulu)
 
 !!! info ""
 
@@ -39,7 +39,7 @@ This guide is aimed at new players who are just starting the game. You can use i
 
 This info is based on my experience as a veteran player and speedrunner, as well as the opinions of top players in the EN community. No advice is perfect, however I have tried to make this guide as unbiased and complete as possible.
 
-Thanks to the following players for their feedback: Al, Alice, Angbak, Anna, Arandomflamev2, Aria, Arintal, Arisu, Aurora, Bagels, Blecnes, Bluelien, Calliphora, Catato, cornonthemacabre, denyess, dracozion, dudu, Ellie, Exo, Fibrinogen, fish, Frosthief, John Morimens, Jolly, Juice, juno, Jynn, Kaly, Klips, L, Lens, Lil poison bro, Linasera, Megidola, Melwyn, Mengluo, Mika, mogoo, moonie, monchi, Null, PolkaRain, ppep, Rascal, Redz, Reya, Selna, smile, Snorlax, Soma, SovietOnion, Spooky, Tea, VxVendetta, Zekiel, Zyocuh.
+Thanks to the following players for their feedback: Al, Alice, Angbak, Anna, Arandomflamev2, Aria, Arintal, Arisu, Aurora, Bagels, Blecnes, Bluelien, Calliphora, Catato, cornonthemacabre, denyess, dracozion, dudu, Ellie, Exo, Fibrinogen, fish, Frosthief, Jad, John Morimens, Jolly, Juice, juno, Jynn, Kaly, Klips, L, Lens, Lil poison bro, Linasera, Megidola, Melwyn, Mengluo, Mika, mogoo, moonie, monchi, Null, PolkaRain, ppep, Rascal, Redz, Reya, Selna, smile, Snorlax, Soma, SovietOnion, Spooky, Tea, VxVendetta, Zekiel, Zyocuh.
 
 Thanks to Sor and Fjant for building the web version of the guide.
 
@@ -65,6 +65,7 @@ Thanks to Sor and Fjant for building the web version of the guide.
 
 ---
 
+- [Hidden’s TL;DR Morimens Progression Guide](https://docs.google.com/document/d/1nJQf_e7r7dxNsVVeY2jnE_sNXmDxTl20kSjGlbGS1FA/edit?usp=sharing){target="_blank"}
 - [How to clear event lvl 60 stages at lvl 1](https://www.reddit.com/r/Morimens/comments/1shmgbs/how_to_clear_event_lvl_60_stages_at_level_1/){target="_blank"}
 - [How to kidnap a whale supporter](https://www.reddit.com/r/Morimens/comments/1r2lmmw/how_to_kidnap_a_whale_supporter/){target="_blank"}
 - [PolkaRain’s Dzone Mechanics Overviews](https://www.reddit.com/user/Fantastic_Use_9/submitted/){target="_blank"}

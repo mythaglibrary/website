@@ -36,15 +36,6 @@ These characters deal Max HP % damage or have very high damage scaling, allowing
       </a>
     </li>
     <li>
-      <a href="/handbook/awakeners/gramona/" class="tierlist-standard-unit">
-        <img src="/images/awakeners/chaos/gramona--mini.png" loading="lazy">
-        <div class="tierlist-label">
-          <div class="name">GRamona</div>
-          <div class="enlighten">E2</div>
-        </div>
-      </a>
-    </li>
-    <li>
       <a href="/handbook/awakeners/mouchette/">
         <img src="/images/awakeners/chaos/mouchette--mini.png" loading="lazy">
         <div class="tierlist-label">
@@ -97,6 +88,15 @@ These characters deal Max HP % damage or have very high damage scaling, allowing
         </div>
       </a>
     </li>
+    <li>
+      <a href="/handbook/awakeners/jenkin/" class="tierlist-standard-unit">
+        <img src="/images/awakeners/ultra/jenkin--mini.png" loading="lazy">
+        <div class="tierlist-label">
+          <div class="name">Jenkin</div>
+          <div class="enlighten">AA</div>
+        </div>
+      </a>
+    </li>
   </ul>
 </div>
 
@@ -116,19 +116,28 @@ Given enough investment and support, these characters can reliably reach the ~10
       </a>
     </li>
     <li>
-      <a href="/handbook/awakeners/nymphaea/" class="tierlist-standard-unit">
-        <img src="/images/awakeners/chaos/nymphaea--mini.png" loading="lazy">
+      <a href="/handbook/awakeners/gramona/" class="tierlist-standard-unit">
+        <img src="/images/awakeners/chaos/gramona--mini.png" loading="lazy">
         <div class="tierlist-label">
-          <div class="name">Nymphaea</div>
+          <div class="name">GRamona</div>
+          <div class="enlighten">E2</div>
+        </div>
+      </a>
+    </li>
+    <li>
+      <a href="/handbook/awakeners/pandia/" class="tierlist-standard-unit">
+        <img src="/images/awakeners/chaos/pandia--mini.png" loading="lazy">
+        <div class="tierlist-label">
+          <div class="name">Pandia</div>
           <div class="enlighten">AA</div>
         </div>
       </a>
     </li>
     <li>
-      <a href="/handbook/awakeners/jenkin/" class="tierlist-standard-unit">
-        <img src="/images/awakeners/ultra/jenkin--mini.png" loading="lazy">
+      <a href="/handbook/awakeners/uvhash/" class="tierlist-standard-unit">
+        <img src="/images/awakeners/caro/uvhash--mini.png" loading="lazy">
         <div class="tierlist-label">
-          <div class="name">Jenkin</div>
+          <div class="name">Uvhash</div>
           <div class="enlighten">AA</div>
         </div>
       </a>
@@ -251,10 +260,28 @@ Given enough investment and support, these characters can reliably reach the ~5 
 <div class="awakener-index-group">
   <ul class="awakener-index-grid grid-96">
     <li>
+      <a href="/handbook/awakeners/nymphaea/" class="tierlist-standard-unit">
+        <img src="/images/awakeners/chaos/nymphaea--mini.png" loading="lazy">
+        <div class="tierlist-label">
+          <div class="name">Nymphaea</div>
+          <div class="enlighten">AA</div>
+        </div>
+      </a>
+    </li>
+    <li>
       <a href="/handbook/awakeners/aurita/" class="tierlist-free-unit">
         <img src="/images/awakeners/aequor/aurita--mini.png" loading="lazy">
         <div class="tierlist-label">
           <div class="name">Aurita</div>
+          <div class="enlighten">AA</div>
+        </div>
+      </a>
+    </li>
+    <li>
+      <a href="/handbook/awakeners/faros/" class="tierlist-standard-unit">
+        <img src="/images/awakeners/aequor/faros--mini.png" loading="lazy">
+        <div class="tierlist-label">
+          <div class="name">Faros</div>
           <div class="enlighten">AA</div>
         </div>
       </a>
@@ -269,20 +296,20 @@ Given enough investment and support, these characters can reliably reach the ~5 
       </a>
     </li>
     <li>
-      <a href="/handbook/awakeners/pandia/" class="tierlist-standard-unit">
-        <img src="/images/awakeners/chaos/pandia--mini.png" loading="lazy">
+      <a href="/handbook/awakeners/agrippa/" class="tierlist-standard-unit">
+        <img src="/images/awakeners/caro/agrippa--mini.png" loading="lazy">
         <div class="tierlist-label">
-          <div class="name">Pandia</div>
+          <div class="name">Agrippa</div>
           <div class="enlighten">AA</div>
         </div>
       </a>
     </li>
     <li>
-      <a href="/handbook/awakeners/uvhash/" class="tierlist-standard-unit">
-        <img src="/images/awakeners/caro/uvhash--mini.png" loading="lazy">
+      <a href="/handbook/awakeners/lily/">
+        <img src="/images/awakeners/chaos/lily--mini.png" loading="lazy">
         <div class="tierlist-label">
-          <div class="name">Uvhash</div>
-          <div class="enlighten">AA</div>
+          <div class="name">Lily</div>
+          <div class="enlighten">OE</div>
         </div>
       </a>
     </li>
@@ -594,6 +621,14 @@ In specific teams, this character might be useful enough to run in high-difficul
         <img src="/images/awakeners/aequor/goliath--mini.png" loading="lazy">
         <div class="tierlist-label">
           <div class="name">Goliath</div>
+        </div>
+      </a>
+    </li>
+    <li>
+      <a href="/handbook/awakeners/agrippa/" class="tierlist-standard-unit">
+        <img src="/images/awakeners/caro/agrippa--mini.png" loading="lazy">
+        <div class="tierlist-label">
+          <div class="name">Agrippa</div>
         </div>
       </a>
     </li>
