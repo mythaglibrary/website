@@ -337,10 +337,6 @@ The amount of resources that are spent on an awakener or team. In this guide, en
 
 ## J
 
-### John Morimens
-
-[Tulu: Godking](/handbook/awakeners/gtulu/).
-
 ### JP Aequor
 
 See [“Benthos: Aequor.”](#benthos-aequor-baequor) Refers to the fact that this version of Aequor is ported from the Japanese release of Morimens.
@@ -566,6 +562,10 @@ Keyflare. Abbreviation of the old English translation, “Silver Key Energy.”
 ### Skey bot
 
 See [“Keyflare bot.”](#keyflare-bot)
+
+### Small Tulu / Smol Tulu
+
+[Tulu: Theophany](/handbook/awakeners/gtulu/) (the final boss transformation of [Tulu: Godking](/handbook/awakeners/gtulu/)).
 
 ### Spam/Spamming
 

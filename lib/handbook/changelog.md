@@ -8,7 +8,7 @@ icon: lucide/file-clock
 
 | Date | Notes |
 | --: | :-- |
-| **17 Dec 2026** | Updated endgame tierlist. Added Hidden's progression guide to links. |
+| **17 Dec 2026** | Updated endgame tierlist. Added Hidden's progression guide to links. Added re-evolution to Aigis exalt build. |
 | **15 Dec 2026** | Updated Castor guide. |
 | **13 Dec 2026** | Updated Pandia guide. |
 | **12 Dec 2026** | Overhauled guides for Pandia, Caecus, Doresain, and Pollux. Also mentioned poison and counter relics in How to Build a Team. |

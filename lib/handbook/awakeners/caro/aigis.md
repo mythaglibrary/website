@@ -37,8 +37,8 @@ awakener:
             note: (Any Keyflare Regen)
     - name: Example Build (Petrify Support)
       covenants:
+        - re-evolution
         - burial-grounds-sighs
-        - deus-ex-machina
       covenants_note: (Any support)
       wheels:
         early_game:

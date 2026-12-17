@@ -22,7 +22,7 @@ icon: lucide/book-open
 
 !!! note ""
 
-    Last updated 17 December 2026 (V2.7.0.8 - 3rd Anniversary + GTulu)
+    Last updated 17 December 2026 (V2.7.0.10 - 3rd Anniversary + GTulu)
 
 !!! info ""
 
