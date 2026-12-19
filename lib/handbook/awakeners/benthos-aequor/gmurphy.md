@@ -72,7 +72,7 @@ The downside is that she can easily kill herself with self-inflicted damage, and
 
 Support GMurphy contributes a lot of things:
 
-- She changes your Aequor realm into the riskier but more powerful Benthos: Aequor.
+- She changes your Aequor realm into the riskier but more powerful [Benthos: Aequor](/handbook/team#benthos-aequor).
 - She makes a lot of keyflare and is a good [keyflare bot](/handbook/team#keyflare).
 - She can draw cards and gain arithmetica with Abyss Hymns.
 - In Surging Tides stance, she can rapidly generate tentacles and Tentacle DMG.
@@ -97,7 +97,7 @@ If you run GMurphy in a Lemurian team, she becomes a strong shielder, as she gen
 
 ## How to Play
 
-GMurphy can do many things, but not all at once. Waltz of Lemuria's effects are tied to your Benthos: Aequor cooldowns, while her exalt and Abyss Hymns will kill you if you use them too much.
+GMurphy can do many things, but not all at once. Waltz of Lemuria's effects are tied to your [Benthos: Aequor](/handbook/team#benthos-aequor) cooldowns, while her exalt and Abyss Hymns will kill you if you use them too much.
 
 When playing with GMurphy, you need to think about the best time to use each of her abilities. When is the best time to shield with Tranquil Sea stance? When should you burst with Raging Waves stance? And what stance should you use Waltz of Lemuria in?
 
@@ -119,7 +119,7 @@ There are also certain enemies that reduce your Max HP to 1. If you have, for ex
 
 ## Teambuilding
 
-GMurphy is versatile enough that she can fit into most Aequor teams. However, she forces your team into the Benthos: Aequor cooldowns, which isn’t always ideal. For instance, a slow [poison team](/handbook/team#poison) would rather be able to shield with Tranquil Sea stance every turn.
+GMurphy is versatile enough that she can fit into most Aequor teams. However, she forces your team into the [Benthos: Aequor](/handbook/team#benthos-aequor) cooldowns, which isn’t always ideal. For instance, a slow [poison team](/handbook/team#poison) would rather be able to shield with Tranquil Sea stance every turn.
 
 [Corposant](/handbook/awakeners/corposant/) and [Tawil](/handbook/awakeners/tawil/) work very well with GMurphy as a support and secondary DPS.
 

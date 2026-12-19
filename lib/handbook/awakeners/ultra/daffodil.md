@@ -87,7 +87,7 @@ Daffodil needs a lot of setup and aliemus to function, and she doesn’t have mu
 
 [Arachne](/handbook/awakeners/arachne/) is Daffodil’s best teammate, as she provides a lot of shields and [DMG amplification](/handbook/team#dmg-amplification-base-dmg), while boosting the Final DMG of command cards. Arachne’s rouse also lets you manipulate Ultra Space and double-play cards with Annihilation, which lets you get a lot more Thousand Mirages out of one Daffodil exalt. It can even speed up your Ultra Round if you use Daffodil’s exalt after Annihilating a Thousand Mirage.
 
-[Vivian](/handbook/awakeners/vivian/) provides Primordia: Chaos, aliemus, corrosion, and crit buffs, which are all very beneficial to Daffodil, especially in early fights where her E2 and Skull Reaver aren’t stacked.
+[Vivian](/handbook/awakeners/vivian/) provides [Primordia: Chaos](/handbook/team#primordia-chaos), aliemus, corrosion, and crit buffs, which are all very beneficial to Daffodil, especially in early fights where her E2 and Skull Reaver aren’t stacked.
 
 [GDoll](/handbook/awakeners/gdoll/) helps with Daffodil’s aliemus issues, gives [DMG amplification](/handbook/team#dmg-amplification-base-dmg) buffs, has decent healing, and can trigger the poison from Daffodil’s 0-cost Mirages.
 

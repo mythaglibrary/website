@@ -98,7 +98,7 @@ Pollux is often run with [Aigis](/handbook/awakeners/aigis/), as she applies vul
 
 [Horla](/handbook/awakeners/horla/) is another common teammate, as she inflicts vulnerable and provides a wide variety of buffs. [Vivian](/handbook/awakeners/vivian/), [Clementine](/handbook/awakeners/clementine/), and [Saya](/handbook/awakeners/saya/) are also reasonable choices.
 
-[Arachne](/handbook/awakeners/arachne/) grants very powerful Final DMG buffs, but she makes it more difficult to draw Sacred Hearts and stack Sin Mark, as you no longer get Insights from Annihilation in Singularity: Ultra.
+[Arachne](/handbook/awakeners/arachne/) grants very powerful Final DMG buffs, but she makes it more difficult to draw Sacred Hearts and stack Sin Mark, as you no longer get Insights from Annihilation in [Singularity: Ultra](/handbook/team#singularity-ultra).
 
 If you have no other options, [Winkle](/handbook/awakeners/winkle/) is a decent all-rounder who helps Pollux exalt more often.
 

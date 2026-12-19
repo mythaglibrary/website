@@ -125,11 +125,11 @@ She appreciates arithmetica supports like [Tinct](/handbook/awakeners/tinct/) an
 
 When built for shielding, Kath can have issues reaching 100% Crit Rate, and appreciates crit buffers like [Horla](/handbook/awakeners/horla/), [Vivian](/handbook/awakeners/vivian/), [Ryker](/handbook/awakeners/ryker/), and [Tinct](/handbook/awakeners/tinct/).
 
-[Vivian](/handbook/awakeners/vivian/) contributes a host of useful abilities, like corrosion, crit buffs, and the Primordia: Chaos realm.
+[Vivian](/handbook/awakeners/vivian/) contributes a host of useful abilities, like corrosion, crit buffs, and the [Primordia: Chaos](/handbook/team#primordia-chaos) realm.
 
 [Clementine](/handbook/awakeners/clementine/) works well with Kath because of all the STR she generates, which Kath can put to good use with Hyperflare.
 
-[Arachne](/handbook/awakeners/arachne/) boosts Kath’s damage a lot, but Singularity: Ultra makes the team harder to play, as you no longer get Insights from Annihilation.
+[Arachne](/handbook/awakeners/arachne/) boosts Kath’s damage a lot, but [Singularity: Ultra](/handbook/team#singularity-ultra) makes the team harder to play, as you no longer get Insights from Annihilation.
 
 [Horla](/handbook/awakeners/horla/) and [Erica](/handbook/awakeners/erica/) can provide weakness and vulnerable at a low arithmetica cost.
 
