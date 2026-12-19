@@ -36,7 +36,7 @@ awakener:
           - id: emerge
             note: (Any support)
         astral_reign:
-          - id: rewinding-time
+          - id: fragrant-morphogenesis
           - id: adventurers-pack
             note: (Any support or Sigil Yield)
   suggested_posses:
@@ -52,7 +52,7 @@ awakener:
 
 Saya is a support that is used almost exclusively for one card: Viscera Blossoms.
 
-Viscera Blossoms is a 0-cost card that inflicts a ludicrous amount of **corrosion**. Corrosion is a debuff which is converted into an extra 300% damage when enemies take damage.
+Viscera Blossoms is a 0-cost card that inflicts a ludicrous amount of **corrosion**. Corrosion is a debuff which is converted into 300% extra damage when enemies take damage (or 150% extra damage from passive sources like poison).
 
 At low levels, the amount of corrosion applied by Saya frequently exceeds the entire enemy HP bar. This means she effectively multiplies your DPS’s damage by 4× with one card.
 

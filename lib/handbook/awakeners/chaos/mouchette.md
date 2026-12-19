@@ -46,9 +46,11 @@ awakener:
     - casiah
 ---
 
-Mouchette is a burst DPS that revolves around chaining combos of Strikes.
+Mouchette is a straightforward burst DPS that revolves around chaining combos of Strikes.
 
-Her exalt, **Shining Tornado**, adds a lot of bonus damage to all characters’ Strikes that turn.
+### Strike Combo
+
+Mouchette’s exalt, **Shining Tornado**, adds a lot of bonus damage to all characters’ Strikes that turn.
 
 After every 2 Strikes you play, Mouchette also follows up with her pursuit, **Dramatic Encounter.** When roused, this pursuit gives a temporary stacking buff to Mouchette’s damage.
 
@@ -58,7 +60,7 @@ By combining these two buffs and stacking Dramatic Encounter, Mouchette can pull
 
 Each time you trigger death resistance, Mouchette’s E1 gives her a Crit DMG buff based on the amount of Death Resistance stats she’s holding.
 
-If you, for example, trigger DR five times at the start of the boss fight, an E3 Mouchette with one Death Resistance wheel will have 60% bonus Crit DMG for the rest of the fight. If it's an AA Mouchette with a lot of Death Resistance in her covenant, she can have 180% bonus Crit DMG or more.
+If, for example, you trigger DR five times at the start of the boss fight, an E3 Mouchette with one Death Resistance wheel will have 60% bonus Crit DMG for the rest of the fight. If it's an AA Mouchette with a lot of Death Resistance in her covenant, she can have 180% bonus Crit DMG or more.
 
 This makes an invested Mouchette very effective for cheesing bosses, as long as you don’t mind retrying over and over to hit the DR chance.
 
@@ -86,13 +88,13 @@ Caro teammates like [Aigis](/handbook/awakeners/aigis/) and [Faint](/handbook/aw
 
 In higher difficulties, Mouchette works best with a team of supports that buff her damage.
 
-[Arachne](/handbook/awakeners/arachne/) provides gigantic Final DMG buffs to command cards with her pursuit, massively boosting card-based DPS like Mouchette.
+[Arachne](/handbook/awakeners/arachne/) provides gigantic Final DMG buffs to command cards with her pursuit, which is great for a card-based DPS like Mouchette.
 
-[Vivian](/handbook/awakeners/vivian/) provides access to [Primordia: Chaos](/handbook/team#primordia-chaos), which lets Mouchette consistently rouse on the first turn in [Astral Reign](/handbook/storylines#astral-reign-arc-2). She also provides corrosion and various damage buffs.
+[Vivian](/handbook/awakeners/vivian/) provides access to [Primordia: Chaos](/handbook/team#primordia-chaos), which lets Mouchette consistently rouse on the first turn in [Astral Reign](/handbook/storylines#astral-reign-arc-2). She also provides corrosion and strong damage buffs.
 
-[Helot](/handbook/awakeners/helot/)’s exalt provides a gigantic bonus to Strike Final DMG, and she can also draw Strikes and dispel weakness.
+[Helot](/handbook/awakeners/helot/)’s exalt provides a huge buff to Strike Final DMG, and she can also draw Strikes and dispel weakness.
 
-[Thais](/handbook/awakeners/thais/) provides many buffs, and can copy Mortal Blast to get more Strikes to fuel Mouchette’s combo. [Hameln](/handbook/awakeners/hameln/) fills a similar role.
+[Thais](/handbook/awakeners/thais/) provides a wide range of buffs and debuffs, and can copy Mortal Blast to get more Strikes to fuel Mouchette’s combo. [Hameln](/handbook/awakeners/hameln/) fills a similar role.
 
 [GLotan](/handbook/awakeners/glotan/) is another strike-based DPS that synergizes with Mouchette and is sometimes used with her. She provides [Primordia: Chaos](/handbook/team#primordia-chaos), STR generation, more consistent AOE, and a high-damage nuke with her exalt.
 
