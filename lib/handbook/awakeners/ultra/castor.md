@@ -37,9 +37,7 @@ awakener:
           - id: data-is-flesh
     - name: Example Build (Hybrid DPS)
       covenants:
-        - steppenwolf
-        - photosynthesis-ritual
-      covenants_note: Mix of 2 sets with 3-piece DMG amplification bonus
+        - mare-cogitans
       wheels:
         early_game:
           - id: cursed-binding
