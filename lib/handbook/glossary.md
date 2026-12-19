@@ -97,6 +97,12 @@ Aequor.
 
 An Aequor team using [Tawil](/handbook/awakeners/tawil/) as the main damage dealer.
 
+### Brick
+
+A character or wheel that does nothing. Alternatively, an account that can’t clear content (because resources were spent on the wrong things).
+
+This is not actually very common in Morimens. As stated in [Awakener Tier Lists](/handbook/tier-list/), there are no useless characters in this game. However, the term is often used by players to describe characters they don’t like.
+
 ### Buff
 
 A bonus or positive status effect.
