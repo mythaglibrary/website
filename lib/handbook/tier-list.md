@@ -942,6 +942,15 @@ While this character can be used as a support, they generally aren’t the first
       </a>
     </li>
     <li>
+      <a href="/handbook/awakeners/mouchette/">
+        <img src="/images/awakeners/chaos/mouchette--mini.png" loading="lazy">
+        <div class="tierlist-label">
+          <div class="name">Mouchette</div>
+          <div class="enlighten">E2</div>
+        </div>
+      </a>
+    </li>
+    <li>
       <a href="/handbook/awakeners/sorel/">
         <img src="/images/awakeners/caro/sorel--mini.png" loading="lazy">
         <div class="tierlist-label">
