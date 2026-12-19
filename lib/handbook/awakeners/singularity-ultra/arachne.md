@@ -36,9 +36,9 @@ awakener:
             note: (Any support)
         astral_reign:
           - id: eternal-weave
-            note: (Any RM)
+            note: (Any support)
           - id: data-is-flesh
-            note: (Any RM)
+            note: (Any support)
   suggested_posses:
     - id: orbis-fatum
     - id: festival-of-tides
@@ -98,7 +98,7 @@ In higher difficulties, Arachne is a premium support for any character that reli
 
 ## Important Stats
 
-At E1, :realm-mastery: Realm Mastery makes Arachne generate more DMG Amplification with her exalt. This makes her a good candidate for holding supportive Realm Mastery wheels, such as [Memory Spiral](https://skeydb.com/database/wheels/memory-spiral){target="_blank"} or [Eternal Weave](https://skeydb.com/database/wheels/eternal-weave){target="_blank"}.
+At E1, :realm-mastery: Realm Mastery makes Arachne generate more DMG Amplification with her exalt. This is not actually a good way to increase damage (if that's what you want, building DMG amplification directly is better). However, it makes Arachne a good candidate for holding supportive RM wheels you were going to use anyway, like [Memory Spiral](https://skeydb.com/database/wheels/memory-spiral){target="_blank"} or [Eternal Weave](https://skeydb.com/database/wheels/eternal-weave){target="_blank"}.
 
 Arachne’s Final Verdict scales with :dmg-amp: DMG Amplification, so if you're relying on her DPS, you can build more of that in the team. However, keep in mind that she generates a lot of DMG Amplification with her exalt and [Eternal Weave](https://skeydb.com/database/wheels/eternal-weave){target="_blank"} already.
 
