@@ -91,7 +91,7 @@ You can also ignore his gimmick and just use him as a way to access Primordia: C
 
 GOgier’s damage comes entirely from one command card, so he benefits from supports that buff command cards like [Arachne](/handbook/awakeners/arachne/).
 
-[Hameln](/handbook/awakeners/hameln/) can double the effect of Sin-Stained Spear while retaining the STR bonus from his soulforge talent, which lets you apply corrosion, then trigger it immediately for big damage.
+[Hameln](/handbook/awakeners/hameln/) can double the effect of Sin-Stained Spear while retaining the STR bonus from his soulforge talent, which lets you apply corrosion, then trigger it immediately for big damage. [Arachne](/handbook/awakeners/arachne/) can do the same thing with the special Annihilation from her rouse.
 
 ## High Investment
 
