@@ -120,4 +120,4 @@ Build :crit-rate: Crit Rate and :death-resistance: Death Resistance.
 
 Death Resistance provides bonus Crit Rate and Crit DMG for Mouchette, and serves as the main source of her damage scaling. However, if you only build Death Resistance, you won’t reach 100% Crit Rate, and you’ll deal less damage as a result. Try to build just enough Crit Rate on Mouchette that she has 100% chance to crit with her cards and pursuit.
 
-You can also build :crit-dmg: Crit DMG on Mouchette. This gives more upfront damage than building Death Resistance, but it reducess the ceiling of the damage buffs she gets from triggering DR.
+You can also build :crit-dmg: Crit DMG on Mouchette. This gives more upfront damage than building Death Resistance, but it reduces the ceiling of the damage buffs she gets from triggering DR.
