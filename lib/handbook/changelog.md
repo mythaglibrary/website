@@ -8,7 +8,7 @@ icon: lucide/file-clock
 
 | Date | Notes |
 | --: | :-- |
-| **19 Dec 2026** | Overhauled guides for Mouchette, Vortice, Saya, and Arachne. Updated Hameln guide to mention his posse. Raised Clementine's recommended enlighten for S tier from E0 to E3. Updated some terms in the glossary. |
+| **19 Dec 2026** | Overhauled guides for Mouchette, Vortice, Saya, and Arachne. Updated Hameln guide to mention his posse. Raised Clementine's recommended enlighten for S tier from E0 to E3. Updated SSR wheel tier list. Updated some terms in the glossary. |
 | **17 Dec 2026** | Updated endgame tierlist. Added Hidden's progression guide to links. Added re-evolution to Aigis exalt build. |
 | **15 Dec 2026** | Updated Castor guide. |
 | **13 Dec 2026** | Updated Pandia guide. |
