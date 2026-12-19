@@ -92,13 +92,13 @@ On your burst turn, trigger Singularity Warp, then play command cards to convert
 
 ## Teambuilding
 
-At low levels, Arachne's team doesn't matter much, because she can easily kill everything with Eternal Weave and pursuits. You can run her with teammates like [Ramona](/handbook/awakeners/ramona/) to search for Eternal Weave, or [Jenkin](/handbook/awakeners/jenkin/) to generate 0-cost command cards that can trigger Arachne’s pursuit.
+At low levels, Arachne’s team doesn’t matter much, because she can easily kill everything with Eternal Weave and pursuits. You can run her with teammates like [Ramona](/handbook/awakeners/ramona/) to search for Eternal Weave, or [Jenkin](/handbook/awakeners/jenkin/) to generate 0-cost command cards that can trigger Arachne’s pursuit.
 
 In higher difficulties, Arachne is a premium support for any character that relies on command cards. These include [Mouchette](/handbook/awakeners/mouchette/), [GHelot](/handbook/awakeners/ghelot/), [Pollux](/handbook/awakeners/pollux/), [Daffodil](/handbook/awakeners/daffodil/), [DPS GOgier](/handbook/awakeners/gogier/), and more.
 
 ## Important Stats
 
-At E1, :realm-mastery: Realm Mastery makes Arachne generate more DMG Amplification with her exalt. This is not actually a good way to increase damage (if that's what you want, building DMG amplification directly is better). However, it makes Arachne a good candidate for holding supportive RM wheels you were going to use anyway, like [Memory Spiral](https://skeydb.com/database/wheels/memory-spiral){target="_blank"} or [Eternal Weave](https://skeydb.com/database/wheels/eternal-weave){target="_blank"}.
+At E1, :realm-mastery: Realm Mastery makes Arachne generate more DMG amplification with her exalt. This is not actually a good way to increase damage (if that’s what you want, building :dmg-amp: DMG Amplification directly is better). However, it makes Arachne a good candidate for holding supportive RM wheels you were going to use anyway, like [Memory Spiral](https://skeydb.com/database/wheels/memory-spiral){target="_blank"} or [Eternal Weave](https://skeydb.com/database/wheels/eternal-weave){target="_blank"}.
 
 Arachne’s Final Verdict scales with :dmg-amp: DMG Amplification, so if you're relying on her DPS, you can build more of that in the team. However, keep in mind that she generates a lot of DMG Amplification with her exalt and [Eternal Weave](https://skeydb.com/database/wheels/eternal-weave){target="_blank"} already.
 
