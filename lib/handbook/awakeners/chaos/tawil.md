@@ -62,9 +62,9 @@ awakener:
           - id: wheel-unseen
           - id: blade-of-the-titan
   suggested_posses:
+    - id: the-gated-answer
     - id: a-mouses-wisdom
     - id: festival-of-tides
-    - id: the-gated-answer
     - id: all-of-her
       note: In Mono Chaos
   works_well_with:

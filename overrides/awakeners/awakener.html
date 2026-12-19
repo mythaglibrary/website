@@ -133,9 +133,9 @@
     {% if guide.suggested_posses or guide.suggested_posses_note or guide.works_well_with or guide.works_well_with_note %}
       <section class="awakener-section awakener-recommendations" id="recommendations">
         {% if guide.suggested_posses or guide.suggested_posses_note %}
-          <div class="awakener-recommendation-group{% if not guide.suggested_posses %} awakener-recommendation-group--note-only{% endif %}" id="suggested-posse" data-kind="posses">
+          <div class="awakener-recommendation-group{% if not guide.suggested_posses %} awakener-recommendation-group--note-only{% endif %}" id="suggested-posses" data-kind="posses">
             <div class="awakener-recommendation-label">
-              <h2>Suggested Posse</h2>
+              <h2>Suggested Posses</h2>
               {% if guide.suggested_posses_note %}
                 <p class="awakener-section-note">{{ prose(guide.suggested_posses_note) }}</p>
               {% endif %}

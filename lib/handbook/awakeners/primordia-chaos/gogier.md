@@ -55,7 +55,7 @@ awakener:
 
 Ogier: Oathbound (“GOgier”) is a defensive support who generates shields. At E3 and above, he can also deal damage with Sin-Stained Spear.
 
-He provides access to the Primordia: Chaos realm, which gives keyflare at the start of each fight, and is very powerful in [Astral Reign](/handbook/storylines#astral-reign-arc-2) stages.
+He provides access to the [Primordia: Chaos](/handbook/team#primordia-chaos) realm, which gives keyflare at the start of each fight, and is very powerful in [Astral Reign](/handbook/storylines#astral-reign-arc-2) stages.
 
 ### Undertow & Guilt
 

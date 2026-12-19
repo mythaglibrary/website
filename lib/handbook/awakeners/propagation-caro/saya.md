@@ -50,8 +50,26 @@ awakener:
     - anyone
 ---
 
-Viscera Blossoms applies an absurd amount of corrosion, multiplying your damage by 4× and enabling even [bottom-tier DPS](/handbook/tier-list) to clear.
+Saya is a support that is used almost exclusively for one card: Viscera Blossoms.
 
-Saya can also rapidly discard and draw through your deck, or seed it with 0-cost copies of a teammate's cards to set up crazy plays later.
+Viscera Blossoms is a 0-cost card that inflicts a ludicrous amount of **corrosion**. Corrosion is a debuff which is converted into an extra 300% damage when enemies take damage.
 
-She works best with teammates that don't mind if you discard your hand, but she's so strong that she'll fit into most teams regardless.
+At low levels, the amount of corrosion applied by Saya frequently exceeds the entire enemy HP bar. This means she effectively multiplies your DPS’s damage by 4× with one card.
+
+Saya has a few other useful tools. She discards and draws with Viscera Blossoms, helping to trigger Aftershock or dig for specific cards in your deck. She can also make a big shield and generate copies of other characters’ cards with her exalt.
+
+## How to Play
+
+Play Viscera Blossoms, then use your main DPS to deal damage.
+
+## Teambuilding
+
+Saya works with almost any damage dealer (even relics). Her main issue is that Viscera Blossoms discards your hand, so you can’t rely on retained cards.
+
+Saya’s best teammates are DPS that don’t need cards in hand to deal damage, such as [Vortice](/handbook/awakeners/vortice/), [Sanga](/handbook/awakeners/sanga/), and [Jenkin](/handbook/awakeners/jenkin/); or DPS that don't mind the discard and draw, like [GLotan](/handbook/awakeners/glotan/), [Corposant](/handbook/awakeners/corposant/), and [Aurita](/handbook/awakeners/aurita/).
+
+Saya can be used with regular card-based DPS like [Mouchette](/handbook/awakeners/mouchette/), but you’ll be more at the mercy of RNG, since you can’t control what cards you get.
+
+## Important Stats
+
+At E1, :sigil-yield: Sigil Yield increases the corrosion inflicted by Saya. This is the only stat really worth building on her.

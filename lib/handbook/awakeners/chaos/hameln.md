@@ -62,11 +62,17 @@ Hameln is a support who generates arithmetica and cards. When roused, he gives y
 
 He works well as a [keyflare bot](/handbook/team#keyflare), since you can spend arithmetica on Memory Rondo and immediately refund it with the Insights generated.
 
+### Skills
+
 Hameln’s exalt can apply **Rondino** to command cards to double their effects. This lets you get huge value out of Memory Rondo or other cards like [GLotan](/handbook/awakeners/glotan/)’s Long Blade: Perish. At E2, it also gives an arithmetica discount.
 
 Soul Overture inflicts random debuffs on enemies, which can inflict weakness and vulnerable if you’re lucky.
 
-Hameln is fairly powerful in [Faded Legacy](/handbook/storylines#faded-legacy-arc-1) stages, as if you put him with other card draw and arithmetica supports, he can loop Memory Rondo and set up near-infinite combo turns. He falls off in [Astral Reign](/handbook/storylines#astral-reign-arc-2) because [Arithmetica Harmony](/handbook/storylines#arithmetica-harmony) limits the number of cards you can play each turn.
+### Symphony Fourth
+
+The best reason to use Hameln isn’t actually any aspect of the character himself, but the opportunity to use the posse [Symphony Fourth](https://skeydb.com/database/posses/symphony-fourth){target="_blank"}.
+
+If Hameln is in the team, Symphony Fourth is a very powerful and flexible posse for teams that rely on command cards. It can provide +2 cards and arithmetica, like [Festival of Tides](https://skeydb.com/database/posses/festival-of-tides){target="_blank"} but without the drawback; or it can make a card take effect twice.
 
 ### Damage
 
@@ -86,13 +92,19 @@ Spam Hameln’s exalt and Rondino/Crescendo cards. This will slowly boost Hameln
 
 ## Teambuilding
 
-Hameln is mainly used for setting up DPS who want to play a lot of cards in one turn, like [Tawil](/handbook/awakeners/tawil/) and [GLotan](/handbook/awakeners/glotan/). He also notably has good synergy with DPS [GOgier](/handbook/awakeners/gogier/).
+### Support
+
+Hameln is mainly used for setting up DPS who want to play a lot of cards in one turn, like [Tawil](/handbook/awakeners/tawil/) and [GLotan](/handbook/awakeners/glotan/).
+
+He also works well with DPS [GOgier](/handbook/awakeners/gogier/), since he can make Sin-Stained Spear take effect twice, applying corrosion and immediately triggering it for massive damage.
+
+### DPS
 
 DPS Hameln is used in [Mono Chaos teams](/handbook/team#mono-chaos).
 
 ## High Investment
 
-Hameln's OE applies Rondino to two cards instead of one. His AA boosts the power of his DPS build.
+Hameln’s OE applies Rondino to two cards instead of one. His AA boosts the power of his DPS build.
 
 ## Important Stats
 

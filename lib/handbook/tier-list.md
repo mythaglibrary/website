@@ -490,6 +490,7 @@ These supports are extremely powerful at low levels. If you have one of them in 
         <img src="/images/awakeners/ultra/clementine--mini.png" loading="lazy">
         <div class="tierlist-label">
           <div class="name">Clementine</div>
+          <div class="enlighten">E3</div>
         </div>
       </a>
     </li>

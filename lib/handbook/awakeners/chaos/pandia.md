@@ -58,7 +58,7 @@ Use Pandia’s rouse or other awakeners to generate counter, then use Pandia’s
 
 ### Astral Reign
 
-Use [The Lone Seed](https://skeydb.com/database/posses/the-lone-seed) to stockpile many copies of Whip of Madness in hand. On your burst turn (ideally a turn where the enemy is attacking you), stack all your damage buffs, then play all the Whips at once, and use Pandia’s exalt.
+Use [The Lone Seed](https://skeydb.com/database/posses/the-lone-seed){target="_blank"} to stockpile many copies of Whip of Madness in hand. On your burst turn (ideally a turn where the enemy is attacking you), stack all your damage buffs, then play all the Whips at once, and use Pandia’s exalt.
 
 ![](/images/handbook/awakeners/pandia-whips.png){width="100%" class="on-glb" loading=lazy}
 
@@ -78,7 +78,7 @@ In [Astral Reign](/handbook/storylines#astral-reign-arc-2), Pandia benefits twic
 
 At high levels, Pandia is most commonly used with either [Pickman](/handbook/awakeners/pickman/) (in a Caro team) or [Tawil](/handbook/awakeners/tawil/) (in a [Mono Chaos team](/handbook/team#mono-chaos)). In both teams, the other character is the focus, and Pandia is simply used as a finisher to make use of the STR that they generate.
 
-Pandia works very well with [Vivian](/handbook/awakeners/vivian/), who supplies her with aliemus and damage buffs. She also benefits from other generically useful teammates like [Thais](/handbook/awakeners/thais/), [Ryker](/handbook/awakeners/ryker/), [Aigis](/handbook/awakeners/aigis/), etc.
+Pandia works very well with [Vivian](/handbook/awakeners/vivian/), who supplies her with aliemus, and provides a multiplicative damage buff that Pandia benefits twice from. She also works with other generically useful teammates like [Thais](/handbook/awakeners/thais/), [Ryker](/handbook/awakeners/ryker/), [Aigis](/handbook/awakeners/aigis/), etc.
 
 ## High Investment
 

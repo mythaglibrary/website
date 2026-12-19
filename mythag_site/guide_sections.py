@@ -41,7 +41,7 @@ class GuideSections(Treeprocessor):
         guide = context.page.meta.get("awakener", {})
         headings = [(f"build-{i}", build["name"]) for i, build in enumerate(guide.get("builds", []), 1)]
         if guide.get("suggested_posses") or guide.get("suggested_posses_note"):
-            headings.append(("suggested-posse", "Suggested Posse"))
+            headings.append(("suggested-posses", "Suggested Posses"))
         if guide.get("works_well_with") or guide.get("works_well_with_note"):
             headings.append(("works-well-with", "Works Well With"))
         if context.page.meta.get("mythag_teams"):

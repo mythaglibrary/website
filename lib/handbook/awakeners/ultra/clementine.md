@@ -21,7 +21,7 @@ awakener:
       - tier: S
         note: Newbie Solo Carry
   stopping_points:
-    - 'Support: Any, OE, AA'
+    - 'Support: E3, OE, AA'
     - 'DPS: E2, AA'
   builds:
     - name: Example Build (Keyflare Support)

@@ -39,10 +39,6 @@ Using [Aigis](/handbook/awakeners/aigis/)’s Petrify ability on a boss that is 
 
 The old D-Effect Zone difficulty system, before it was changed on 29 August 2026. Alert 1-2 corresponds to the current C difficulty; Alert 3-4 corresponds to B-A difficulty; and Alert 5 corresponds to S-SS difficulty.
 
-### Alert 7 (A7)
-
-Community name for ▼ difficulty, the highest difficulty in D-Effect Zone.
-
 ### April
 
 The covenant [April Tribute](/handbook/team#april-tribute).
@@ -141,7 +137,7 @@ An unorthodox game strategy that relies on exploits or niche interactions rather
 
 ### Cocoon
 
-An effect on some enemies that grants them increasing fortress (damage reduction) the more damage dealt to them in a turn. Can also refer to the [Cocoon of the Maiden](/handbook/team#cocoon-of-the-maiden) covenant set.
+Refers to Dissolution Mist Shield, an ability of some enemies that grants them increasing fortress (damage reduction) the more damage dealt to them in a turn. Can also refer to the [Cocoon of the Maiden](/handbook/team#cocoon-of-the-maiden) covenant set.
 
 ### Combo
 
@@ -220,10 +216,6 @@ Death Resistance.
 ### Dream/Dreams
 
 The covenant [Dream of Medicine](/handbook/team#dream-of-medicine). Used to have various different English names.
-
-### Driver
-
-An awakener which isn’t the source of a team’s power and resources, but provides a way to use those resources to win; much like how a car’s engine is what makes it move, but the car’s driver is what makes it cross the finish line.
 
 ### D-tide/Dtide
 
@@ -334,24 +326,6 @@ Dimensional Image Relic. Refers to a series of rare relics in [Astral Reign](/ha
 ### Investment
 
 The amount of resources that are spent on an awakener or team. In this guide, enlightens, levels, limited or ascended wheels, upgraded covenants, and strong teammates are all considered “investment.”
-
-## J
-
-### JP Aequor
-
-See [“Benthos: Aequor.”](#benthos-aequor-baequor) Refers to the fact that this version of Aequor is ported from the Japanese release of Morimens.
-
-### JP Caro
-
-See [“Propagation: Caro.”](#propagation-caro-pcaro)
-
-### JP Chaos
-
-See [“Primordia: Chaos.”](#primordia-chaos-pchaos)
-
-### JP Ultra
-
-See [“Singularity: Ultra.”](#singularity-ultra-sultra)
 
 ## K
 
@@ -632,10 +606,6 @@ A “tanky” awakener can take incoming damage or negative status effects witho
 ### Titan/Titan’s Blade
 
 [Blade of the Titan](https://skeydb.com/database/wheels/blade-of-the-titan) ([Goliath](/handbook/awakeners/goliath/)’s SSR wheel).
-
-### Toolbox
-
-Something that gives access to many different abilities, letting you get exactly the tool you need for the situation.
 
 ### Triangle difficulty
 

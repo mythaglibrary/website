@@ -49,7 +49,7 @@ awakener:
 
 Vivian is a flexible support who contributes corrosion, aliemus, STR, and healing. At E1, she also provides a Crit Rate buff.
 
-She grants access to the Primordia: Chaos realm, which gives keyflare at the start of each fight, and is very powerful in [Astral Reign](/handbook/storylines#astral-reign-arc-2) stages.
+She grants access to the [Primordia: Chaos](/handbook/team#primordia-chaos) realm, which gives keyflare at the start of each fight, and is very powerful in [Astral Reign](/handbook/storylines#astral-reign-arc-2) stages.
 
 ### The Almighty Soup
 
