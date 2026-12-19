@@ -36,6 +36,15 @@ These characters deal Max HP % damage or have very high damage scaling, allowing
       </a>
     </li>
     <li>
+      <a href="/handbook/awakeners/jenkin/" class="tierlist-standard-unit">
+        <img src="/images/awakeners/ultra/jenkin--mini.png" loading="lazy">
+        <div class="tierlist-label">
+          <div class="name">Jenkin</div>
+          <div class="enlighten">AA</div>
+        </div>
+      </a>
+    </li>
+    <li>
       <a href="/handbook/awakeners/mouchette/">
         <img src="/images/awakeners/chaos/mouchette--mini.png" loading="lazy">
         <div class="tierlist-label">
@@ -84,15 +93,6 @@ These characters deal Max HP % damage or have very high damage scaling, allowing
         <img src="/images/awakeners/caro/xu--mini.png" loading="lazy">
         <div class="tierlist-label">
           <div class="name">Xu</div>
-          <div class="enlighten">AA</div>
-        </div>
-      </a>
-    </li>
-    <li>
-      <a href="/handbook/awakeners/jenkin/" class="tierlist-standard-unit">
-        <img src="/images/awakeners/ultra/jenkin--mini.png" loading="lazy">
-        <div class="tierlist-label">
-          <div class="name">Jenkin</div>
           <div class="enlighten">AA</div>
         </div>
       </a>
@@ -260,19 +260,19 @@ Given enough investment and support, these characters can reliably reach the ~5 
 <div class="awakener-index-group">
   <ul class="awakener-index-grid grid-96">
     <li>
-      <a href="/handbook/awakeners/nymphaea/" class="tierlist-standard-unit">
-        <img src="/images/awakeners/chaos/nymphaea--mini.png" loading="lazy">
+      <a href="/handbook/awakeners/aurita/" class="tierlist-free-unit">
+        <img src="/images/awakeners/aequor/aurita--mini.png" loading="lazy">
         <div class="tierlist-label">
-          <div class="name">Nymphaea</div>
+          <div class="name">Aurita</div>
           <div class="enlighten">AA</div>
         </div>
       </a>
     </li>
     <li>
-      <a href="/handbook/awakeners/aurita/" class="tierlist-free-unit">
-        <img src="/images/awakeners/aequor/aurita--mini.png" loading="lazy">
+      <a href="/handbook/awakeners/nymphaea/" class="tierlist-standard-unit">
+        <img src="/images/awakeners/chaos/nymphaea--mini.png" loading="lazy">
         <div class="tierlist-label">
-          <div class="name">Aurita</div>
+          <div class="name">Nymphaea</div>
           <div class="enlighten">AA</div>
         </div>
       </a>
