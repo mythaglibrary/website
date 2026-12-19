@@ -15,9 +15,9 @@ awakener:
       - tier: S
         note: Newbie Solo Carry
     support:
-      - tier: F
-        note: ???
       - tier: C
+        note: Technically Usable
+      - tier: B
         note: at OE
   stopping_points:
     - 'E2, E3, OE, AA'
@@ -64,6 +64,12 @@ If, for example, you trigger DR five times at the start of the boss fight, an E3
 
 This makes an invested Mouchette very effective for cheesing bosses, as long as you don’t mind retrying over and over to hit the DR chance.
 
+### “Support” Build
+
+Since Mouchette’s exalt buffs all characters, and her Mortal Blast can copy any character’s Strike, you can technically use her as a support for another strike DPS like [GLotan](/handbook/awakeners/glotan/).
+
+In practice, this is usually worse than making Mouchette the main DPS, but if you really want to...
+
 ## How to Play
 
 When playing with Mouchette, aim to set up combo turns where you use her exalt, then play as many strikes as possible in one turn.
@@ -104,7 +110,7 @@ In addition, Mouchette works with many other supports like [Horla](/handbook/awa
 
 Mouchette’s E2 and E3 are both huge damage spikes. E2 in particular is crucial, as it enables Mouchette’s bread-and-butter combo of chaining Strikes with Mortal Blast.
 
-She has a powerful OE that deals high AOE damage, discounts her next Shining☆Crush, and applies a stun like [Aigis](/handbook/awakeners/aigis/). This lets her safely follow up with a high-damage combo right after triggering death resistance.
+She has a powerful OE that deals high AOE damage, discounts her next Shining Crush, and applies a stun like [Aigis](/handbook/awakeners/aigis/). This lets her safely follow up with a high-damage combo right after triggering death resistance.
 
 Her AA increases her damage even further by increasing the maximum bonus she can get from her pursuit, and creating two free Mortal Blasts with her rouse instead of one.
 
