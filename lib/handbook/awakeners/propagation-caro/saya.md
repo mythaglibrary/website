@@ -22,7 +22,7 @@ awakener:
       - tier: S
         note: Newbie Solo Carry
   stopping_points:
-    - 'E0, E1, E3'
+    - 'E0, E1, E3, OE'
   builds:
     - name: Example Build (Support)
       covenants:
@@ -69,6 +69,10 @@ Saya works with almost any damage dealer (even relics). Her main issue is that V
 Saya’s best teammates are DPS that don’t need cards in hand to deal damage, such as [Vortice](/handbook/awakeners/vortice/), [Sanga](/handbook/awakeners/sanga/), and [Jenkin](/handbook/awakeners/jenkin/); or DPS that don't mind the discard and draw, like [GLotan](/handbook/awakeners/glotan/), [Corposant](/handbook/awakeners/corposant/), and [Aurita](/handbook/awakeners/aurita/).
 
 Saya can be used with regular card-based DPS like [Mouchette](/handbook/awakeners/mouchette/), but you’ll be more at the mercy of RNG, since you can’t control what cards you get.
+
+## High Investment
+
+Saya’s OE makes the copied cards trigger twice, which is very powerful for teammates like [Corposant](/handbook/awakeners/corposant/). A wheel like [School Day](https://skeydb.com/database/wheels/school-day){target="_blank"} can help you generate enough aliemus to have it ready for the boss fight.
 
 ## Important Stats
 

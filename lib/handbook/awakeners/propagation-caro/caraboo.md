@@ -59,7 +59,7 @@ While it’s a gamble whether her Blessings are actually useful, playing them gr
 
 In long explorations, Caraboo can inflate your Max HP to silly amounts, while amassing value with her Blessings, making her a crucial centerpiece of [stall teams](/handbook/team#stall) in high-difficulty content.
 
-Caraboo’s SSR wheel, [Honeyed Deceit](https://skeydb.com/database/wheels/honeyed-deceit), helps her draw Miracle Blessing more often, and is useful for her gameplay in higher difficulties. It’s recommended to get it if you want to invest in Caraboo.
+Caraboo’s SSR wheel, [Honeyed Deceit](https://skeydb.com/database/wheels/honeyed-deceit){target="_blank"}, helps her draw Miracle Blessing more often, and is useful for her gameplay in higher difficulties. It’s recommended to get it if you want to invest in Caraboo.
 
 ### Damage
 
