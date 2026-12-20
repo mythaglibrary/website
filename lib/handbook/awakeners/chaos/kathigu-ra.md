@@ -121,17 +121,17 @@ You can add more Kath cards to your deck with wheels like [The Land of Nonexiste
 
 Kath needs a lot of arithmetica and time to build up, so she’s often run in Ultra teams to get Insights and extra turns.
 
-She appreciates arithmetica supports like [Tinct](/handbook/awakeners/tinct/) and [Karen](/handbook/awakeners/karen/). She doesn’t work well with supports that need a lot of arithmetica to work.
-
-When built for shielding, Kath can have issues reaching 100% Crit Rate, and appreciates crit buffers like [Horla](/handbook/awakeners/horla/), [Vivian](/handbook/awakeners/vivian/), [Ryker](/handbook/awakeners/ryker/), and [Tinct](/handbook/awakeners/tinct/).
-
 [Vivian](/handbook/awakeners/vivian/) contributes a host of useful abilities, like corrosion, crit buffs, and the [Primordia: Chaos](/handbook/team#primordia-chaos) realm.
 
 [Clementine](/handbook/awakeners/clementine/) works well with Kath because of all the STR she generates, which Kath can put to good use with Hyperflare.
 
 [Arachne](/handbook/awakeners/arachne/) boosts Kath’s damage a lot, but [Singularity: Ultra](/handbook/team#singularity-ultra) makes the team harder to play, as you no longer get Insights from Annihilation.
 
-[Horla](/handbook/awakeners/horla/) and [Erica](/handbook/awakeners/erica/) can provide weakness and vulnerable at a low arithmetica cost.
+[Tinct](/handbook/awakeners/tinct/) is a standard unit that works surprisingly well with Kath. She provides large crit buffs and arithmetica discounts, and her ability to dispel debuffs is often relevant.
+
+[Karen](/handbook/awakeners/karen/) is another cheap teammate who grants Kath a lot of arithmetica and can inflict weakness.
+
+[Ryker](/handbook/awakeners/ryker/), [Horla](/handbook/awakeners/horla/) and [Erica](/handbook/awakeners/erica/) can provide vulnerable at minimal arithmetica cost. Horla and Erica also provide access to weakness.
 
 ## High Investment
 
