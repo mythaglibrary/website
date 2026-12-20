@@ -85,7 +85,7 @@ Kath’s E3 gives her +5% Base DMG every time you get a stack of Combust. This g
 
 ## How to Play
 
-Playing Kath is about generating as much Fiamma as possible, so that you can generate Combust as fast as possible. This unlocks her powerful Hyperflare attack, and permanently boosts her damage at E3.
+Playing Kath is about generating as much Fiamma as possible, so that you can generate Combust as fast as possible.
 
 There are two distinct ways to play Kath, which I will call “cycling” and “stockpiling.”
 
@@ -121,7 +121,7 @@ You can add more Kath cards to your deck with wheels like [The Land of Nonexiste
 
 Kath needs a lot of arithmetica and time to build up, so she’s often run in Ultra teams to get Insights and extra turns.
 
-[Vivian](/handbook/awakeners/vivian/) contributes a host of useful abilities, like corrosion, crit buffs, and the [Primordia: Chaos](/handbook/team#primordia-chaos) realm.
+[Vivian](/handbook/awakeners/vivian/) contributes a host of useful abilities, like corrosion, crit buffs, a STR multiplier, and the [Primordia: Chaos](/handbook/team#primordia-chaos) realm.
 
 [Clementine](/handbook/awakeners/clementine/) works well with Kath because of all the STR she generates, which Kath can put to good use with Hyperflare.
 
