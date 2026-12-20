@@ -46,11 +46,9 @@ awakener:
     - id: the-gated-answer
   works_well_with:
     - mouchette
-    - kathigu-ra
-    - glotan
     - tawil
-    - thais
     - hameln
+    - kathigu-ra
 ---
 
 Ramona: Timeworn (“GRamona”) is a complex but versatile [keyflare support](/handbook/team#keyflare). In addition to her good keyflare generation, she brings three useful abilities to the team.
@@ -89,15 +87,15 @@ Use both posses before playing Predetermined Strike, so you get the full benefit
 
 ### Support
 
-GRamona is mainly used as a support for the specific DPS who can make use of the cards from her exalt.
-
-[Mouchette](/handbook/awakeners/mouchette/) is the biggest winner, since she can get back a Strike, Mortal Blast, and Shining Crush to repeat her burst combo. Less commonly, [Kathigu-Ra](/handbook/awakeners/kathigu-ra/) can get Hyperflare, while [GLotan](/handbook/awakeners/glotan/) can get a bunch of strikes and Long Blade: Perish.
+GRamona is mainly used as a support for the specific DPS who can make use of the cards from her exalt. [Mouchette](/handbook/awakeners/mouchette/) is the biggest winner, since she can get back a Strike, Mortal Blast, and Shining Crush to repeat her burst combo.
 
 GRamona can bring back [Tawil](/handbook/awakeners/tawil/)’s discovered cards, which lets you loop whatever card you want. For instance, in a [Mono Chaos team](/handbook/team#mono-chaos), you can fetch [Doll](/handbook/awakeners/doll/)'s Equivalent Exchange with [Tawil](/handbook/awakeners/tawil/), and use GRamona to replay it every turn for shields and healing.
 
 ### DPS
 
-GRamona needs a lot of time to scale Predetermined Strike, so she appreciates defensive teammates like [Kathigu-Ra](/handbook/awakeners/kathigu-ra/) and [Caraboo](/handbook/awakeners/caraboo/). She also benefits from supports that can grant STR and copy Predetermined Strike, such as [Thais](/handbook/awakeners/thais/) and [Hameln](/handbook/awakeners/hameln/).
+GRamona needs a lot of time to scale Predetermined Strike, so she's usually run in a [Mono Chaos](/handbook/team#mono-chaos) [stall team](/handbook/team#stall) with a lot of defensive teammates. Her most common teammates are [Tawil](/handbook/awakeners/tawil/) and [Hameln](/handbook/awakeners/hameln/). The last slot can be [Ogier](/handbook/awakeners/ogier/), [Doll](/handbook/awakeners/doll/), etc.
+
+Alternatively, she can be used as a supportive secondary DPS alongside [Kathigu-Ra](/handbook/awakeners/kathigu-ra/).
 
 ## High Investment
 
