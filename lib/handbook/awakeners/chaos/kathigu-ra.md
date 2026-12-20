@@ -113,7 +113,7 @@ Kath often draws cards with her exalt and the [Undying Sun](https://skeydb.com/d
 
 For example, if you have all four Kath cards in your hand, you can play her Defense, then use [Undying Sun](https://skeydb.com/database/posses/undying-sun){target="_blank"} to redraw her Defense. This lets you play the same Defense card two or three times in one turn.
 
-On the flip side, if you have too many Kath cards in hand, you should play them before you activate her posse or exalt, as you won’t draw any cards otherwise.
+Conversely, if you have too many Kath cards in hand, you should play them before you activate her posse or exalt, as you won’t draw any cards otherwise.
 
 You can add more Kath cards to your deck with wheels like [The Land of Nonexistence](https://skeydb.com/database/wheels/the-land-of-nonexistence){target="_blank"} or [Will Unyielding](https://skeydb.com/database/wheels/will-unyielding){target="_blank"}, but keep in mind that this also lowers your chance to draw specific cards, such as Hyperflare.
 
