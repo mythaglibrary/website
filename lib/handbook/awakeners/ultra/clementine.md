@@ -77,9 +77,9 @@ Use her exalt to reduce incoming damage, or to multiply the damage dealt by your
 
 Clementine is a very powerful and flexible [keyflare support](/handbook/team#keyflare) who can slot into any team.
 
-Because she consistently generates permanent STR, she's often paired with STR-reliant DPS, such as [Kathigu-Ra](/handbook/awakeners/kathigu-ra), [Corposant](/handbook/awakeners/corposant), [Doresain](/handbook/awakeners/doresain), or [GOgier](/handbook/awakeners/gogier).
+Because she consistently generates permanent STR, she's often paired with STR-reliant DPS, such as [Kathigu-Ra](/handbook/awakeners/kathigu-ra), [Doresain](/handbook/awakeners/doresain), or [Corposant](/handbook/awakeners/corposant).
 
-At endgame, AA Clementine can also used as a main DPS with [Saya](/handbook/awakeners/saya) supporting her.
+At endgame, AA Clementine can also be used as a main DPS with [Saya](/handbook/awakeners/saya) supporting her.
 
 ## High Investment
 

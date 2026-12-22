@@ -3,7 +3,7 @@ title: Jenkin
 description: Builds, strategy, and gameplay tips for the Morimens character Jenkin.
 template: awakeners/awakener.html
 awakener:
-  tagline: Multihit Crit Buff Support
+  tagline: Multihit DPS / Crit Buff Support
   roles:
     - Crit DMG
     - Crit Rate
@@ -52,18 +52,19 @@ awakener:
     - id: giants-reign
     - id: a-mouses-wisdom
   works_well_with:
-    - castor
     - vivian
-    - saya
-    - clementine
     - arachne
+    - pickman
+    - clementine
+    - saya
+    - castor
     - horla
     - winkle
 ---
 
 Jenkin is an offensive support who generates teamwide :crit-rate: Crit Rate and :crit-dmg: Crit DMG. This makes her a solid damage buffer for any DPS who can crit.
 
-She can also be used as a DPS herself. She’s decent at low levels, but needs high investment to be viable in endgame content.
+She can also be used as a DPS herself. She deals relatively low damage by herself, but scales well with STR and all kinds of damage buffs, and is one of the burst DPS with the highest damage ceiling.
 
 ## How to Play
 
@@ -79,23 +80,25 @@ Use Jenkin’s exalt, then play Get ’em! Brown! and Swarm Impact to deal damag
 
 ### Support
 
-Jenkin works with any damage dealer who wants to crit, such as [GHelot](/handbook/awakeners/ghelot/) or [Pollux](/handbook/awakeners/pollux/).
+Support Jenkin works with any damage dealer who wants to crit, such as [GHelot](/handbook/awakeners/ghelot/) or [Pollux](/handbook/awakeners/pollux/). The 0-cost cards from her exalt are also useful for triggering [Arachne](/handbook/awakeners/arachne/)’s pursuits.
 
 ### DPS
 
-Jenkin has low damage, so she works well with teammates who apply corrosion for her to trigger, like [Castor](/handbook/awakeners/castor/), [Vivian](/handbook/awakeners/vivian/), or [Saya](/handbook/awakeners/saya/).
+At low levels, DPS Jenkin works best with supports that apply corrosion, like [Vivian](/handbook/awakeners/vivian/), [Castor](/handbook/awakeners/castor/), or [Saya](/handbook/awakeners/saya/).
 
-[Vivian](/handbook/awakeners/vivian/) is Jenkin’s strongest teammate. She can feed Jenkin aliemus and apply corrosion to amplify Jenkin’s damage. Her Cauldron buff also gives Jenkin the damage multiplier needed to kill bosses.
+In higher difficulties, you’ll want supports that multiply her damage with STR and other buffs.
 
-[Clementine](/handbook/awakeners/clementine/) is a universal support, but she is especially good at carrying Jenkin because Jenkin benefits greatly from STR.
+[Vivian](/handbook/awakeners/vivian/) is Jenkin’s strongest teammate. She can generate aliemus, multiply the team’s STR, and apply corrosion to amplify Jenkin’s damage. At E3, her Cauldron buff also adds a huge damage multiplier.
 
-[Arachne](/handbook/awakeners/arachne/) boosts the damage of command cards, which Jenkin appreciates. Jenkin’s multiple-card burst is also useful for triggering [Arachne](/handbook/awakeners/arachne/)’s pursuits.
+[Arachne](/handbook/awakeners/arachne/) generates huge Final DMG and [DMG amplification](/handbook/team#dmg-amplification-base-dmg) buffs that Jenkin can use. She can also double-play Swarm Impact from Ultra Space with her rouse.
 
-[Horla](/handbook/awakeners/horla/) can grant Jenkin aliemus for her exalt, and the arithmetica-retaining effect of Happiness is useful for setting up Mice Assemble.
+[Pickman](/handbook/awakeners/pickman/) and [Clementine](/handbook/awakeners/clementine/) build a lot of STR for Jenkin to abuse. [Tawil](/handbook/awakeners/tawil/) can also be used if [Arithmetica Harmony](/handbook/storylines#arithmetica-harmony) is not a concern.
+
+[Horla](/handbook/awakeners/horla/) can generate aliemus for Jenkin, and the arithmetica-retaining effect of Happiness is useful for setting up Mice Assemble.
 
 [E3 Winkle](/handbook/awakeners/winkle/) lets Jenkin exalt multiple times in one turn, and the crit buff stacks.
 
-Defensive teammates like [Castor](/handbook/awakeners/castor/) or [Lily](/handbook/awakeners/lily/) can make up for Jenkin’s lack of survivability, and help her survive more dangerous stages.
+Defensive teammates like [Castor](/handbook/awakeners/castor/) or [Lily](/handbook/awakeners/lily/) can make up for Jenkin’s lack of survivability and help her survive more dangerous stages.
 
 ## High Investment
 

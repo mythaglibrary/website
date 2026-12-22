@@ -73,16 +73,6 @@ These wheels are good in many teams and worth getting.
 
 <ul class="wheel-tierlist-grid" markdown>
   <li class="wheel-tierlist-item" markdown>
-      <a href="https://skeydb.com/database/wheels/grace-through-pain" target="blank">
-        <img src="/images/wheels/grace-through-pain.png" loading="lazy">
-      </a>
-      <div class="wheel-tierlist-label" markdown>
-        <div class="name"><a href="https://skeydb.com/database/wheels/grace-through-pain" target="blank">Grace Through Pain</a></div>
-        <div class="source"><a href="/handbook/awakeners/lily/">Lily</a></div>
-        <div class="notes" markdown>DR, for characters that use strikes</div>
-      </div>
-  </li>
-  <li class="wheel-tierlist-item" markdown>
       <a href="https://skeydb.com/database/wheels/hymn-of-the-sovereign" target="blank">
         <img src="/images/wheels/hymn-of-the-sovereign.png" loading="lazy">
       </a>
@@ -328,6 +318,16 @@ These wheels are good in specific teams, or are useful backup wheels for D-Effec
         <div class="name"><a href="https://skeydb.com/database/wheels/eternal-requiem" target="blank">Eternal Requiem</a></div>
         <div class="source"><a href="/handbook/awakeners/hameln/">Hameln</a></div>
         <div class="notes" markdown>keyflare, for many DPS</div>
+      </div>
+  </li>
+  <li class="wheel-tierlist-item" markdown>
+      <a href="https://skeydb.com/database/wheels/grace-through-pain" target="blank">
+        <img src="/images/wheels/grace-through-pain.png" loading="lazy">
+      </a>
+      <div class="wheel-tierlist-label" markdown>
+        <div class="name"><a href="https://skeydb.com/database/wheels/grace-through-pain" target="blank">Grace Through Pain</a></div>
+        <div class="source"><a href="/handbook/awakeners/lily/">Lily</a></div>
+        <div class="notes" markdown>DR, for characters that use strikes</div>
       </div>
   </li>
   <li class="wheel-tierlist-item" markdown>

@@ -51,6 +51,8 @@ Vivian is a flexible support who contributes corrosion, aliemus, STR, and healin
 
 She grants access to the [Primordia: Chaos](/handbook/team#primordia-chaos) realm, which gives keyflare at the start of each fight, and is very powerful in [Astral Reign](/handbook/storylines#astral-reign-arc-2) stages.
 
+At E3, her Cauldron is also one of the strongest temporary damage buffs in the game.
+
 ### The Almighty Soup
 
 Soup Rains from Above inflicts a lot of AOE corrosion. At low levels, this is enough to carry any random DPS through story mode, making Vivian a great support for new players to pull.
@@ -97,9 +99,11 @@ Ideally, you use the 2 weakest potions during the exploration, and enter the bos
 
 Vivian fits into most teams, since her two main abilities, corrosion and aliemus, are universally useful.
 
-If you're a new player doing story mode, putting Vivian with any AOE damage dealer, such as [Sanga](/handbook/awakeners/sanga/) or [Jenkin](/handbook/awakeners/jenkin/), is enough to make a functional team.
+If you’re a new player doing story mode, putting Vivian with any AOE damage dealer, such as [Sanga](/handbook/awakeners/sanga/) or [Jenkin](/handbook/awakeners/jenkin/), is enough to make a functional team.
 
-Vivian's best teammates are those that want to rouse early and deal a lot of damage in one turn. DPS that function this way include [Mouchette](/handbook/awakeners/mouchette/), [Kathigu-Ra](/handbook/awakeners/kathigu-ra/), [Doresain](/handbook/awakeners/doresain/), and [Daffodil](/handbook/awakeners/daffodil/).
+Vivian’s best teammates are those that want to rouse early and deal a lot of damage in one turn. DPS that function this way include [Mouchette](/handbook/awakeners/mouchette/), [Jenkin](/handbook/awakeners/mouchette/), and [Daffodil](/handbook/awakeners/daffodil/).
+
+Vivian is also one of two characters in the game who can temporarily multiply your existing STR (the other being [Goliath](/handbook/awakeners/goliath/)). This makes her very effective with DPS that rely on STR, like [Kathigu-Ra](/handbook/awakeners/kathigu-ra/) and [Doresain](/handbook/awakeners/doresain/).
 
 ## Investment
 
