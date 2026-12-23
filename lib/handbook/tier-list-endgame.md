@@ -395,15 +395,6 @@ These characters provide insane damage multipliers or survivability which can el
       </a>
     </li>
     <li>
-      <a href="/handbook/awakeners/saya/">
-        <img src="/images/awakeners/caro/saya--mini.png" loading="lazy">
-        <div class="tierlist-label">
-          <div class="name">Saya</div>
-          <div class="enlighten">E3</div>
-        </div>
-      </a>
-    </li>
-    <li>
       <a href="/handbook/awakeners/clementine/">
         <img src="/images/awakeners/ultra/clementine--mini.png" loading="lazy">
         <div class="tierlist-label">
@@ -528,6 +519,15 @@ These characters provide defensive abilities, extra turns, Max HP % damage, or o
         <img src="/images/awakeners/caro/xu--mini.png" loading="lazy">
         <div class="tierlist-label">
           <div class="name">Xu</div>
+        </div>
+      </a>
+    </li>
+    <li>
+      <a href="/handbook/awakeners/saya/">
+        <img src="/images/awakeners/caro/saya--mini.png" loading="lazy">
+        <div class="tierlist-label">
+          <div class="name">Saya</div>
+          <div class="enlighten">E3</div>
         </div>
       </a>
     </li>
