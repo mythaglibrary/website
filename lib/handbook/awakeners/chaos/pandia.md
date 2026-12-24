@@ -25,8 +25,8 @@ awakener:
         - steppenwolf
       wheels:
         early_game:
+          - id: critical-point
           - id: analysis-of-death
-          - id: cloaked-in-the-night
         astral_reign:
           - id: drifting-in-desire
           - id: analysis-of-death

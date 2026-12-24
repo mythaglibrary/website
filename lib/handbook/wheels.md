@@ -72,6 +72,16 @@ These wheels are extremely good and best in slot for many teams. Get E3 or bette
 These wheels are good in many teams and worth getting.
 
 <ul class="wheel-tierlist-grid" markdown>
+  <li class="wheel-tierlist-item standard-wheel" markdown>
+      <a href="https://skeydb.com/database/wheels/blade-of-the-titan" target="blank">
+        <img src="/images/wheels/blade-of-the-titan.png" loading="lazy">
+      </a>
+      <div class="wheel-tierlist-label">
+        <div class="name"><a href="https://skeydb.com/database/wheels/blade-of-the-titan" target="blank">Blade of the Titan</a></div>
+        <div class="source"><span style="color: var(--md-tier-standard);">▼</span> <a href="/handbook/awakeners/goliath/">Goliath</a></div>
+        <div class="notes" markdown>for many DPS</div>
+      </div>
+  </li>
   <li class="wheel-tierlist-item" markdown>
       <a href="https://skeydb.com/database/wheels/hymn-of-the-sovereign" target="blank">
         <img src="/images/wheels/hymn-of-the-sovereign.png" loading="lazy">
@@ -238,16 +248,6 @@ These wheels are good in specific teams, or are useful backup wheels for D-Effec
         <div class="name"><a href="https://skeydb.com/database/wheels/amidst-the-downpour" target="blank">Amidst the Downpour</a></div>
         <div class="source"><span style="color: var(--md-tier-standard);">▼</span> <a href="/handbook/awakeners/faros/">Faros</a></div>
         <div class="notes" markdown>for supports that use strikes</div>
-      </div>
-  </li>
-  <li class="wheel-tierlist-item standard-wheel" markdown>
-      <a href="https://skeydb.com/database/wheels/blade-of-the-titan" target="blank">
-        <img src="/images/wheels/blade-of-the-titan.png" loading="lazy">
-      </a>
-      <div class="wheel-tierlist-label">
-        <div class="name"><a href="https://skeydb.com/database/wheels/blade-of-the-titan" target="blank">Blade of the Titan</a></div>
-        <div class="source"><span style="color: var(--md-tier-standard);">▼</span> <a href="/handbook/awakeners/goliath/">Goliath</a></div>
-        <div class="notes" markdown>for many DPS</div>
       </div>
   </li>
   <li class="wheel-tierlist-item standard-wheel" markdown>

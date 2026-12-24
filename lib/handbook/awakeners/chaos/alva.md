@@ -47,8 +47,8 @@ awakener:
           - id: analysis-of-death
           - id: to-my-dearest-friend
         astral_reign:
-          - id: grace-through-pain
           - id: blade-of-the-titan
+          - id: analysis-of-death
   suggested_posses:
     - id: the-lone-seed
     - id: auritas-treasure

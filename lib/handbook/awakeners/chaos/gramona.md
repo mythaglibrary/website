@@ -37,7 +37,7 @@ awakener:
         - crimson-pulse
       wheels:
         early_game:
-          - id: moment-of-reunion
+          - id: critical-point
           - id: analysis-of-death
         astral_reign:
           - id: eternal-requiem

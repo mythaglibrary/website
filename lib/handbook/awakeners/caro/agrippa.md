@@ -47,11 +47,8 @@ awakener:
           - id: blade-of-the-titan
   suggested_posses:
     - id: plague-of-illusions
-      note: Astral Reign Ch. 1
     - id: lakeside-glimpse
-      note: 'Psyche Deepdive: Agrippa'
     - id: a-mouses-wisdom
-      note: Faded Legacy Ch. 2
   works_well_with:
     - castor
     - erica

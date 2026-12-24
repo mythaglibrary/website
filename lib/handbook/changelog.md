@@ -8,7 +8,7 @@ icon: lucide/file-clock
 
 | Date | Notes |
 | --: | :-- |
-| **24 Dec 2026** | Added Ramona to endgame dps tier list (no, really). Edited glossary. |
+| **24 Dec 2026** | Added Ramona to endgame dps tier list (no, really). Moved Blade of the Titan back to A tier. Edited some builds. Edited glossary. |
 | **23 Dec 2026** | Updated Jenkin guide. Lowered Saya to A tier support for endgame. Moved Lily wheel down on the wheel tier list (back to its original spot). |
 | **20 Dec 2026** | Updated GRamona, Kath, Vivian, and Sorel guides. |
 | **19 Dec 2026** | Overhauled guides for Mouchette, Vortice, Saya, and Arachne. Updated Hameln guide to mention his posse. Raised Clementine's recommended enlighten for S tier from E0 to E3. Updated SSR wheel tier list. Updated some terms in the glossary. |

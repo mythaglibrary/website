@@ -28,8 +28,8 @@ awakener:
           - id: elevated-focus
           - id: analysis-of-death
         astral_reign:
-          - id: twisted-knight-ballad
           - id: blade-of-the-titan
+          - id: analysis-of-death
   suggested_posses:
     - id: sacred-bleeding-heart
   works_well_with:

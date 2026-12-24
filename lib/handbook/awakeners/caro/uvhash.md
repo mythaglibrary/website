@@ -31,7 +31,7 @@ awakener:
           - id: analysis-of-death
         astral_reign:
           - id: bloody-feast
-          - id: blade-of-the-titan
+          - id: analysis-of-death
   suggested_posses:
     - id: roaring-blood-and-sand
   works_well_with:

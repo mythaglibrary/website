@@ -31,8 +31,8 @@ awakener:
           - id: critical-point
           - id: analysis-of-death
         astral_reign:
-          - id: grace-through-pain
           - id: blade-of-the-titan
+          - id: analysis-of-death
   suggested_posses:
     - id: from-the-mist-realm
   works_well_with:
