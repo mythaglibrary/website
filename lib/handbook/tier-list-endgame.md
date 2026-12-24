@@ -107,6 +107,15 @@ Given enough investment and support, these characters can reliably reach the ~10
 <div class="awakener-index-group">
   <ul class="awakener-index-grid grid-96">
     <li>
+      <a href="/handbook/awakeners/ramona/" class="tierlist-free-unit">
+        <img src="/images/awakeners/chaos/ramona--mini.png" loading="lazy">
+        <div class="tierlist-label">
+          <div class="name">Ramona</div>
+          <div class="enlighten">AA</div>
+        </div>
+      </a>
+    </li>
+    <li>
       <a href="/handbook/awakeners/alva/" class="tierlist-standard-unit">
         <img src="/images/awakeners/chaos/alva--mini.png" loading="lazy">
         <div class="tierlist-label">

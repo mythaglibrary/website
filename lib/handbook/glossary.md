@@ -345,6 +345,10 @@ A support awakener whose main job is to hold the covenant [Life Drain](/handbook
 
 ## L
 
+### Labubu
+
+[Caraboo](/handbook/awakeners/caraboo/).
+
 ### Last hit
 
 To land the killing blow on an enemy.
