@@ -73,6 +73,16 @@ These wheels are good in many teams and worth getting.
 
 <ul class="wheel-tierlist-grid" markdown>
   <li class="wheel-tierlist-item standard-wheel" markdown>
+      <a href="https://skeydb.com/database/wheels/memory-spiral" target="blank">
+        <img src="/images/wheels/memory-spiral.png" loading="lazy">
+      </a>
+      <div class="wheel-tierlist-label" markdown>
+        <div class="name"><a href="https://skeydb.com/database/wheels/memory-spiral" target="blank">Memory Spiral</a></div>
+        <div class="source"><span style="color: var(--md-tier-standard);">▼</span> <a href="/handbook/awakeners/nautila/">Nautila</a></div>
+        <div class="notes" markdown>shields, RM</div>
+      </div>
+  </li>
+  <li class="wheel-tierlist-item standard-wheel" markdown>
       <a href="https://skeydb.com/database/wheels/blade-of-the-titan" target="blank">
         <img src="/images/wheels/blade-of-the-titan.png" loading="lazy">
       </a>
@@ -140,6 +150,16 @@ These wheels are good in many teams and worth getting.
         <div class="name"><a href="https://skeydb.com/database/wheels/the-last-verse" target="blank">The Last Verse</a></div>
         <div class="source"><a href="/handbook/awakeners/horla/">Horla</a></div>
         <div class="notes" markdown>keyflare, DR, for many DPS</div>
+      </div>
+  </li>
+  <li class="wheel-tierlist-item" markdown>
+      <a href="https://skeydb.com/database/wheels/twisted-knight-ballad" target="blank">
+        <img src="/images/wheels/twisted-knight-ballad.png" loading="lazy">
+      </a>
+      <div class="wheel-tierlist-label" markdown>
+        <div class="name"><a href="https://skeydb.com/database/wheels/twisted-knight-ballad" target="blank">Twisted Knight Ballad</a></div>
+        <div class="source"><a href="/handbook/awakeners/pollux/">Pollux</a></div>
+        <div class="notes" markdown>for DPS that use command cards</div>
       </div>
   </li>
   <li class="wheel-tierlist-item" markdown>
@@ -231,16 +251,6 @@ These wheels are good in specific teams, or are useful backup wheels for D-Effec
       </div>
   </li>
   <li class="wheel-tierlist-item standard-wheel" markdown>
-      <a href="https://skeydb.com/database/wheels/memory-spiral" target="blank">
-        <img src="/images/wheels/memory-spiral.png" loading="lazy">
-      </a>
-      <div class="wheel-tierlist-label" markdown>
-        <div class="name"><a href="https://skeydb.com/database/wheels/memory-spiral" target="blank">Memory Spiral</a></div>
-        <div class="source"><span style="color: var(--md-tier-standard);">▼</span> <a href="/handbook/awakeners/nautila/">Nautila</a></div>
-        <div class="notes" markdown>shields, RM</div>
-      </div>
-  </li>
-  <li class="wheel-tierlist-item standard-wheel" markdown>
       <a href="https://skeydb.com/database/wheels/amidst-the-downpour" target="blank">
         <img src="/images/wheels/amidst-the-downpour.png" loading="lazy">
       </a>
@@ -268,26 +278,6 @@ These wheels are good in specific teams, or are useful backup wheels for D-Effec
         <div class="name"><a href="https://skeydb.com/database/wheels/the-gluttons-tale" target="blank">The Glutton’s Tale</a></div>
         <div class="source"><span style="color: var(--md-tier-standard);">▼</span> <a href="/handbook/awakeners/leigh/">Leigh</a></div>
         <div class="notes" markdown>shields, RM</div>
-      </div>
-  </li>
-  <li class="wheel-tierlist-item standard-wheel" markdown>
-      <a href="https://skeydb.com/database/wheels/happy-magic-show" target="blank">
-        <img src="/images/wheels/happy-magic-show.png" loading="lazy">
-      </a>
-      <div class="wheel-tierlist-label" markdown>
-        <div class="name"><a href="https://skeydb.com/database/wheels/happy-magic-show" target="blank">Happy Magic Show</a></div>
-        <div class="source"><span style="color: var(--md-tier-standard);">▼</span> <a href="/handbook/awakeners/casiah/">Casiah</a></div>
-        <div class="notes" markdown>keyflare, aliemus, RM</div>
-      </div>
-  </li>
-  <li class="wheel-tierlist-item standard-wheel" markdown>
-      <a href="https://skeydb.com/database/wheels/incalculable-factor" target="blank">
-        <img src="/images/wheels/incalculable-factor.png" loading="lazy">
-      </a>
-      <div class="wheel-tierlist-label" markdown>
-        <div class="name"><a href="https://skeydb.com/database/wheels/incalculable-factor" target="blank">Incalculable Factor</a></div>
-        <div class="source"><span style="color: var(--md-tier-standard);">▼</span> <a href="/handbook/awakeners/winkle/">Winkle</a></div>
-        <div class="notes" markdown>keyflare, aliemus</div>
       </div>
   </li>
   <li class="wheel-tierlist-item standard-wheel" markdown>
@@ -371,16 +361,6 @@ These wheels are good in specific teams, or are useful backup wheels for D-Effec
       </div>
   </li>
   <li class="wheel-tierlist-item" markdown>
-      <a href="https://skeydb.com/database/wheels/treasured-rarity" target="blank">
-        <img src="/images/wheels/treasured-rarity.png" loading="lazy">
-      </a>
-      <div class="wheel-tierlist-label" markdown>
-        <div class="name"><a href="https://skeydb.com/database/wheels/treasured-rarity" target="blank">Treasured Rarity</a></div>
-        <div class="source"><a href="/handbook/awakeners/daffodil/">Daffodil</a></div>
-        <div class="notes" markdown>for many DPS</div>
-      </div>
-  </li>
-  <li class="wheel-tierlist-item" markdown>
       <a href="https://skeydb.com/database/wheels/veiled-anguish" target="blank">
         <img src="/images/wheels/veiled-anguish.png" loading="lazy">
       </a>
@@ -388,16 +368,6 @@ These wheels are good in specific teams, or are useful backup wheels for D-Effec
         <div class="name"><a href="https://skeydb.com/database/wheels/veiled-anguish" target="blank">Veiled Anguish</a></div>
         <div class="source"><a href="/handbook/awakeners/clementine/">Clementine</a></div>
         <div class="notes" markdown>keyflare, aliemus</div>
-      </div>
-  </li>
-  <li class="wheel-tierlist-item" markdown>
-      <a href="https://skeydb.com/database/wheels/twisted-knight-ballad" target="blank">
-        <img src="/images/wheels/twisted-knight-ballad.png" loading="lazy">
-      </a>
-      <div class="wheel-tierlist-label" markdown>
-        <div class="name"><a href="https://skeydb.com/database/wheels/twisted-knight-ballad" target="blank">Twisted Knight Ballad</a></div>
-        <div class="source"><a href="/handbook/awakeners/pollux/">Pollux</a></div>
-        <div class="notes" markdown>for DPS that use command cards</div>
       </div>
   </li>
   <li class="wheel-tierlist-item" markdown>
