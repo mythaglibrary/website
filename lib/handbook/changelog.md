@@ -8,6 +8,7 @@ icon: lucide/file-clock
 
 | Date | Notes |
 | --: | :-- |
+| **26 Dec 2026** | Updated GOgier, Daffodil, and Arachne guides. Overhauled GLotan and Pontos guides. |
 | **24 Dec 2026** | Added Ramona to endgame dps tier list (no, really). Edited wheel tier list and knocked some of the standard wheels off the list. Edited some builds. Edited glossary. |
 | **23 Dec 2026** | Updated Jenkin guide. Lowered Saya to A tier support for endgame. Moved Lily wheel down on the wheel tier list (back to its original spot). |
 | **20 Dec 2026** | Updated GRamona, Kath, Vivian, and Sorel guides. |

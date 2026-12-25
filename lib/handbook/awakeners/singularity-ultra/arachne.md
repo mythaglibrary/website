@@ -3,7 +3,7 @@ title: Arachne
 description: Builds, strategy, and gameplay tips for the Morimens character Arachne.
 template: awakeners/awakener.html
 awakener:
-  tagline: Damage Amplifier, Harbinger of Doom
+  tagline: Command Card Buff Support
   roles:
     - Final Verdict
     - AOE
@@ -52,13 +52,13 @@ awakener:
     - anyone
 ---
 
-Arachne is a very powerful support who shields, boosts command cards, and grants huge [DMG amplification](/handbook/team#dmg-amplification-base-dmg) buffs.
+Arachne is a support who massively boosts the power of command cards. Using her pursuits, she can generate over 100% bonus Final DMG.
 
-Her rouse lets you get any card from Ultra Space and play it twice with Annihilation, without having to slow down your Ultra Round.
+She also shields, grants huge [DMG amplification](/handbook/team#dmg-amplification-base-dmg) buffs, and contributes high damage for a support.
 
 ### Eternal Weave
 
-Arachne’s 1-cost skill, **Eternal Weave**, applies a unique debuff called **Final Verdict** to all enemies, and adds a **Guiding Strings** to your hand.
+Arachne’s 1-cost skill, **Eternal Weave**, applies a debuff called **Final Verdict** to all enemies, and adds a card called **Guiding Strings** to your hand.
 
 Final Verdict is like damage but more powerful, because it kills enemies through shields and damage reduction.
 
@@ -70,10 +70,10 @@ You can also choose not to play Guiding Strings. This will remove it from your h
 
 If you use Arachne’s exalt during an Ultra Round, or after activating Annihilation that turn, you will trigger **Singularity Warp**. Arachne’s Singularity Warp effect is to enable her pursuit, **Infinite Threads**, for the rest of the turn.
 
-Whenever you play another character’s command card, you will spend one stack of Weaver to trigger one instance of **Infinite Threads**. This:
+Whenever you play another character’s command card, Arachne will spend one stack of Weaver to trigger one pursuit. This:
 
 * inflicts a lot of Final Verdict, Arachne’s unique debuff (see above);
-* generates temporary Singularity Prism stacks, increasing the Final DMG, shield, healing, and other numbers of all Command Cards for the rest of the turn;
+* generates temporary Singularity Prism stacks, increasing the Final DMG, shield, healing, and other numbers of all command cards for the rest of the turn;
 * activates effects that trigger off pursuits, such as the wheel [Eternal Weave](https://skeydb.com/database/wheels/eternal-weave){target="_blank"} or the covenant [Doom Recurring](/handbook/team#doom-recurring).
 
 At E3, Arachne’s exalt and five pursuits will give +100% Final DMG and over 130% temporary [DMG amplification](/handbook/team#dmg-amplification-base-dmg). This makes her an insane support for any character that relies on command cards to do damage.
@@ -84,11 +84,11 @@ At low levels, Arachne applies enough Final Verdict with her skills and pursuit 
 
 ## How to Play
 
-Play Infinite Threads to kill mobs and generate Weaver stacks. Use Arachne’s exalt and Fate-Binding Web for shields.
+Play Eternal Weave to kill mobs and generate Weaver stacks. Use Arachne’s exalt and Fate-Binding Web for shields.
 
-To get more mileage out of your command cards, you can rouse Arachne and use Annihilation to double-play cards from Ultra Space.
+To get more mileage out of your command cards, you can rouse Arachne and use Annihilation to double-play cards from Ultra Space. However, Arachne doesn’t need her rouse to work.
 
-On your burst turn, trigger Singularity Warp, then play command cards to convert your Weaver stacks into pursuits. If this doesn't kill the enemies, you can follow up with your main DPS’s cards, boosted with Arachne’s buffs.
+On your burst turn, trigger Arachne’s Singularity Warp, then play command cards to convert your Weaver stacks into pursuits. If this doesn’t kill the enemies, you can follow up with your main DPS’s cards, boosted with Arachne’s buffs.
 
 ## Teambuilding
 
@@ -100,6 +100,6 @@ In higher difficulties, Arachne is a premium support for any character that reli
 
 At E1, :realm-mastery: Realm Mastery makes Arachne generate more DMG amplification with her exalt. This is not actually a good way to increase damage (if that’s what you want, building :dmg-amp: DMG Amplification directly is better). However, it makes Arachne a good candidate for holding supportive RM wheels you were going to use anyway, like [Memory Spiral](https://skeydb.com/database/wheels/memory-spiral){target="_blank"} or [Eternal Weave](https://skeydb.com/database/wheels/eternal-weave){target="_blank"}.
 
-Arachne’s Final Verdict scales with :dmg-amp: DMG Amplification, so if you're relying on her DPS, you can build more of that in the team. However, keep in mind that she generates a lot of DMG Amplification with her exalt and [Eternal Weave](https://skeydb.com/database/wheels/eternal-weave){target="_blank"} already.
+Arachne’s Final Verdict scales with :dmg-amp: DMG Amplification, so if you're relying on her DPS, you can build more of that in the team. However, keep in mind that she generates a lot of DMG amplification with her exalt and [Eternal Weave](https://skeydb.com/database/wheels/eternal-weave){target="_blank"} already.
 
 Apart from these, Arachne has no particular stat requirements, and can hold anything the team needs.

@@ -42,9 +42,7 @@ awakener:
     - gdoll
     - clementine
     - horla
-    - lily
     - winkle
-    - nautila
 ---
 
 Daffodil is a burst DPS who kills enemies with high-damage command cards. She grows in power the more enemies she kills, and her Thousand Mirage enables powerful poison and counter combos.
@@ -73,29 +71,25 @@ The **0-cost Mirage** is very important in [Astral Reign](/handbook/storylines#a
 
 The **2-cost Mirage** is the strongest source of temporary counter in the game. It can do a lot of damage to enemies with multihit intentions. If you have a character that converts counter into damage like [Pandia](/handbook/awakeners/pandia/) or [OE Nautila](/handbook/awakeners/nautila/), this Mirage gives them a lot of ammunition.
 
-The **4-cost Mirage** has the highest Base DMG, which makes it good for securing kills and getting last hits on mobs. The bonus effects are also quite potent, and can do things like nullify enemy STR or make you immune to incoming debuffs. In [Singularity: Ultra](/handbook/teams#singularity-ultra), you can use Annihilation to play it from Ultra Space for 0 arithmetica.
+The **4-cost Mirage** has the highest Base DMG, which makes it good for securing kills and getting last hits on mobs. The bonus effects are also quite potent, and can do things like nullify enemy STR or make you immune to incoming debuffs. In [Singularity: Ultra](/handbook/teams#singularity-ultra), you can use Annihilation to play it from Ultra Space for free.
 
 ## How to Play
 
-Against normal enemies, try to get killing blows with Daffodil, and in [Astral Reign](/handbook/storylines#astral-reign-arc-2), play 0-cost Mirages. This boosts the damage of Skull Reaver.
+Against normal enemies, get killing blows with Daffodil, and in [Astral Reign](/handbook/storylines#astral-reign-arc-2), play 0-cost Mirages. This boosts the damage of Skull Reaver.
 
-Against elites and bosses, try to set up combo turns with Daffodil’s Thousand Mirage. Stack all your damage buffs to make tons of poison or temporary counter.
+In short stages where you can’t stack Skull Reaver, try to set up combo turns with Daffodil’s Thousand Mirage. Stack all your damage buffs to generate tons of poison or temporary counter.
 
 ## Teambuilding
 
-Daffodil needs a lot of setup and aliemus to function, and she doesn’t have much defense built into her kit. Her supports need to solve these problems.
-
-[Arachne](/handbook/awakeners/arachne/) is Daffodil’s best teammate, as she provides a lot of shields and [DMG amplification](/handbook/team#dmg-amplification-base-dmg), while boosting the Final DMG of command cards. Arachne’s rouse also lets you manipulate Ultra Space and double-play cards with Annihilation, which lets you get a lot more Thousand Mirages out of one Daffodil exalt. It can even speed up your Ultra Round if you use Daffodil’s exalt after Annihilating a Thousand Mirage.
+[Arachne](/handbook/awakeners/arachne/) is Daffodil’s best teammate, as she provides a lot of shields, [DMG amplification](/handbook/team#dmg-amplification-base-dmg), and command card Final DMG. Arachne’s rouse is also very strong with Daffodil, as it lets you get more Skull Reavers and Thousand Mirages, and can even speed up your Ultra Turn by annihilating a Thousand Mirage out of Ultra Space.
 
 [Vivian](/handbook/awakeners/vivian/) provides [Primordia: Chaos](/handbook/team#primordia-chaos), aliemus, corrosion, and crit buffs, which are all very beneficial to Daffodil, especially in early fights where her E2 and Skull Reaver aren’t stacked.
 
 [GDoll](/handbook/awakeners/gdoll/) helps with Daffodil’s aliemus issues, gives [DMG amplification](/handbook/team#dmg-amplification-base-dmg) buffs, has decent healing, and can trigger the poison from Daffodil’s 0-cost Mirages.
 
-[Clementine](/handbook/awakeners/clementine/) and [Horla](/handbook/awakeners/horla/) are all-around supportive powerhouses.
+Daffodil also works well with many generically useful supports, like [Thais](/handbook/awakeners/thais/), [Clementine](/handbook/awakeners/clementine/), [Horla](/handbook/awakeners/horla/), and [Lily](/handbook/awakeners/lily/); and she synergizes with standard units like [Ramona](/handbook/awakeners/winkle/), [Winkle](/handbook/awakeners/winkle/), and [Casiah](/handbook/awakeners/casiah/).
 
-[Lily](/handbook/awakeners/lily/) can shield and heal for as long as Daffodil needs to set up, and she can trigger poison with Strike to Protect.
-
-In addition, [Winkle](/handbook/awakeners/winkle/) is a good aliemus battery who can double up Daffodil’s Thousand Mirages; [Casiah](/handbook/awakeners/casiah/) can generate STR for Daffodil and grab her Thousand Mirages from Ultra Space; and [Nautila](/handbook/awakeners/nautila/), [Pandia](/handbook/awakeners/pandia/), [Ultra 24](/handbook/awakeners/24/), or [Wanda](/handbook/awakeners/wanda/) can abuse the temporary counter that Daffodil’s 2-cost Mirage generates.
+If Daffodil is being used as a support, she can fit into any team as a source of vulnerable and Ultra Space manipulation.
 
 ## High Investment
 
@@ -109,4 +103,4 @@ Build :crit-dmg: Crit DMG and :crit-rate: Crit Rate.
 
 If you have E2 Daffodil and you can consistently get last hits, you can skimp on :crit-rate: Crit Rate and focus more on :crit-dmg: Crit DMG.
 
-:dmg-amp: [DMG Amplification](/handbook/team#dmg-amplification-base-dmg) is a worse but still usable option. Base DMG is good if you can get it from wheels or relics.
+Base DMG is very powerful on Daffodil because of how her Skull Reaver scaling works. It also scales well with [DMG amplification](/handbook/team#dmg-amplification-base-dmg) supports like [Arachne](/handbook/awakeners/arachne/).
