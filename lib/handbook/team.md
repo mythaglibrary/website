@@ -701,7 +701,7 @@ Gives you a copy of the wielder’s basic Strike card every other turn.
 
 This is only worth it if there’s something special about the Strike that makes you want it every turn. For example, [Clementine](/handbook/awakeners/clementine/)’s cards generate STR when played as the first card each turn.
 
-Works great with the SSR wheel [Amidst the Downpour](https://skeydb.com/database/wheels/amidst-the-downpour){target="_blank"}.
+Works great with the wheels [Amidst the Downpour](https://skeydb.com/database/wheels/amidst-the-downpour){target="_blank"}, [Grace Through Pain](https://skeydb.com/database/wheels/grace-through-pain){target="_blank"}, and [Birth of a Soul](https://skeydb.com/database/wheels/birth-of-a-soul){target="_blank"}.
 
 #### Unstained Chronicle
 
@@ -725,7 +725,7 @@ Keyflare Regen is a good 3-piece set bonus, but the healing from this covenant s
 
 [Doll](/handbook/awakeners/doll/) is the best user of this covenant set, because the heal triggers the shield from her rouse, effectively generating 150+ shield per turn in a Mono Chaos team.
 
-If you have a really stacked [Xu](/handbook/awakeners/xu/), this covenant set might be worth it on her as well.
+If you have a really stacked [Pontos](/handbook/awakeners/pontos/) or [Xu](/handbook/awakeners/xu/), this covenant set might be worth it on them as well.
 
 #### Returnal Line
 
@@ -883,7 +883,7 @@ Theoretically good in some scenarios, but it takes too much setup for this to be
 
 Gives a big buff when you switch tentacle stance and use Annihilation in the same turn.
 
-Not a bad effect, but there aren’t a lot of Aequor/Ultra teams that can use it effectively. If you have a heavily invested [Vortice](/handbook/awakeners/vortice/), you can try it out.
+Not a bad effect, but there aren’t a lot of Aequor/Ultra teams that can use it effectively.
 
 #### Feast from Afar
 
@@ -942,7 +942,7 @@ It’s usable on characters like [Sorel](/handbook/awakeners/sorel/), where the 
 
 Increases the Base DMG of the wielder's pursuit, and makes it grant a [DMG amplification](#dmg-amplification-base-dmg) buff.
 
-[Arachne](/handbook/awakeners/arachne/) is the only character who wants this covenant. [Vortice](/handbook/awakeners/vortice/) doesn't benefit from it, since her pursuit is Fixed DMG. [Mouchette](/handbook/awakeners/mouchette/) can technically use it, but she benefits much more from [April Tribute](#april-tribute) or any DPS covenant.
+[Arachne](/handbook/awakeners/arachne/) is the only character who wants this covenant. [Vortice](/handbook/awakeners/vortice/) doesn't benefit from it, since her pursuit is Fixed DMG. [Mouchette](/handbook/awakeners/mouchette/) can technically use it, but she benefits much more from [April Tribute](#april-tribute) or any DPS covenant, unless you’re running some kind of insane build like support Mouchette in a [GHelot](/handbook/awakeners/ghelot/) team.
 
 #### Cursed Rabbit
 

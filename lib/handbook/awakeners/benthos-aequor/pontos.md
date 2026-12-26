@@ -25,7 +25,7 @@ awakener:
     - name: Example Build
       covenants:
         - dream-of-medicine
-        - burial-grounds-sighs
+        - unstained-chronicle
       wheels:
         early_game:
           - id: critical-point
