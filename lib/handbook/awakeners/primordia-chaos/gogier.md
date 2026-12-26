@@ -91,7 +91,7 @@ If you’re just using GOgier as a source of [Primordia: Chaos](/handbook/team#p
 
 ### DPS
 
-Use [Pages Ever New](https://skeydb.com/database/posses/pages-ever-new){target="_blank"} to max out your Undertow stacks, then use [Hameln](/handbook/awakeners/arachne/) or [Arachne](/handbook/awakeners/arachne/) to double-play a Sin-Stained Spear for massive damage.
+Use [Pages Ever New](https://skeydb.com/database/posses/pages-ever-new){target="_blank"} to max out your Undertow stacks, then use [Hameln](/handbook/awakeners/hameln/) or [Arachne](/handbook/awakeners/arachne/) to double-play a Sin-Stained Spear for massive damage.
 
 ## Teambuilding
 

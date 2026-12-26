@@ -116,13 +116,13 @@ In very hard content, GLotan is still good at clearing normal enemies, but her e
 
 ### Early Game
 
-Since you only need to draw Short Blade and Long Blade to win, you can run GLotan with supports that draw cards like [Ramona](/handbook/awakeners/ramona/), [Ryker](/handbook/awakeners/ryker/), [Saya](/handbook/awakeners/ryker/), or [Casiah](/handbook/awakeners/ramona/).
+Since you only need to draw Short Blade and Long Blade to win, you can run GLotan with supports that draw cards like [Ramona](/handbook/awakeners/ramona/), [Ryker](/handbook/awakeners/ryker/), [Saya](/handbook/awakeners/saya/), or [Casiah](/handbook/awakeners/casiah/).
 
 You should have a support that inflicts vulnerable, like [Aigis](/handbook/awakeners/aigis/). Weakness is not necessarily needed, since GLotan usually kills normal enemies before taking damage, and wants as much incoming damage as possible to empower her exalt.
 
 ### Late Game
 
-In high-difficulty content, GLotan is usually run with damage-buffing supports like [Saya](/handbook/awakeners/aigis/) and [Arachne](/handbook/awakeners/arachne/).
+In high-difficulty content, GLotan usually focuses on her command cards than her exalt. She’s run with damage-buffing supports like [Saya](/handbook/awakeners/saya/), [Arachne](/handbook/awakeners/arachne/), and [Helot](/handbook/awakeners/helot/).
 
 She can also be used in tandem with [Mouchette](/handbook/awakeners/mouchette/), as they’re both strike-focused characters that synergize well. Either can be the main DPS, depending on which character your account is more invested in.
 

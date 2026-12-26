@@ -61,7 +61,7 @@ At low levels, the X-cost Gaunt Ravage does decent damage and can be used to cle
 
 ## Teambuilding
 
-Pontos is usually seen in an Aftershock-focused discard team with teammates like [Corposant](/handbook/awakeners/corposant/) and [Casiah](/handbook/awakeners/corposant/). He serves as the main tank, improving the team’s defensive capabilities, while providing a secondary source of damage.
+Pontos is usually seen in an Aftershock-focused discard team with [Corposant](/handbook/awakeners/corposant/). He serves as the main tank, improving the team’s defensive capabilities, while providing a secondary source of damage. Other common teammates include [Casiah](/handbook/awakeners/casiah/), [Aurita](/handbook/awakeners/aurita/), and possibly [Tulu](/handbook/awakeners/tulu/) or [GMurphy](/handbook/awakeners/gmurphy/) if they aren’t being used elsewhere.
 
 Pontos can also be used in [counter teams](/handbook/team#counter) against stages where the enemies multihit a lot. Together with teammates like [Wanda](/handbook/awakeners/wanda/) and [Caecus](/handbook/awakeners/caecus/), he can stall for many turns while reducing the STR of enemies.
 
