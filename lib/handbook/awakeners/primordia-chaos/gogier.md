@@ -67,7 +67,7 @@ The downside of this team is that it’s inconsistent and annoying to play, and 
 
 ### Undertow & Guilt
 
-GOgier’s unique mechanic is **Undertow**. Whenever you play Sin-Stained Spear, or use the posse [Pages Ever New](https://skeydb.com/database/posses/pages-ever-new){target="_blank"} you get a stack of Undertow, up to a maximum of 3 stacks.
+GOgier’s unique mechanic is **Undertow**. Whenever you play Sin-Stained Spear, or use the posse [Pages Ever New](https://skeydb.com/database/posses/pages-ever-new){target="_blank"}, you get a stack of Undertow, up to a maximum of 3 stacks.
 
 Undertow boosts GOgier’s damage, and the shields and STR from his exalt, but it also reduces the number of cards you draw at the start of each turn.
 

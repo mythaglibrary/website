@@ -8,6 +8,7 @@ icon: lucide/file-clock
 
 | Date | Notes |
 | --: | :-- |
+| **27 Dec 2026** | Fixed some formatting mistakes. Raised Wanda to B tier dps and changed her stopping point to E3. Moved some units around on endgame tier list. |
 | **26 Dec 2026** | Updated GOgier, Daffodil, and Arachne guides. Overhauled GLotan and Pontos guides. Moved Doresain up on the endgame dps tier list (i forgor about him) |
 | **24 Dec 2026** | Added Ramona to endgame dps tier list (no, really). Edited wheel tier list and knocked some of the standard wheels off the list. Edited some builds. Edited glossary. |
 | **23 Dec 2026** | Updated Jenkin guide. Lowered Saya to A tier support for endgame. Moved Lily wheel down on the wheel tier list (back to its original spot). |

@@ -472,6 +472,15 @@ These characters provide defensive abilities, extra turns, Max HP % damage, or o
       </a>
     </li>
     <li>
+      <a href="/handbook/awakeners/lily/">
+        <img src="/images/awakeners/chaos/lily--mini.png" loading="lazy">
+        <div class="tierlist-label">
+          <div class="name">Lily</div>
+          <div class="enlighten">OE</div>
+        </div>
+      </a>
+    </li>
+    <li>
       <a href="/handbook/awakeners/tawil/">
         <img src="/images/awakeners/chaos/tawil--mini.png" loading="lazy">
         <div class="tierlist-label">
@@ -503,6 +512,15 @@ These characters provide defensive abilities, extra turns, Max HP % damage, or o
         <div class="tierlist-label">
           <div class="name">Doresain</div>
           <div class="enlighten">AA</div>
+        </div>
+      </a>
+    </li>
+    <li>
+      <a href="/handbook/awakeners/pickman/">
+        <img src="/images/awakeners/caro/pickman--mini.png" loading="lazy">
+        <div class="tierlist-label">
+          <div class="name">Pickman</div>
+          <div class="enlighten">OE</div>
         </div>
       </a>
     </li>
@@ -683,15 +701,6 @@ In specific teams, this character might be useful enough to run in high-difficul
       </a>
     </li>
     <li>
-      <a href="/handbook/awakeners/lily/">
-        <img src="/images/awakeners/chaos/lily--mini.png" loading="lazy">
-        <div class="tierlist-label">
-          <div class="name">Lily</div>
-          <div class="enlighten">E3</div>
-        </div>
-      </a>
-    </li>
-    <li>
       <a href="/handbook/awakeners/mouchette/">
         <img src="/images/awakeners/chaos/mouchette--mini.png" loading="lazy">
         <div class="tierlist-label">
@@ -738,6 +747,7 @@ In specific teams, this character might be useful enough to run in high-difficul
         <img src="/images/awakeners/aequor/tulu--mini.png" loading="lazy">
         <div class="tierlist-label">
           <div class="name">Tulu</div>
+          <div class="enlighten">OE</div>
         </div>
       </a>
     </li>
@@ -746,6 +756,7 @@ In specific teams, this character might be useful enough to run in high-difficul
         <img src="/images/awakeners/aequor/gmurphy--mini.png" loading="lazy">
         <div class="tierlist-label">
           <div class="name">GMurphy</div>
+          <div class="enlighten">E3</div>
         </div>
       </a>
     </li>
@@ -755,15 +766,6 @@ In specific teams, this character might be useful enough to run in high-difficul
         <div class="tierlist-label">
           <div class="name">Vortice</div>
           <div class="enlighten">E1</div>
-        </div>
-      </a>
-    </li>
-    <li>
-      <a href="/handbook/awakeners/pickman/">
-        <img src="/images/awakeners/caro/pickman--mini.png" loading="lazy">
-        <div class="tierlist-label">
-          <div class="name">Pickman</div>
-          <div class="enlighten">E2</div>
         </div>
       </a>
     </li>

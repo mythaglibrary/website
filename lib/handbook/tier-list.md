@@ -334,6 +334,15 @@ These characters deal enough damage to clear story stages and Threat Level S of 
         </div>
       </a>
     </li>
+    <li>
+      <a href="/handbook/awakeners/wanda/">
+        <img src="/images/awakeners/ultra/wanda--mini.png" loading="lazy">
+        <div class="tierlist-label">
+          <div class="name">Wanda</div>
+          <div class="enlighten">E3</div>
+        </div>
+      </a>
+    </li>
   </ul>
 </div>
 
@@ -425,14 +434,6 @@ These characters are viable as DPS, but have highly specific requirements, or ar
         <div class="tierlist-label">
           <div class="name">Clementine</div>
           <div class="enlighten">E2</div>
-        </div>
-      </a>
-    </li>
-    <li>
-      <a href="/handbook/awakeners/wanda/">
-        <img src="/images/awakeners/ultra/wanda--mini.png" loading="lazy">
-        <div class="tierlist-label">
-          <div class="name">Wanda</div>
         </div>
       </a>
     </li>
@@ -895,6 +896,7 @@ These characters are good at one or two specific things, which makes them valuab
         <img src="/images/awakeners/ultra/wanda--mini.png" loading="lazy">
         <div class="tierlist-label">
           <div class="name">Wanda</div>
+          <div class="enlighten">E3</div>
         </div>
       </a>
     </li>
@@ -946,7 +948,6 @@ While this character can be used as a support, they generally aren’t the first
         <img src="/images/awakeners/chaos/mouchette--mini.png" loading="lazy">
         <div class="tierlist-label">
           <div class="name">Mouchette</div>
-          <div class="enlighten">E2</div>
         </div>
       </a>
     </li>

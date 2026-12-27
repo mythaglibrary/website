@@ -53,13 +53,9 @@ awakener:
     - anyone
 ---
 
-!!! warning "NEW UNIT DISCLAIMER"
+Tulu: Godking (“GTulu”) is a support who transforms during the boss battle, giving you extra lives and powerful bonus attacks.
 
-    New unit, we are still testing! All builds and info are subject to change!
-
-Tulu: Godking ("GTulu") is a support who transforms during the boss battle, giving you extra lives and powerful bonus attacks.
-
-In his normal form, he's a rather clunky support. He provides a crit buff with his exalt, and can apply weakness or vulnerable if you trigger his Resonance. He can also deal AOE damage with Great Old Decree if you have a lot of tentacles.
+In his normal form, he’s a rather clunky support. He provides a crit buff with his exalt, and can apply weakness or vulnerable if you trigger his Resonance. He can also deal AOE damage with Great Old Decree if you have a lot of tentacles.
 
 ### Tulu: Theophany (aka John Morimens)
 

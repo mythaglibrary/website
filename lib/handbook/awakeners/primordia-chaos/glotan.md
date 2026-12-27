@@ -122,7 +122,7 @@ You should have a support that inflicts vulnerable, like [Aigis](/handbook/awake
 
 ### Late Game
 
-In high-difficulty content, GLotan usually focuses on her command cards than her exalt. She’s run with damage-buffing supports like [Saya](/handbook/awakeners/saya/), [Arachne](/handbook/awakeners/arachne/), and [Helot](/handbook/awakeners/helot/).
+In high-difficulty content, GLotan usually focuses more on her command cards than her exalt. She’s run with damage-buffing supports like [Saya](/handbook/awakeners/saya/), [Arachne](/handbook/awakeners/arachne/), and [Helot](/handbook/awakeners/helot/).
 
 She can also be used in tandem with [Mouchette](/handbook/awakeners/mouchette/), as they’re both strike-focused characters that synergize well. Either can be the main DPS, depending on which character your account is more invested in.
 

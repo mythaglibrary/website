@@ -150,7 +150,7 @@ My advice: **Pick whoever you think is cool.**
 
 You get standard pulls like water in this game, and you get standard characters when you miss on a limited banner, so you are going to own all of these characters eventually.
 
-All of these characters are usable in story mode, event stages, and D-Effect Zone up to SSS difficulty. ([Pandia](/handbook/awakeners/pandia/), [Uvhash](/handbook/awakeners/uvhash/), and [Liz](/handbook/awakeners/liz/) are harder to use, but still viable.)
+All of these characters are usable in story mode, event stages, and D-Effect Zone up to SSS difficulty. ([Uvhash](/handbook/awakeners/uvhash/) and [Liz](/handbook/awakeners/liz/) are harder to use, but still viable.)
 
 You will probably have more fun doing the story mode with a character you like, rather than a character who is 5% stronger but you don’t care much about.
 
@@ -196,7 +196,7 @@ The Moonless Guide banner lets you select 4 limited characters from the first ye
 - [Thais](/handbook/awakeners/thais/) and [Horla](/handbook/awakeners/horla/) are very powerful and highly recommended for new players.
 - [Lily](/handbook/awakeners/lily/), [Ryker](/handbook/awakeners/ryker/), [Tawil](/handbook/awakeners/tawil/), [Miryam](/handbook/awakeners/miryam/), [Murphy](/handbook/awakeners/murphy/), [GHelot](/handbook/awakeners/ghelot/), [Salvador](/handbook/awakeners/salvador/), and [Daffodil](/handbook/awakeners/daffodil/) are strong and solid choices.
 - [“24”](/handbook/awakeners/24/) is weak for new players but quite good in endgame content. She can be considered as a long-term investment.
-- [Hameln](/handbook/awakeners/hameln/) and [Tulu](/handbook/awakeners/tulu/) are supports that are only good in specific teams. You can pick them if you want to play that team (for example, Hameln for [Tawil](/handbook/awakeners/tawil/) or Tulu for [GMurphy](/handbook/awakeners/gmurphy/)).
+- [Hameln](/handbook/awakeners/hameln/) and [Tulu](/handbook/awakeners/tulu/) are supports that are only good in specific teams. You can pick them if you want to play that team (for example, Hameln for [GOgier](/handbook/awakeners/gogier/) or Tulu for [GTulu](/handbook/awakeners/gtulu/)).
 - [Sorel](/handbook/awakeners/sorel/) and [Wanda](/handbook/awakeners/wanda/) aren’t recommended for new players unless you really like them.
 
 Once you hit a recommended stopping point for any of the selected characters, this banner is no longer worth pulling on because of the risk of getting useless dupes, and you should spend your pulls on the dedicated rate-up banners instead.

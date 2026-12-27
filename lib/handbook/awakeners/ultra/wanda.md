@@ -12,13 +12,13 @@ awakener:
     - Multihit
   ranks:
     dps:
-      - tier: C
-        note: Not Recommended
+      - tier: B
+        note: Viable with Support
     support:
       - tier: B
         note: Role Player
   stopping_points:
-    - 'E0, E2, E3, OE, AA'
+    - 'E3, OE, AA'
   builds:
     - name: Example Build (Counter Tank)
       covenants:

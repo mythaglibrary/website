@@ -67,7 +67,7 @@ Pontos can also be used in [counter teams](/handbook/team#counter) against stage
 
 ## High Investment
 
-Pontos's AA makes him charge his exalt much faster, improving both his damage output and the consistency of his STR down.
+Pontos’s AA makes him charge his exalt much faster, improving both his damage output and the consistency of his STR down.
 
 ## Important Stats
 
