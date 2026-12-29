@@ -32,8 +32,7 @@ awakener:
             note: (Any Crit DMG)
           - id: aged
         astral_reign:
-          - id: the-living-cage
-            note: (Any Crit DMG)
+          - id: a-sleepless-wish
           - id: critical-point
             note: (Any Crit DMG)
   suggested_posses:
