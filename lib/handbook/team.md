@@ -175,7 +175,7 @@ members:
     wheels: [dusk-and-dawn, cloaked-in-the-night]
 ```
 
-**An alternative strategy that ramps up over time.**
+**A consistent strategy that ramps up over time.**
 
 Poison characters get stronger the more of them you put together. The more poison you apply, the more damage you deal by triggering poison, and the better overall the team becomes.
 
@@ -199,13 +199,13 @@ members:
     archetype: dps
     role: DPS / Support
     note: DMG amp, Final Verdict
-    covenant: dream-of-medicine
+    covenant: doom-recurring
     wheels: [eternal-weave, rota-fortunae]
   - awakener: wanda
     archetype: tank
     role: Counter / Tank
     note: Shields, builds counter
-    covenant: steppenwolf
+    covenant: dream-of-medicine
     wheels: [queens-edict, the-gaze-of-isarawu]
   - awakener: caecus
     archetype: tank
@@ -230,6 +230,48 @@ The effectiveness of counter varies depending on the stage. It’s amazing when 
 A good counter team has a plan B for when the enemies don’t trigger counter. The example team can use [Wanda](/handbook/awakeners/wanda/) to trigger counter extra times or convert counter directly into damage. It can also use [Arachne](/handbook/awakeners/arachne/)’s Final Verdict as an alternate win condition.
 
 **If you rely on permanent counter, you should rouse everyone in [Astral Reign](/handbook/storylines).** This is because [Prismatic Lens](/handbook/storylines/#prismatic-lens) gives you bonus temporary counter each turn for each roused character in the team. You should also buy as many counter relics as possible to get the Discernment set bonus.
+
+### Tentacle DMG
+
+```team
+name: Classic Lemurian
+context: Astral Reign - Story
+summary: A team that wins by triggering tentacle attacks
+posse: a-mouses-wisdom
+members:
+  - awakener: gmurphy
+    archetype: dps
+    role: DPS / Support
+    note: Multihits, Tentacle DMG
+    covenant: dream-of-medicine
+    wheels: [uteri-somnia, blade-of-the-titan]
+  - awakener: tulu
+    archetype: dps
+    role: DPS / Support
+    note: AOE, Tentacle DMG
+    covenant: returnal-line
+    wheels: [hymn-of-the-sovereign, memory-syndrome]
+  - awakener: miryam
+    archetype: support
+    role: Support
+    note: Aliemus, debuffs, heals
+    covenant: burial-grounds-sighs
+    wheels: [memory-spiral, to-my-dearest-friend]
+  - awakener: goliath
+    archetype: Support
+    role: Support
+    note: STR, shields (from wheels)
+    covenant: scarlet-embrace
+    wheels: [grace-through-pain, sever-and-scar]
+```
+
+**A playstyle that focuses on buffing Aequor tentacles.**
+
+In [Corposant](/handbook/awakeners/corposant/), [GMurphy](/handbook/awakeners/gmurphy/), and [GTulu](/handbook/awakeners/gtulu/) teams, there is no main damage dealer. Instead, the team focuses on building up Tentacle DMG and triggering tentacle attacks.
+
+Once you have a bunch of Tentacle DMG, you can switch to Raging Waves stance, then do as many hits as possible in one turn. Each hit will be followed up with a tentacle attack. You can get even more tentacle attacks with characters like [Tulu](/handbook/awakeners/tulu/) or [Aurita](/handbook/awakeners/Aurita/), or the covenant [Returnal Line](#returnal-line).
+
+Tentacle-focused teams tend to be expensive, as the whole team needs to be leveled to increase Max HP and starting Tentacle DMG. To crit with tentacles, they need either crit buffs or a lot of :crit-rate: Crit Rate on the team. They’re also reliant on limited characters that are good at building Tentacle DMG, like [Tulu](/handbook/awakeners/tulu/), [Corposant](/handbook/awakeners/corposant/), [GMurphy](/handbook/awakeners/gmurphy/), and [Pontos](/handbook/awakeners/pontos/).
 
 ## What Every Team Needs
 
@@ -375,7 +417,7 @@ This realm is riskier and harder to play than normal Ultra, but it boosts comman
 ## Choosing a Posse
 
 <figure class="flex-center" markdown="span">
-  ![Tiny Wish](/images/posses/tiny-wish.png "Tiny Wish"){width="64" loading=lazy} ![A Mouse’s Wisdom](/images/posses/a-mouses-wisdom.png "A Mouse’s Wisdom"){width="64" loading=lazy} ![Warded Injection](/images/posses/warded-injection.png "Warded Injection"){width="64" loading=lazy} ![Obsession Eternal](/images/posses/obsession-eternal.png "Obsession Eternal"){width="64" loading=lazy}
+  ![Tiny Wish](/images/posses/tiny-wish.png "Tiny Wish"){width="64" loading=lazy} ![A Mouse’s Wisdom](/images/posses/a-mouses-wisdom.png "A Mouse’s Wisdom"){width="64" loading=lazy} ![Warded Injection](/images/posses/warded-injection.png "Warded Injection"){width="64" loading=lazy}
 </figure>
 
 **Don’t forget the posse is part of the team too.**
@@ -385,7 +427,6 @@ Think of the posse as a 5th character on the team. It should round out the team 
 - If your team needs to exalt to do anything, try [Tiny Wish](https://skeydb.com/database/posses/tiny-wish){target="_blank"}.
 - If your team needs a lot of arithmetica to work, try [A Mouse’s Wisdom](https://skeydb.com/database/posses/a-mouses-wisdom){target="_blank"}.
 - If your team keeps dying and needs more sustain, try [Warded Injection](https://skeydb.com/database/posses/warded-injection){target="_blank"}.
-- If your DPS needs STR but your team can’t make STR, try [Obsession Eternal](https://skeydb.com/database/posses/obsession-eternal){target="_blank"}.
 
 The [Awakener Guides](/handbook/awakeners/) section has a suggested posse for every character, but these are just suggestions. There are many viable posses and you can’t repeat posses in D-Effect Zone. Experiment and see what works best for your playstyle.
 
@@ -405,13 +446,15 @@ DPS builds are straightforward: give them the build that make them deal the most
 [![Mouchette](/images/awakeners/chaos/mouchette--mini.png "Mouchette"){width="80" loading=lazy}](/handbook/awakeners/mouchette/)
 [![GMurphy](/images/awakeners/aequor/gmurphy--mini.png "GMurphy"){width="80" loading=lazy}](/handbook/awakeners/gmurphy/)
 [![Sorel](/images/awakeners/caro/sorel--mini.png "Sorel"){width="80" loading=lazy}](/handbook/awakeners/sorel/)
-[![Pollux](/images/awakeners/ultra/pollux--mini.png "pollux"){width="80" loading=lazy}](/handbook/awakeners/pollux/)
+[![Pollux](/images/awakeners/ultra/pollux--mini.png "Pollux"){width="80" loading=lazy}](/handbook/awakeners/pollux/)
 
 **If the DPS can crit, build crit.**
 
 In Morimens, investing in Crit Rate has better returns than Crit DMG, until you have a 100% chance to crit, at which point Crit DMG is obviously better.
 
 When building your DPS, keep in mind which of their skills are actually doing damage. For example, the wheel [Twisted Knight Ballad](https://skeydb.com/database/wheels/twisted-knight-ballad){target="_blank"} increases the Crit Rate and Crit DMG of command cards, but [Sorel](/handbook/awakeners/sorel/) benefits very little from it because all her damage comes from her exalt.
+
+Crit is extra valuable for Aequor teams because tentacle damage benefits from your team’s Crit Rate and Crit DMG. Teams that rely on tentacle damage often have a dedicated crit buffer like [Tulu](/handbook/awakeners/tulu/) or [Corposant](/handbook/awakeners/corposant/).
 
 **Example SSR wheels:** [Blade of the Titan](https://skeydb.com/database/wheels/blade-of-the-titan){target="_blank"}, [Celestial Beast](https://skeydb.com/database/wheels/celestial-beast){target="_blank"}
 
@@ -426,17 +469,19 @@ When building your DPS, keep in mind which of their skills are actually doing da
 [![Nymphaea](/images/awakeners/chaos/nymphaea--mini.png "Nymphaea"){width="80" loading=lazy}](/handbook/awakeners/nymphaea/)
 [![Faros](/images/awakeners/aequor/faros--mini.png "Faros"){width="80" loading=lazy}](/handbook/awakeners/faros/)
 [![Xu](/images/awakeners/caro/xu--mini.png "Xu"){width="80" loading=lazy}](/handbook/awakeners/xu/)
-[![Arachne](/images/awakeners/ultra/arachne--mini.png "Arachne"){width="80" loading=lazy}](/handbook/awakeners/arachne/)
+[![Daffodil](/images/awakeners/ultra/daffodil--mini.png "Daffodil"){width="80" loading=lazy}](/handbook/awakeners/daffodil/)
 
-**DMG amplification is situational.** It only multiplies Base DMG and effects that create a fixed amount of poison or counter. It doesn’t apply to STR or other bonuses to your damage. This means it’s only useful for a few types of DPS:
+:dmg-amp: **DMG Amplification is situational.** It only multiplies Base DMG and effects that create a fixed amount of poison or counter. It doesn’t apply to STR or other bonuses to your damage. This means it’s only useful for a few types of DPS:
 
-- Those with high Base DMG multipliers, like [GHelot](/handbook/awakeners/ghelot/) or [Kathigu-Ra](/handbook/awakeners/kathigu-ra/)
+- Those with high Base DMG multipliers, like [“24”](/handbook/awakeners/24/) or [Daffodil](/handbook/awakeners/daffodil/)
 - Those that mainly generate fixed poison or counter, like [Nymphaea](/handbook/awakeners/nymphaea/) or [Faros](/handbook/awakeners/faros/)
-- Those that rely on unique effects scaling with DMG amplification, like [Castor](/handbook/awakeners/castor/) or [Arachne](/handbook/awakeners/arachne/)
+- Those that rely on unique effects scaling with DMG amplification, like [Arachne](/handbook/awakeners/arachne/)
+
+You also get a lot of free DMG amplification if your team is [Primordia: Chaos](#primordia-chaos), [Benthos: Aequor](#benthos-aequor), [Propagation: Caro](#propagation-caro), or [Singularity: Ultra](#singularity-ultra). This means that the effect of building DMG amplification is diluted compared to building other stats.
 
 For DPS that simply have high Base DMG, building crit is usually a higher priority than DMG amplification, but they can make good use of incidental DMG amplification from relics and substats. They also benefit from effects that boost Base DMG, such as the wheel [Hand of Oblivion](https://skeydb.com/database/wheels/hand-of-oblivion){target="_blank"}.
 
-**DMG amplification is teamwide, so it can be on your supports too.** However, DPS that rely on DMG amplification often have a talent that gives them bonus scaling from equipped DMG amplification, so it isn’t a waste to put it on them.
+**DMG amplification is teamwide, so it can be on your supports too.** However, some DPS like [Nymphaea](/handbook/awakeners/nymphaea/) have a talent that gives them bonus scaling from equipped DMG amplification, so it isn’t a waste to put it on them.
 
 **Example SSR wheels:** [Gift of Decay](https://skeydb.com/database/wheels/gift-of-decay){target="_blank"}, [Chains Unbound](https://skeydb.com/database/wheels/chains-unbound){target="_blank"}
 
@@ -446,7 +491,7 @@ For DPS that simply have high Base DMG, building crit is usually a higher priori
 
 #### Other Considerations
 
-Some characters scale with stats other than crit or DMG amplification. For example, [Mouchette](/handbook/awakeners/mouchette/)’s E1 gives her a lot of crit from :dr: Death Resistance. This means building death resistance on Mouchette is as good as building crit on her.
+Some characters scale with stats other than crit, DMG amplification, or Base DMG. For example, [Mouchette](/handbook/awakeners/mouchette/)’s E1 gives her a lot of crit from :dr: Death Resistance. This means building death resistance on Mouchette is as good as building crit on her.
 
 Specific characters may have other needs as well. Some might want the wheel [Will Unyielding](https://skeydb.com/database/wheels/will-unyielding){target="_blank"} to get more Strikes and Defenses. Others might want the covenant [Dream of Medicine](#dream-of-medicine) to have more copies of a key card.
 
@@ -744,7 +789,7 @@ If you have a really stacked [Pontos](/handbook/awakeners/pontos/) or [Xu](/hand
 
 Gives a tiny amount of STR at the start of the battle; or in Aequor teams, gives a chance to get extra tentacle slaps at end of turn.
 
-This effect isn’t worth it unless you’re running a Pure Aequor team heavily focused on Tentacle DMG, with characters like [Tulu](/handbook/awakeners/tulu/) and [GTulu](/handbook/awakeners/gtulu/). However, if you are in fact running such a team, the extra slaps can add up to significant damage.
+For most teams, this effect isn’t worth a covenant slot. However, if you’re running a [Benthos: Aequor](#benthos-aequor) team focused on [Tentacle DMG](#tentacle-dmg), the extra slaps can add up to significant damage.
 
 This covenant set is also a good option for [Vortice](/handbook/awakeners/vortice/), who doesn’t benefit much from other covenant sets.
 
@@ -765,7 +810,7 @@ This covenant set is also a good option for [Vortice](/handbook/awakeners/vortic
 
 Increases the wielder’s aliemus generation, at the cost of reducing your death resistance.
 
-If you’re a god gamer who never dies, you can put this on [Thais](/handbook/awakeners/thais/) or [GDoll](/handbook/awakeners/gdoll/) to push your Phantasmal Dive Madness leaderboard score.
+If you’re a god gamer who never dies, you can put this on [Thais](/handbook/awakeners/thais/) or [GDoll](/handbook/awakeners/gdoll/) to push your Phantasmal Dive: Faded Legacy leaderboard score.
 
 Very weak in [Astral Reign](/handbook/storylines#astral-reign-arc-2) due to rules changes.
 
@@ -845,7 +890,7 @@ Generates aliemus for other characters when the wielder triggers Resonance.
 
 Makes embryo fusion when the wielder’s cards enter Ultra Space.
 
-Not a bad alternative to [Life Drain](#life-drain) in Caro/Ultra teams. Of course, you can just run [Life Drain](#life-drain) instead and not have to build this covenant set.
+Not a bad alternative to [Life Drain](#life-drain) in Caro/Ultra teams. Of course, you can just run Life Drain instead and not have to build this covenant set.
 
 #### Cocoon of the Maiden
 
@@ -999,4 +1044,4 @@ This set is expensive because it costs D-Jewels, which are needed for Dreamshard
 
 Increases the corrosion inflicted by the wielder, and makes it also apply STR down.
 
-This is a good set for certain characters like [Vivian](/handbook/awakeners/vivian/). However, it’s expensive because it costs D-Jewels, which are needed for Dreamshards and other key materials. Make sure you actually need this to clear higher difficulties before you start building it.
+This is a good set for certain characters like [Castor](/handbook/awakeners/castor/). However, it’s expensive because it costs D-Jewels, which are needed for Dreamshards and other key materials. Make sure you actually need this to clear higher difficulties before you start building it.

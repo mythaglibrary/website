@@ -8,6 +8,7 @@ icon: lucide/file-clock
 
 | Date | Notes |
 | --: | :-- |
+| **31 Dec 2026** | Made minor updates to How to Build a Team and covenant guide (pending a rework Soon (tm)). |
 | **30 Dec 2026** | Changed Pontos build. |
 | **27 Dec 2026** | Fixed some formatting mistakes. Raised Wanda to B tier dps and changed her stopping point to E3. Moved some units around on endgame tier list. |
 | **26 Dec 2026** | Updated GOgier, Daffodil, and Arachne guides. Overhauled GLotan and Pontos guides. Moved Doresain up on the endgame dps tier list (i forgor about him) |
