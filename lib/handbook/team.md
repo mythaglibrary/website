@@ -258,7 +258,7 @@ members:
     covenant: burial-grounds-sighs
     wheels: [memory-spiral, to-my-dearest-friend]
   - awakener: goliath
-    archetype: Support
+    archetype: support
     role: Support
     note: STR, shields (from wheels)
     covenant: scarlet-embrace
