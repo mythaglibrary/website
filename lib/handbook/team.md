@@ -190,7 +190,7 @@ Poison teams are not very effective in high-difficulty [Astral Reign](/handbook/
 ### Counter
 
 ```team
-name: Arachne Counter
+name: Wanda Arachne Counter
 context: Faded Legacy - Story Hard Mode
 summary: A team that stalls and builds counter
 posse: feast-of-decay
@@ -234,7 +234,7 @@ A good counter team has a plan B for when the enemies don’t trigger counter. T
 ### Tentacle DMG
 
 ```team
-name: Classic Lemurian
+name: Classic Lemurians
 context: Astral Reign - Story
 summary: A team that wins by triggering tentacle attacks
 posse: a-mouses-wisdom
