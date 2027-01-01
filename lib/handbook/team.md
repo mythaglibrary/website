@@ -242,36 +242,36 @@ members:
   - awakener: gmurphy
     archetype: dps
     role: DPS / Support
-    note: Multihits, Tentacle DMG
+    note: Keyflare, buffs, multihits
     covenant: dream-of-medicine
     wheels: [uteri-somnia, blade-of-the-titan]
   - awakener: tulu
     archetype: dps
     role: DPS / Support
-    note: AOE, Tentacle DMG
-    covenant: returnal-line
-    wheels: [hymn-of-the-sovereign, memory-syndrome]
+    note: AOE damage, tentacle buffs
+    covenant: burial-grounds-sighs
+    wheels: [hymn-of-the-sovereign, to-my-dearest-friend]
   - awakener: miryam
     archetype: support
     role: Support
     note: Aliemus, debuffs, heals
-    covenant: burial-grounds-sighs
-    wheels: [memory-spiral, to-my-dearest-friend]
+    covenant: returnal-line
+    wheels: [memory-spiral, dutys-gravitas]
   - awakener: goliath
     archetype: support
     role: Support
     note: STR, shields (from wheels)
     covenant: scarlet-embrace
-    wheels: [grace-through-pain, sever-and-scar]
+    wheels: [grace-through-pain, hand-of-oblivion]
 ```
 
 **A playstyle that focuses on buffing Aequor tentacles.**
 
 In [Corposant](/handbook/awakeners/corposant/), [GMurphy](/handbook/awakeners/gmurphy/), and [GTulu](/handbook/awakeners/gtulu/) teams, there is no main damage dealer. Instead, the team focuses on building up Tentacle DMG and triggering tentacle attacks.
 
-Once you have a bunch of Tentacle DMG, you can switch to Raging Waves stance, then do as many hits as possible in one turn. Each hit will be followed up with a tentacle attack. You can get even more tentacle attacks with characters like [Tulu](/handbook/awakeners/tulu/) or [Aurita](/handbook/awakeners/Aurita/), or the covenant [Returnal Line](#returnal-line).
+After building Tentacle DMG, you can deal high damage by triggering tentacles with multihit attacks in Raging Waves stance. You can get even more tentacle attacks with Tentacle Command characters like [Aurita](/handbook/awakeners/Aurita/) or the covenant [Returnal Line](#returnal-line).
 
-Tentacle-focused teams tend to be expensive, as the whole team needs to be leveled to increase Max HP and starting Tentacle DMG. To crit with tentacles, they need either crit buffs or a lot of :crit-rate: Crit Rate on the team. They’re also reliant on limited characters that are good at building Tentacle DMG, like [Tulu](/handbook/awakeners/tulu/), [Corposant](/handbook/awakeners/corposant/), [GMurphy](/handbook/awakeners/gmurphy/), and [Pontos](/handbook/awakeners/pontos/).
+Tentacle-focused teams tend to be expensive, as the whole team needs to be leveled to increase Max HP and starting Tentacle DMG. To crit with tentacles, you need either crit buffs or a lot of :crit-rate: Crit Rate on the team. Tentacle-focused teams also tend to be reliant on limited characters like [Tulu](/handbook/awakeners/tulu/), [Corposant](/handbook/awakeners/corposant/), [GMurphy](/handbook/awakeners/gmurphy/), and [Pontos](/handbook/awakeners/pontos/).
 
 ## What Every Team Needs
 
