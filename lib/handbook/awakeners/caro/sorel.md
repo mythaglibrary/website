@@ -46,7 +46,7 @@ awakener:
 
 Sorel is a combo DPS who sets up and then unleashes a high-damage exalt.
 
-This character is a very needy diva. She can be likened to a machinegun that needs bullets to work. If you don't have enough embryos, or STR, or damage buffs, Sorel does nothing. However, if you set her up properly and give her everything she wants, she can deal millions of damage with a single exalt.
+This character is a very needy lady. She can be likened to a machinegun that needs bullets to work. If you don't have enough embryos, or STR, or damage buffs, Sorel does nothing. However, if you set her up properly and give her everything she wants, she can deal millions of damage with a single exalt.
 
 Because of how reliant Sorel is on other limited characters, I don't recommend that new players pull for her. However, if you really like her, you can invest into her team and see good results.
 

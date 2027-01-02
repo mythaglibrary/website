@@ -18,8 +18,8 @@ awakener:
       - tier: B
         note: Role Player
   stopping_points:
-    - ‘Support: Any’
-    - ‘DPS: E3, OE’
+    - 'Support: Any'
+    - 'DPS: E3, OE'
   builds:
     - name: Example Build (Support)
       covenants:
