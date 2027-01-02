@@ -17,8 +17,8 @@ awakener:
       - tier: B
         note: Role Player
   stopping_points:
-    - 'DPS: Any, OE, AA'
     - 'Support: E0, E2, E3'
+    - 'DPS: Any, OE, AA'
   builds:
     - name: Example Build (Support)
       covenants:
@@ -61,9 +61,9 @@ Goliath is a support with various useful abilities revolving around STR. He can 
 
 ### Usurp
 
-The **Usurp** mode of his exalt generates temporary STR based on a large percentage of your Tentacle DMG.
+The **Usurp** mode of his exalt generates temporary STR based on your current Tentacle DMG.
 
-Since Tentacle DMG scales with your current STR, this exalt is effectively a STR multiplier. For example, if you have 1000 STR, Goliath can temporarily add 1000 more with his exalt.
+Since Tentacle DMG scales with your STR, this exalt is effectively a STR multiplier. For example, if you have 1000 STR, Goliath can temporarily add 1000 more with his exalt. This is an incredibly strong buff for STR-based teams.
 
 ### Law of the Strongest
 

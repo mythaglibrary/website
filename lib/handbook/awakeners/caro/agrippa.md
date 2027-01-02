@@ -3,7 +3,7 @@ title: Agrippa
 description: Builds, strategy, and gameplay tips for the Morimens character Agrippa.
 template: awakeners/awakener.html
 awakener:
-  tagline: Embryo Fusion & Alert Support
+  tagline: Embryo, Alert, & Poison Support
   roles:
     - Embryo Fusion
     - Alert
