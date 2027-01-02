@@ -95,7 +95,7 @@ The supports can also provide:
 - arithmetica and cards, so the team can do more stuff every turn
 - healing and shielding, for dangerous fights or multi-phase bosses
 
-Sometimes the supports include secondary DPS who also contribute damage. For example, [GMurphy](/handbook/awakeners/gmurphy/) has trouble killing multiple enemies at once, so you might bring [Tulu](/handbook/awakeners/tulu/), who is both a good support for her and a good damage dealer against mob waves.
+Sometimes the supports include secondary DPS who also contribute damage. For example, [Doresain](/handbook/awakeners/doresain/) is much stronger against enemies that are low on HP, so you might bring [Pickman](/handbook/awakeners/pickman/), who is both a good support for him and a decent AOE damage dealer.
 
 This guide’s [Newbie DPS Tier List](/handbook/tier-list) and [Newbie Support Tier List](/handbook/tier-list) rank characters based on how well they fit into this type of team.
 
@@ -112,7 +112,7 @@ members:
     role: DPS
     note: Main damage dealer
     covenant: cursed-rabbit
-    wheels: [birth-of-a-soul, data-is-flesh]
+    wheels: [memory-spiral, data-is-flesh]
   - awakener: murphy
     archetype: tank
     role: Tank
@@ -124,13 +124,13 @@ members:
     role: Tank
     note: Shields, heals
     covenant: burial-grounds-sighs
-    wheels: [memory-spiral, noblemans-staff]
+    wheels: [the-gluttons-tale, noblemans-staff]
   - awakener: celeste
     archetype: tank
     role: Tank
     note: Weakness, heals, revive
     covenant: burial-grounds-sighs
-    wheels: [the-gluttons-tale, memory-syndrome]
+    wheels: [flamebound-navigator, memory-syndrome]
 ```
 
 **A steady grind for patient players.**
@@ -241,7 +241,7 @@ posse: a-mouses-wisdom
 members:
   - awakener: gmurphy
     archetype: dps
-    role: DPS / Support
+    role: DPS / Tank / Support
     note: Keyflare, buffs, multihits
     covenant: dream-of-medicine
     wheels: [uteri-somnia, blade-of-the-titan]
@@ -260,9 +260,9 @@ members:
   - awakener: goliath
     archetype: support
     role: Support
-    note: STR, shields (from wheels)
+    note: STR, arithmetica (from wheels)
     covenant: scarlet-embrace
-    wheels: [grace-through-pain, hand-of-oblivion]
+    wheels: [amidst-the-downpour, sever-and-scar]
 ```
 
 **A playstyle that focuses on buffing Aequor tentacles.**

@@ -36,7 +36,7 @@ If a character isn’t listed, it means you would need a crazy reason to use the
 
 ### S (Newbie Solo Carry) {.tier .text-center style="background-color: var(--md-tier-s);"}
 
-These characters will effortlessly clear most stages if they’re on your team. They’re good support awakeners to borrow for [event stages](/handbook/resources#events) and [D-Effect Zone](/handbook/d-zone).
+These characters will effortlessly clear most stages if they’re on your team. They’re good support awakeners to borrow for event stages and D-Effect Zone.
 
 <div class="awakener-index-group">
   <ul class="awakener-index-grid grid-96">

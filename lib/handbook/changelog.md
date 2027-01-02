@@ -8,6 +8,7 @@ icon: lucide/file-clock
 
 | Date | Notes |
 | --: | :-- |
+| **2 Jan 2027** | Overhauled Faros, Goliath, Agrippa, and Liz guides. Updated the example team comps in the teambuilding section. |
 | **31 Dec 2026** | Made minor updates to How to Build a Team and covenant guide (pending a rework Soon (tm)). |
 | **30 Dec 2026** | Changed Pontos build. |
 | **27 Dec 2026** | Fixed some formatting mistakes. Raised Wanda to B tier dps and changed her stopping point to E3. Moved some units around on endgame tier list. |

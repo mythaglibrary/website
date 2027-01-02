@@ -22,7 +22,7 @@ icon: lucide/book-open
 
 !!! note ""
 
-    Last updated 30 December 2026 (V2.7.0.15 - 3rd Anniversary + GTulu)
+    Last updated 2 January 2027 (V2.7.0.15 - 3rd Anniversary + GTulu)
 
 !!! info ""
 
@@ -39,7 +39,7 @@ This guide is aimed at new players who are just starting the game. You can use i
 
 This info is based on my experience as a veteran player and speedrunner, as well as the opinions of top players in the EN community. No advice is perfect, however I have tried to make this guide as unbiased and complete as possible.
 
-Thanks to the following players for their feedback: Al, Alice, Angbak, Anna, Arandomflamev2, Aria, Arintal, Arisu, Aurora, Bagels, Blecnes, Bluelien, Calliphora, Catato, cornonthemacabre, denyess, dracozion, dudu, Ellie, Exo, Fibrinogen, fish, Frosthief, Ivancho, Jad, John Morimens, Jolly, Juice, juno, Jynn, Kaly, Klips, L, Lens, Lil poison bro, Linasera, Megidola, Melwyn, Mengluo, Mika, mogoo, moonie, monchi, Null, PolkaRain, ppep, Rascal, Redz, Reya, Selna, smile, Snorlax, Soma, SovietOnion, Spooky, Talukita, Tea, VxVendetta, Zekiel, Zyocuh.
+Thanks to the following players for their feedback: Al, Alice, Angbak, Anna, Arandomflamev2, Aria, Arintal, Arisu, Aurora, Bagels, Blecnes, Bluelien, Calliphora, Catato, cornonthemacabre, denyess, Dracozion, dudu, Exo, Fibrinogen, fish, Frosthief, Gothgirlfriend, Ivancho, Jad, John Morimens, Jolly, Juice, juno, Jynn, Kaly, Klips, L, Lens, Lil poison bro, Linasera, Megidola, Melwyn, Mengluo, Mika, mogoo, moonie, monchi, Null, PolkaRain, ppep, Rascal, Redz, Reya, Selna, smile, Snorlax, Soma, SovietOnion, Spooky, Talukita, Tea, VxVendetta, Zekiel, Zyocuh.
 
 Thanks to Sor and Fjant for building the web version of the guide.
 
@@ -53,8 +53,8 @@ Thanks to Sor and Fjant for building the web version of the guide.
 
 - [SKeyDB](https://skeydb.com){target="_blank"} - comprehensive awakener reference and online tools
 - [Eremora](https://eremora.com){target="_blank"} - profile and statistics viewer that shows D-tide teams and UID of support awakeners
-- [Morimens Weekly/忘忘看报](https://qingdengbuyi.top/morimens-tools.html){target="_blank"} - site with many useful and fun features (you can switch to English with a toggle in the top right)
 - [Sha▼▼ai](https://shaggai.morimens-tools.workers.dev/){target="_blank"} - various tools including pulling simulators and D-tide map layouts
+- [Morimens Weekly/忘忘看报](https://qingdengbuyi.top/morimens-tools.html){target="_blank"} - site with many useful and fun features (you can switch to English with a toggle in the top right)
 - [Morimens 灰机wiki (Chinese)](https://morimens.huijiwiki.com/wiki/首页){target="_blank"}
 - [Morimens Boss Compendium](https://docs.google.com/spreadsheets/d/1QYciqHJY3BilDcdvBiIT_dOqXOdqGX-4FBDj5rL6qyA/){target="_blank"}
 - [Morimens Banner History and other stuff](https://docs.google.com/spreadsheets/d/1gRDzdVHGfCC4qjt5aZYKuU9FWEfWdqREztNGeiczmRk/){target="_blank"}
@@ -65,7 +65,7 @@ Thanks to Sor and Fjant for building the web version of the guide.
 
 ---
 
-- [Hidden’s TL;DR Morimens Progression Guide](https://docs.google.com/document/d/1nJQf_e7r7dxNsVVeY2jnE_sNXmDxTl20kSjGlbGS1FA/edit?usp=sharing){target="_blank"}
+- [Hidden’s tl;dr Morimens Progression Guide](https://docs.google.com/document/d/1nJQf_e7r7dxNsVVeY2jnE_sNXmDxTl20kSjGlbGS1FA/edit?usp=sharing){target="_blank"}
 - [How to clear event lvl 60 stages at lvl 1](https://www.reddit.com/r/Morimens/comments/1shmgbs/how_to_clear_event_lvl_60_stages_at_level_1/){target="_blank"}
 - [How to kidnap a whale supporter](https://www.reddit.com/r/Morimens/comments/1r2lmmw/how_to_kidnap_a_whale_supporter/){target="_blank"}
 - [PolkaRain’s Dzone Mechanics Overviews](https://www.reddit.com/user/Fantastic_Use_9/submitted/){target="_blank"}

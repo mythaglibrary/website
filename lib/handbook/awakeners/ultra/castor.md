@@ -92,7 +92,7 @@ He also fits into many other teams as a defensive support, and can be used with 
 
 His main issue is that he needs to retain a lot of cards in hand, so he doesn’t play well with characters that fight for hand space, like [Kathigu-Ra](/handbook/awakeners/kathigu-ra/) or [GHelot](/handbook/awakeners/ghelot/).
 
-Characters that generate alert, like [Agrippa](/handbook/awakeners/agrippa/) and [Erica](/handbook/awakeners/erica/), work very well with Castor’s Onyx Plumes. Since these characters aren’t in demand anywhere else, this helps you make more teams for [D-Effect Zone](/handbook/d-zone).
+Characters that generate alert, like [Agrippa](/handbook/awakeners/agrippa/) and [Erica](/handbook/awakeners/erica/), work very well with Castor’s Onyx Plumes. Since these characters aren’t in demand anywhere else, this helps you make more teams for D-Effect Zone.
 
 ## High Investment
 

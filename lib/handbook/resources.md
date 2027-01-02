@@ -209,7 +209,7 @@ Once you hit a recommended stopping point for any of the selected characters, th
 
 **Use your Pure Cores to pull on all the realms in Realms Research and get lots of characters to build teams with.**
 
-You need at least 2 characters from each realm to complete Lightless Realm and event achievements. You also need 5 teams if you don’t want to miss seasonal rewards from [D-Effect Zone](/handbook/d-zone) (for a total of 19 characters + 1 borrowed support).
+You need at least 2 characters from each realm to complete Lightless Realm and event achievements. You also need 5 teams if you don’t want to miss seasonal rewards from D-Effect Zone (for a total of 19 characters + 1 borrowed support).
 
 Morimens is a deckbuilding game. All the standard characters in this game are useful in some way. If you have problems clearing a stage, the solution is often to change your team composition. You can’t do this if you have no characters.
 
@@ -225,7 +225,7 @@ Morimens is a deckbuilding game. All the standard characters in this game are us
 
 ![](/images/handbook/resources/wheels.png){width="384" loading=lazy}
 
-**If you have enough characters, you can pull for wheels in Wheels of Rotation.** The [Awakener Guides](/handbook/awakeners/) section has suggested SSR wheels for each character. The [SSR Wheel Tier List](/handbook/wheels) lists wheels that are generally useful for many teams. Start by getting E3 of every wheel you plan to use in your main team or in [D-Effect Zone](/handbook/d-zone).
+**If you have enough characters, you can pull for wheels in Wheels of Rotation.** The [Awakener Guides](/handbook/awakeners/) section has suggested SSR wheels for each character. The [SSR Wheel Tier List](/handbook/wheels) lists wheels that are generally useful for many teams. Start by getting E3 of every wheel you plan to use in your main team or in D-Effect Zone.
 
 **If you already did all of the above and don’t know what to pull next**, you can:
 
