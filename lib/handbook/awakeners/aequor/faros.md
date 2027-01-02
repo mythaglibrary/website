@@ -63,12 +63,6 @@ Faros is a poison DPS who uses tentacles to apply poison. Her main DPS skill, **
 
 She can also be used as a support for drawing cards. Her exalt makes a shield, dispels vulnerable, and can be used to search for specific cards in your deck, such as rouses in [Faded Legacy](/handbook/storylines#faded-legacy-arc-1) stages.
 
-### Deck Manipulation
-
-Faros can only search for cards that are in the Draw Pile, not anywhere else, so remember to check what cards are left in your Draw Pile before you search.
-
-You can manipulate the Draw Pile by using Faros’s rouse to draw more cards and reshuffle the deck. Faros’s exalt will also let you pull from the Discard Pile if there are 0 cards remaining in the Draw Pile.
-
 ### Lemurians
 
 In [Astral Reign](/handbook/storylines#astral-reign-arc-2) stages, the Lemurian characters get huge buffs from their soulforge talents when used together. These are [Faros](/handbook/awakeners/faros/), [Goliath](/handbook/awakeners/goliath/), [Miryam](/handbook/awakeners/miryam/), [Tulu](/handbook/awakeners/tulu/), [GMurphy](/handbook/awakeners/gmurphy/), and [GTulu](/handbook/awakeners/gtulu/).
@@ -90,6 +84,12 @@ To trigger tentacle attacks, you can use the follow-up attacks from Raging Waves
 ### Support
 
 Use Faros’s exalt to shield, dispel vulnerable, or search for cards.
+
+### Deck Manipulation Tips
+
+Faros can only search for cards that are in the Draw Pile, not anywhere else, so remember to check what cards are left in your Draw Pile before you search.
+
+You can manipulate the Draw Pile by using Faros’s rouse to draw more cards and reshuffle the deck. Faros’s exalt will also let you pull from the Discard Pile if there are 0 cards remaining in the Draw Pile.
 
 ## Teambuilding
 
