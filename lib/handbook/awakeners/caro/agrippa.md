@@ -64,9 +64,9 @@ Agrippa is a support who is useful for three different things: embryo fusion, al
 
 Agrippa is one of the best embryo generators in the game. Her skill, **Reluctant Alms**, doubles your current embryo fusion. This means she can generate up to 99% embryo fusion with one card.
 
-In addition, her [Astral Reign](/handbook/storylines#astral-reign-arc-2) soulforge talent makes her exalt shield an extra time for each Devour that took place this turn.
+In addition, her [Astral Reign](/handbook/storylines#astral-reign-arc-2) soulforge talent adds bonus shields to Agrippa’s exalt every time another character triggers Devour.
 
-This makes Agrippa a great support for characters that need to devour embryos every turn, like [Uvhash](/handbook/awakeners/uvhash/).
+This makes Agrippa a great support for characters that are constantly devouring embryos, like [Uvhash](/handbook/awakeners/uvhash/).
 
 ### Alert
 
@@ -88,8 +88,6 @@ Spam Agrippa’s exalt for shields, alert, and STR.
 
 When your Embryo Fusion percentage is high, use Reluctant Alms to double it.
 
-In [Astral Reign](/handbook/storylines#astral-reign-arc-2) stages, try to Devour with other characters before Agrippa, as she generates extra shields for each previous Devour in the turn.
-
 ### DPS
 
 Rouse Agrippa. Play Colorless Spiral over and over again by Devouring to bring it back from your Discard Pile.
@@ -100,9 +98,9 @@ At E2, you can use Agrippa’s Strike and Defense to trigger poison as well.
 
 ### Support
 
-Agrippa is usually seen as a filler slot in Caro poison teams alongside [Xu](/handbook/awakeners/xu/), or as an alert generator for [Castor](/handbook/awakeners/castor/).
+Agrippa is usually seen either in Caro poison teams with [Xu](/handbook/awakeners/xu/), or as an alert generator for [Castor](/handbook/awakeners/castor/).
 
-She can also be used as an embryo generator for highly embryo-reliant DPS like [Uvhash](/handbook/awakeners/uvhash/) and [Sorel](/handbook/awakeners/sorel/).
+She can also be used as an embryo generator for highly embryo-reliant characters like [Uvhash](/handbook/awakeners/uvhash/), [Leigh](/handbook/awakeners/leigh/), and [Sorel](/handbook/awakeners/sorel/).
 
 ### DPS
 
