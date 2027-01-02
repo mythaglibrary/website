@@ -42,11 +42,10 @@ awakener:
 
 Liz is a combo DPS who stockpiles Deadly Flames in hand, then uses her exalt to play them for free and inflict a massive amount of poison on enemies.
 
-This character is a very selfish diva. She can’t do anything other than damage, and needs a lot of things from her team to function properly. She needs:
+This character is a very selfish diva. She doesn’t do anything other than damage, and needs a lot of things from her team to function properly. She needs:
 
 * good aliemus generation to use her exalt;
 * damage buffs like STR and vulnerable to boost her damage;
-* the posse [Black Swan’s Dance](https://skeydb.com/database/posses/black-swans-dance){target="_blank"} to stockpile Deadly Flames;
 * enough healing and shielding to stay alive while stockpiling Flames in hand;
 * a wheel that increases your hand size;
 * and also, ideally, as many copies of Liz as possible.
@@ -55,7 +54,7 @@ Liz is not very powerful if you can’t fulfil these requirements, so she can be
 
 ## How to Play
 
-Use Moth-Trapping Fire and [Black Swan’s Dance](https://skeydb.com/database/posses/black-swans-dance){target="_blank"} to add Flames to your hand. Hold them until they turn into Deadly Flames, then use Liz’s exalt to unload them on the enemies.
+Use Moth-Trapping Fire, Liz’s rouse, and/or [Black Swan’s Dance](https://skeydb.com/database/posses/black-swans-dance){target="_blank"} to add Flames to your hand. Hold them until they turn into Deadly Flames, then use Liz’s exalt to unload them on the enemies.
 
 Liz’s E1 makes Flames deal AOE damage when played normally. You can use this to clear normal enemies faster.
 
