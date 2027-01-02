@@ -119,7 +119,7 @@ Goliath’s exalt is generally useful for multiplying STR in any team that relie
 
 [Helot](/handbook/awakeners/helot/) provides a gigantic buff to Strikes, Goliath’s main source of damage.
 
-Goliath also works with many other supports, like [Clementine](/handbook/awakeners/clementine/), [Doresain](/handbook/awakeners/doresain/), [Ryker](/handbook/awakeners/ryker/), [Thais](/handbook/awakeners/thais/), and [Winkle](/handbook/awakeners/winkle/). [Saya](/handbook/awakeners/saya/) can be used if you don’t mind her discarding your hand.
+Goliath also works with many other teammates, like [Clementine](/handbook/awakeners/clementine/), [Doresain](/handbook/awakeners/doresain/), [Ryker](/handbook/awakeners/ryker/), [Thais](/handbook/awakeners/thais/), and [Winkle](/handbook/awakeners/winkle/). [Saya](/handbook/awakeners/saya/) can be used if you don’t mind her discarding your hand.
 
 Lemurians like [GMurphy](/handbook/awakeners/gmurphy/), [Miryam](/handbook/awakeners/miryam/), [Tulu](/handbook/awakeners/tulu/), and [GTulu](/handbook/awakeners/gtulu/) activate the [Astral Reign](/handbook/storylines#astral-reign-arc-2) Lemurian bonuses, which improve your Max HP and Tentacle DMG.
 
