@@ -43,10 +43,10 @@ awakener:
       wheels:
         early_game:
           - id: to-my-dearest-friend
-          - id: analysis-of-death
+          - id: hand-of-oblivion
         astral_reign:
-          - id: blade-of-the-titan
-          - id: analysis-of-death
+          - id: celestial-beast
+          - id: hand-of-oblivion
   suggested_posses:
     - id: giants-reign
   works_well_with:
