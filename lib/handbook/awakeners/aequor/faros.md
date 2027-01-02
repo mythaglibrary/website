@@ -63,6 +63,12 @@ Faros is a poison DPS who uses tentacles to apply poison. Her main DPS skill, **
 
 She can also be used as a support for drawing cards. Her exalt makes a shield, dispels vulnerable, and can be used to search for specific cards in your deck, such as rouses in [Faded Legacy](/handbook/storylines#faded-legacy-arc-1) stages.
 
+### Deck Manipulation
+
+Faros can only search for cards that are in the Draw Pile, not anywhere else, so remember to check what cards are left in your Draw Pile before you search.
+
+You can manipulate the Draw Pile by using Faros’s rouse to draw more cards and reshuffle the deck. Faros’s exalt will also let you pull from the Discard Pile if there are 0 cards remaining in the Draw Pile.
+
 ### Lemurians
 
 In [Astral Reign](/handbook/storylines#astral-reign-arc-2) stages, the Lemurian characters get huge buffs from their soulforge talents when used together. These are [Faros](/handbook/awakeners/faros/), [Goliath](/handbook/awakeners/goliath/), [Miryam](/handbook/awakeners/miryam/), [Tulu](/handbook/awakeners/tulu/), [GMurphy](/handbook/awakeners/gmurphy/), and [GTulu](/handbook/awakeners/gtulu/).
@@ -76,6 +82,8 @@ Even if you aren’t running a full Lemurian team, you can run Faros and [Miryam
 ### DPS
 
 Play Deep Currents, then trigger a lot of tentacle attacks in one turn to rapidly apply poison.
+
+You can get extra copies of Deep Currents with [Dream of Medicine](/handbook/team#dream-of-medicine) or deck manipulation with Faros’s exalt. Multiple Deep Currents played in the same turn stack.
 
 To trigger tentacle attacks, you can use the follow-up attacks from Raging Waves stance; Faros’s Strike and Defense at E2; Tentacle Gathering from using the exalts of Aequor characters; or dedicated Tentacle Command characters like [Aurita](/handbook/awakeners/aurita).
 
