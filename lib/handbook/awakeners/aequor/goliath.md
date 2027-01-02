@@ -105,7 +105,7 @@ Use the Dormancy mode of Goliath’s exalt to accumulate copies of Blade’s Dom
 
 ### Support
 
-Goliath is usually seen in [stall teams](/handbook/team#stall) that are tailored to beat a specific boss. In these teams, Law of the Strongest is used to steal STR and effectively lower the boss’s damage.
+Goliath is usually seen in [stall teams](/handbook/team#stall) as a counter to STR stacking bosses. In these teams, Law of the Strongest is used to steal STR and effectively lower the boss’s damage.
 
 If you can steal a *lot* of STR with Law of the Strongest, the team will sometimes use Goliath’s E2 to immediately kill the boss in the same turn.
 
