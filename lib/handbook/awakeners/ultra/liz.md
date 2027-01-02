@@ -42,7 +42,7 @@ awakener:
 
 Liz is a combo DPS who stockpiles Deadly Flames in hand, then uses her exalt to play them for free and inflict a massive amount of poison on enemies.
 
-This character is a selfish diva who doesn’t do anything other than damage, and needs a lot of things from her team to function properly. She needs:
+This character is a very selfish diva. She can’t do anything other than damage, and needs a lot of things from her team to function properly. She needs:
 
 * good aliemus generation to use her exalt;
 * damage buffs like STR and vulnerable to boost her damage;
